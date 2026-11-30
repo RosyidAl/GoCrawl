@@ -26,22 +26,5 @@ public class TextSanitizerTest {
         String titleWithJournal = "Analisis Sentimen Twitter | Jurnal Sistem Informasi";
         assertEquals("Sufiks nama jurnal setelah pipe harus dibersihkan",
                 "Analisis Sentimen Twitter", TextSanitizer.cleanTitle(titleWithJournal));
-
-        // 4. Normalisasi DOI
-        String doiUrl = "https://doi.org/10.1234/jsi.v5i2.105";
-        assertEquals("URL DOI harus dinormalisasi menjadi kode DOI bersih",
-                "10.1234/jsi.v5i2.105", TextSanitizer.cleanDoi(doiUrl));
-
-        String doiPrefix = "doi: 10.5678/pedagogik.2023.45";
-        assertEquals("Prefix 'doi:' harus dihapus",
-                "10.5678/pedagogik.2023.45", TextSanitizer.cleanDoi(doiPrefix));
-
-        String doiGalley = "10.1234/jsi.v5i2.105.g3452";
-        assertEquals("Sufiks galley .gXXXX harus dihapus",
-                "10.1234/jsi.v5i2.105", TextSanitizer.cleanDoi(doiGalley));
-
-        String doiPdf = "10.1234/jsi.v5i2.105/pdf";
-        assertEquals("Sufiks /pdf harus dihapus",
-                "10.1234/jsi.v5i2.105", TextSanitizer.cleanDoi(doiPdf));
     }
 }

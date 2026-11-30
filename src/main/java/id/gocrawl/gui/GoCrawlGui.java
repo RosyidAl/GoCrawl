@@ -2,7 +2,6 @@ package id.gocrawl.gui;
 
 import com.formdev.flatlaf.FlatLightLaf;
 import id.gocrawl.crawler.*;
-import id.gocrawl.filter.*;
 import id.gocrawl.model.*;
 import id.gocrawl.storage.*;
 

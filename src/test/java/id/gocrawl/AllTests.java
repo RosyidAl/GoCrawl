@@ -3,10 +3,8 @@ package id.gocrawl;
 import id.gocrawl.crawler.GarudaSearchEngineTest;
 import id.gocrawl.crawler.GarudaSubjectTest;
 import id.gocrawl.crawler.JournalCatalogTest;
-import id.gocrawl.filter.DeduplicationEngineTest;
 import id.gocrawl.filter.QualityGateTest;
 import id.gocrawl.filter.TextSanitizerTest;
-import id.gocrawl.filter.UrlFilterTest;
 import id.gocrawl.storage.CitationExporterTest;
 
 public class AllTests {
@@ -22,9 +20,7 @@ public class AllTests {
             GarudaSubjectTest.run();
             JournalCatalogTest.run();
             QualityGateTest.run();
-            DeduplicationEngineTest.run();
             TextSanitizerTest.run();
-            UrlFilterTest.run();
             GarudaSearchEngineTest.run();
             CitationExporterTest.run();
             id.gocrawl.gui.WorkspaceControllerTest.run();

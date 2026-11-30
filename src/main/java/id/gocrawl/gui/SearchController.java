@@ -4,10 +4,6 @@ import id.gocrawl.crawler.CrawlSourceStore;
 import id.gocrawl.crawler.GarudaSearchEngine;
 import id.gocrawl.crawler.JournalCatalog;
 import id.gocrawl.crawler.OjsCrawler;
-import id.gocrawl.filter.DeduplicationEngine;
-import id.gocrawl.filter.QualityGate;
-import id.gocrawl.filter.TextSanitizer;
-import id.gocrawl.filter.UrlFilter;
 import id.gocrawl.model.Article;
 import id.gocrawl.model.CrawlSource;
 

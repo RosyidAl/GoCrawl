@@ -5,14 +5,12 @@ import java.util.regex.Pattern;
 
 /**
  * Utilitas pembersihan teks, sanitasi entitas HTML, perbaikan mojibake,
- * dan normalisasi DOI/judul artikel.
+ * dan normalisasi judul artikel.
  */
 public final class TextSanitizer {
     private static final Pattern MULTI_SPACE = Pattern.compile("\\s+");
     private static final Pattern TITLE_PREFIX = Pattern.compile("^(?i)(view of|tampilan)\\s+");
     private static final Pattern NOISE_PREFIX = Pattern.compile("^(?i)(po\\s+|artikel\\s*:\\s*)");
-    private static final Pattern GALLEY_DOI_SUFFIX = Pattern.compile("\\.g\\d+$|/pdf.*$", Pattern.CASE_INSENSITIVE);
-    private static final Pattern DOI_PREFIX = Pattern.compile("^(?i)(https?://(?:dx\\.)?doi\\.org/|doi:\\s*)");
 
     private TextSanitizer() {}
 
@@ -50,21 +48,6 @@ public final class TextSanitizer {
             t = t.substring(0, pipeIdx).strip();
         }
         return clean(t);
-    }
-
-    /**
-     * Menstandarisasi string DOI: menghilangkan URL resolver (https://doi.org/),
-     * prefix "doi:", dan sufiks galley (.gXXXX).
-     */
-    public static String cleanDoi(String rawDoi) {
-        if (rawDoi == null) return "";
-        String doi = rawDoi.strip();
-        doi = DOI_PREFIX.matcher(doi).replaceFirst("");
-        doi = GALLEY_DOI_SUFFIX.matcher(doi).replaceFirst("");
-        while (doi.endsWith(".") || doi.endsWith("/")) {
-            doi = doi.substring(0, doi.length() - 1);
-        }
-        return doi.strip();
     }
 
     /**
