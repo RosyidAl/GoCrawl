@@ -20,7 +20,7 @@ public class ArticleTablePanelTest {
         System.out.println("\n[TEST SUITE] ArticleTablePanelTest");
 
         List<Article> sampleArticles = List.of(
-                new Article("Artikel Satu", "Penulis A", "2024", "Jurnal A",
+                new Article("Artikel Satu", "Penulis A; Wahono, Romi Satria", "2024", "Jurnal A",
                         "https://example.org/1", "Abstrak satu", "10.1000/1", "2024-01-01", "a"),
                 new Article("Artikel Dua", "Penulis B", "2025", "Jurnal B",
                         "https://example.org/2", "Abstrak dua", "10.1000/2", "2025-01-01", "b"),
@@ -47,6 +47,9 @@ public class ArticleTablePanelTest {
         SwingUtilities.invokeAndWait(() -> {
             ArticleTablePanel panel = panelRef[0];
             assertEquals("Awalnya tidak ada artikel terpilih", null, panel.getSelectedArticle());
+            String renderedAuthors = String.valueOf(panel.articleTable().getValueAt(0, 4));
+            assertTrue("Kolom Penulis harus menampilkan seluruh penulis termasuk penulis kedua",
+                    renderedAuthors.contains("Wahono, Romi Satria"));
             assertTrue("Tombol buang filter harus terlihat", panel.clearFilterButton().isVisible());
             assertFalse("Tombol buang filter harus nonaktif saat filter kosong", panel.clearFilterButton().isEnabled());
             assertFalse("Tombol buang filter tidak boleh mengambil fokus", panel.clearFilterButton().isFocusable());

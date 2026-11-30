@@ -23,11 +23,41 @@ import java.util.function.Consumer;
 /** Mengelola state, pagination, dan worker asynchronous pencarian Garuda/OJS. */
 final class SearchController {
 
-    record Request(String keyword, String sintaRank, Integer fromYear, Integer toYear, int pageSize) {
+    private static final int MAX_SCAN_PAGES_PER_LOAD = 12;
+    private static final int AUTHOR_STREAM_THRESHOLD = 300;
+
+    record Request(
+            String keyword,
+            String journal,
+            String author,
+            String affiliation,
+            String sintaRank,
+            Integer fromYear,
+            Integer toYear,
+            int pageSize
+    ) {
         Request {
             keyword = keyword == null ? "" : keyword.strip();
+            journal = journal == null ? "" : journal.strip();
+            author = author == null ? "" : author.strip();
+            affiliation = affiliation == null ? "" : affiliation.strip();
             sintaRank = sintaRank == null || sintaRank.isBlank() ? "ALL" : sintaRank;
             pageSize = Math.max(1, pageSize);
+        }
+
+        Request(String keyword, String sintaRank, Integer fromYear, Integer toYear, int pageSize) {
+            this(keyword, "", "", "", sintaRank, fromYear, toYear, pageSize);
+        }
+
+        boolean hasQueryInput() {
+            return !keyword.isEmpty() || !author.isEmpty();
+        }
+
+        boolean requiresFilteredScan() {
+            return !"ALL".equalsIgnoreCase(sintaRank)
+                    || !journal.isEmpty()
+                    || !author.isEmpty()
+                    || !affiliation.isEmpty();
         }
     }
 
@@ -78,6 +108,7 @@ final class SearchController {
     private int ojsIssuesScanned = 0;
     private boolean sintaPoolExhausted = false;
     private boolean ojsExhausted = false;
+    private String resolvedSearchBy = null;
     private long generation = 0;
 
     SearchController(JournalCatalog catalog, List<CrawlSource> crawlSources,
@@ -89,7 +120,7 @@ final class SearchController {
     }
 
     void start(Request request) {
-        if (request.keyword().isBlank()) {
+        if (!request.hasQueryInput()) {
             listener.onFailure("Ketikkan kata kunci pencarian terlebih dahulu.");
             return;
         }
@@ -106,7 +137,7 @@ final class SearchController {
     }
 
     void loadPage(int page) {
-        if (activeRequest == null || activeRequest.keyword().isBlank()) {
+        if (activeRequest == null || !activeRequest.hasQueryInput()) {
             listener.onFailure("Ketikkan kata kunci pencarian terlebih dahulu.");
             return;
         }
@@ -141,8 +172,7 @@ final class SearchController {
         currentWorker = new SwingWorker<>() {
             @Override
             protected List<Article> doInBackground() throws Exception {
-                boolean allSinta = "ALL".equalsIgnoreCase(activeRequest.sintaRank());
-                if (allSinta) {
+                if (!activeRequest.requiresFilteredScan()) {
                     return loadGarudaPage(engine, page, message -> publish(message));
                 }
                 return loadSintaPage(engine, page, message -> publish(message));
@@ -167,10 +197,17 @@ final class SearchController {
 
     void setPageSize(int pageSize) {
         if (activeRequest == null || activeRequest.pageSize() == pageSize) return;
-        activeRequest = new Request(activeRequest.keyword(), activeRequest.sintaRank(),
-                activeRequest.fromYear(), activeRequest.toYear(), pageSize);
+        activeRequest = new Request(
+                activeRequest.keyword(),
+                activeRequest.journal(),
+                activeRequest.author(),
+                activeRequest.affiliation(),
+                activeRequest.sintaRank(),
+                activeRequest.fromYear(),
+                activeRequest.toYear(),
+                pageSize);
         pageCache.clear();
-        if (!activeRequest.keyword().isBlank()) loadPage(1);
+        if (activeRequest.hasQueryInput()) loadPage(1);
     }
 
     void cancel() {
@@ -218,6 +255,7 @@ final class SearchController {
         ojsIssuesScanned = 0;
         sintaPoolExhausted = false;
         ojsExhausted = false;
+        resolvedSearchBy = null;
         pageCache.clear();
         garudaRawPageCache.clear();
         sintaFilteredPool.clear();
@@ -229,6 +267,59 @@ final class SearchController {
     private Page cachedPage(int page) {
         List<Article> cached = pageCache.get(page);
         return cached == null ? null : new Page(cached, page, totalPages, totalRecords);
+    }
+
+    private GarudaSearchEngine.SearchOptions buildGarudaOptions(String searchBy, int portalPage) {
+        return new GarudaSearchEngine.SearchOptions(
+                activeRequest.keyword(),
+                searchBy,
+                activeRequest.journal(),
+                activeRequest.author(),
+                activeRequest.affiliation(),
+                "ALL",
+                activeRequest.sintaRank(),
+                activeRequest.fromYear(),
+                activeRequest.toYear(),
+                portalPage
+        );
+    }
+
+    private String resolveSearchByMode(GarudaSearchEngine engine, Consumer<String> progress) throws Exception {
+        if (resolvedSearchBy != null) return resolvedSearchBy;
+        if (activeRequest.keyword().isEmpty() && !activeRequest.author().isEmpty()) {
+            resolvedSearchBy = "author";
+            return resolvedSearchBy;
+        }
+        if (activeRequest.author().isEmpty()) {
+            resolvedSearchBy = "title";
+            return resolvedSearchBy;
+        }
+
+        // Keduanya diisi (Kata Kunci + Nama Penulis): cek ukuran indeks penulis terlebih dahulu
+        progress.accept("Memeriksa indeks penulis '" + activeRequest.author() + "'...");
+        GarudaSearchEngine.PageResult authorPage1 = engine.searchPage(buildGarudaOptions("author", 1), catalog);
+        if (authorPage1.totalRecords() <= AUTHOR_STREAM_THRESHOLD) {
+            resolvedSearchBy = "author";
+            garudaRawPageCache.put(1, authorPage1);
+            return resolvedSearchBy;
+        }
+
+        progress.accept("Membandingkan cakupan kata kunci '" + activeRequest.keyword() + "'...");
+        GarudaSearchEngine.PageResult titlePage1 = engine.searchPage(buildGarudaOptions("title", 1), catalog);
+        if (titlePage1.totalRecords() > 0 && titlePage1.totalRecords() < authorPage1.totalRecords()) {
+            resolvedSearchBy = "title";
+            garudaRawPageCache.put(1, titlePage1);
+            for (Article a : authorPage1.articles()) {
+                if (!articleExists(sintaFilteredPool, a)) sintaFilteredPool.add(a);
+            }
+        } else {
+            resolvedSearchBy = "author";
+            garudaRawPageCache.put(1, authorPage1);
+            for (Article a : titlePage1.articles()) {
+                if (!articleExists(sintaFilteredPool, a)) sintaFilteredPool.add(a);
+            }
+        }
+        return resolvedSearchBy;
     }
 
     private List<Article> loadGarudaPage(GarudaSearchEngine engine, int page,
@@ -244,9 +335,7 @@ final class SearchController {
             if (Thread.currentThread().isInterrupted()) break;
             if (!garudaRawPageCache.containsKey(portalPage)) {
                 progress.accept("Mengambil halaman ke-" + portalPage + "...");
-                GarudaSearchEngine.SearchOptions options = new GarudaSearchEngine.SearchOptions(
-                        activeRequest.keyword(), "ALL", "ALL",
-                        activeRequest.fromYear(), activeRequest.toYear(), portalPage);
+                GarudaSearchEngine.SearchOptions options = buildGarudaOptions("title", portalPage);
                 GarudaSearchEngine.PageResult result = engine.searchPage(options, catalog);
                 garudaRawPageCache.put(portalPage, result);
                 totalGarudaPages = Math.max(1, result.totalPages());
@@ -280,27 +369,37 @@ final class SearchController {
                                         Consumer<String> progress) throws Exception {
         int pageSize = activeRequest.pageSize();
         int targetQuota = page * pageSize;
-        while (!sintaPoolExhausted && sintaFilteredPool.size() < targetQuota) {
+        String searchBy = resolveSearchByMode(engine, progress);
+        int scannedInBatch = 0;
+
+        while (!sintaPoolExhausted && sintaFilteredPool.size() < targetQuota
+                && scannedInBatch < MAX_SCAN_PAGES_PER_LOAD) {
             if (Thread.currentThread().isInterrupted()) break;
             int nextPage = sintaLastGarudaPageScanned + 1;
-            if (totalGarudaPages > 1 && nextPage > totalGarudaPages) break;
+            if (sintaLastGarudaPageScanned > 0 && nextPage > totalGarudaPages) {
+                sintaPoolExhausted = true;
+                break;
+            }
 
             progress.accept("Memindai hal-" + nextPage + " ("
-                    + sintaFilteredPool.size() + " artikel terkumpul)...");
+                    + sintaFilteredPool.size() + " artikel cocok)...");
             GarudaSearchEngine.PageResult result = garudaRawPageCache.get(nextPage);
             if (result == null) {
-                GarudaSearchEngine.SearchOptions options = new GarudaSearchEngine.SearchOptions(
-                        activeRequest.keyword(), "ALL", activeRequest.sintaRank(),
-                        activeRequest.fromYear(), activeRequest.toYear(), nextPage);
+                GarudaSearchEngine.SearchOptions options = buildGarudaOptions(searchBy, nextPage);
                 result = engine.searchPage(options, catalog);
                 garudaRawPageCache.put(nextPage, result);
             }
 
+            scannedInBatch++;
             sintaLastGarudaPageScanned = nextPage;
             totalGarudaPages = Math.max(1, result.totalPages());
             totalGarudaRecords = result.totalRecords();
-            sintaFilteredPool.addAll(result.articles());
-            if (!result.hasMore() || result.articles().isEmpty()) {
+            for (Article a : result.articles()) {
+                if (!articleExists(sintaFilteredPool, a)) {
+                    sintaFilteredPool.add(a);
+                }
+            }
+            if (!result.hasMore()) {
                 sintaPoolExhausted = true;
                 break;
             }
@@ -308,8 +407,10 @@ final class SearchController {
 
         if (sintaPoolExhausted || sintaLastGarudaPageScanned >= totalGarudaPages) {
             totalRecords = sintaFilteredPool.size();
-            totalPages = Math.max(page, Math.max(1,
-                    (int) Math.ceil((double) totalRecords / pageSize)));
+            totalPages = Math.max(1, (int) Math.ceil((double) totalRecords / pageSize));
+        } else if (sintaFilteredPool.isEmpty()) {
+            totalRecords = 0;
+            totalPages = 1;
         } else {
             double ratio = (double) sintaFilteredPool.size()
                     / Math.max(1, sintaLastGarudaPageScanned * 10);
@@ -348,7 +449,13 @@ final class SearchController {
                     for (Article raw : crawler.parseIssue(issueUrl)) {
                         if (Thread.currentThread().isInterrupted()) break;
                         Article enriched = crawler.enrich(raw);
-                        if (!keywordMatches(activeRequest.keyword(), enriched)) continue;
+                        if (!activeRequest.keyword().isEmpty() && !keywordMatches(activeRequest.keyword(), enriched)) continue;
+                        if (!activeRequest.author().isEmpty() && !GarudaSearchEngine.matchesAuthor(enriched.authors(), activeRequest.author())) continue;
+                        if (!activeRequest.journal().isEmpty() && !GarudaSearchEngine.matchesJournal(enriched.journal(), activeRequest.journal())) continue;
+                        if (!activeRequest.affiliation().isEmpty()) {
+                            String origin = catalog != null ? catalog.resolveOrigin(enriched.url(), enriched.journal()) : "";
+                            if (!GarudaSearchEngine.matchesAffiliation("", origin, enriched.url(), activeRequest.affiliation())) continue;
+                        }
                         if (!yearPasses(enriched.year())) continue;
                         if (catalog != null && !"ALL".equalsIgnoreCase(activeRequest.sintaRank())) {
                             String rank = catalog.resolveSintaRank(enriched.url(), enriched.journal());

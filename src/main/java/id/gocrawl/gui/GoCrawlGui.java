@@ -341,6 +341,11 @@ public class GoCrawlGui extends JFrame {
         // Event Handlers
         crawlBtn.addActionListener(e -> handleCrawlToggle());
         keywordField.addActionListener(e -> handleCrawlToggle());
+        advancedJournalField.addActionListener(e -> handleCrawlToggle());
+        advancedAuthorField.addActionListener(e -> handleCrawlToggle());
+        advancedAffiliationField.addActionListener(e -> handleCrawlToggle());
+        fromYearField.addActionListener(e -> handleCrawlToggle());
+        toYearField.addActionListener(e -> handleCrawlToggle());
 
         installFocusReleaseSupport();
     }
@@ -871,13 +876,20 @@ public class GoCrawlGui extends JFrame {
         layoutContentLayer();
     }
 
-    private String buildAdvancedQuery() {
-        List<String> terms = new ArrayList<>();
-        if (!keywordField.getText().isBlank()) terms.add(keywordField.getText().strip());
-        if (!advancedJournalField.getText().isBlank()) terms.add(advancedJournalField.getText().strip());
-        if (!advancedAuthorField.getText().isBlank()) terms.add(advancedAuthorField.getText().strip());
-        if (!advancedAffiliationField.getText().isBlank()) terms.add(advancedAffiliationField.getText().strip());
-        return String.join(" ", terms).strip();
+    static void validateSearchInputs(String keyword, String journal, String author, String affiliation) {
+        String kw = keyword == null ? "" : keyword.strip();
+        String jr = journal == null ? "" : journal.strip();
+        String au = author == null ? "" : author.strip();
+        String af = affiliation == null ? "" : affiliation.strip();
+
+        if (kw.isEmpty() && au.isEmpty()) {
+            if (!jr.isEmpty() || !af.isEmpty()) {
+                throw new IllegalArgumentException(
+                        "Masukkan kata kunci pencarian utama terlebih dahulu saat menyaring berdasarkan jurnal atau afiliasi/institusi.");
+            }
+            throw new IllegalArgumentException(
+                    "Ketikkan kata kunci pencarian terlebih dahulu (cth: 'pendidikan karakter', 'deep learning').");
+        }
     }
 
     private void handleCrawlToggle() {
@@ -888,10 +900,16 @@ public class GoCrawlGui extends JFrame {
             return;
         }
 
-        String keyword = buildAdvancedQuery();
-        if (keyword.isEmpty()) {
+        String keyword = keywordField.getText().strip();
+        String journal = advancedJournalField.getText().strip();
+        String author = advancedAuthorField.getText().strip();
+        String affiliation = advancedAffiliationField.getText().strip();
+
+        try {
+            validateSearchInputs(keyword, journal, author, affiliation);
+        } catch (IllegalArgumentException ex) {
             JOptionPane.showMessageDialog(this,
-                    "Ketikkan kata kunci pencarian terlebih dahulu (cth: 'pendidikan karakter', 'deep learning').",
+                    ex.getMessage(),
                     "Validasi Kata Kunci", JOptionPane.WARNING_MESSAGE);
             return;
         }
@@ -925,6 +943,9 @@ public class GoCrawlGui extends JFrame {
 
         searchController.start(new SearchController.Request(
                 keyword,
+                journal,
+                author,
+                affiliation,
                 selectedSinta != null ? selectedSinta.id() : "ALL",
                 fromYear,
                 toYear,

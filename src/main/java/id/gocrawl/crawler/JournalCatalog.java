@@ -30,6 +30,73 @@ public final class JournalCatalog {
         }
     }
 
+    /**
+     * Menyimpan informasi penerbit/afiliasi yang ditemukan dari hasil pencarian
+     * agar dapat ditampilkan di tabel, panel detail, ekspor, dan filter afiliasi.
+     */
+    public synchronized void rememberPublisher(String articleUrl, String journalName, String publisher) {
+        if (publisher == null || publisher.isBlank() || publisher.equals("-")) return;
+        String cleanPub = publisher.strip();
+
+        Journal existing = findByUrlOrHost(articleUrl);
+        if (existing == null && journalName != null && !journalName.isBlank() && !journalName.equals("-")) {
+            existing = findByName(journalName);
+        }
+
+        if (existing != null) {
+            if (existing.publisher() == null || existing.publisher().isBlank() || existing.publisher().equals("-")) {
+                register(new Journal(
+                        existing.id(), existing.name(), cleanPub, existing.garudaId(),
+                        existing.coreSubject(), existing.subjectId(), existing.subjectName(),
+                        existing.sintaRank(), existing.ojsUrl(), existing.oaiUrl(),
+                        existing.issn(), existing.eissn(), existing.isActive()
+                ));
+            }
+            return;
+        }
+
+        String cleanJournal = (journalName == null || journalName.isBlank() || journalName.equals("-"))
+                ? "" : journalName.strip();
+        String baseOjsUrl = extractJournalBaseUrl(articleUrl);
+        if (cleanJournal.isEmpty() && baseOjsUrl.isEmpty()) return;
+
+        String keySeed = !cleanJournal.isEmpty() ? normalizeForMatch(cleanJournal) : baseOjsUrl.toLowerCase(Locale.ROOT);
+        String syntheticId = "discovered-" + Math.abs(keySeed.hashCode());
+        register(new Journal(
+                syntheticId,
+                cleanJournal.isEmpty() ? "-" : cleanJournal,
+                cleanPub,
+                syntheticId,
+                "-",
+                "",
+                "-",
+                "-",
+                baseOjsUrl,
+                "",
+                "-",
+                "-",
+                true
+        ));
+    }
+
+    private static String extractJournalBaseUrl(String articleUrl) {
+        if (articleUrl == null || articleUrl.isBlank()) return "";
+        String trimmed = articleUrl.strip();
+        int idx = trimmed.toLowerCase(Locale.ROOT).indexOf("/article/");
+        if (idx <= 0) return "";
+        String candidate = trimmed.substring(0, idx);
+        try {
+            URI u = URI.create(candidate);
+            String path = u.getPath();
+            if (path == null || path.isBlank() || path.equals("/")) {
+                return "";
+            }
+            return candidate;
+        } catch (Exception ignored) {
+            return "";
+        }
+    }
+
     public synchronized List<Journal> allJournals() {
         return new ArrayList<>(journalsById.values());
     }

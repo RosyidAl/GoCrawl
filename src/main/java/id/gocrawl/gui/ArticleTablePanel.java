@@ -567,7 +567,7 @@ public class ArticleTablePanel extends JPanel {
     }
 
     private Object[] toTableRow(Article article) {
-        String firstAuthor = article.authors() != null ? article.authors().split(";")[0].strip() : "-";
+        String authors = (article.authors() == null || article.authors().isBlank()) ? "-" : article.authors().strip();
         String origin = catalog != null ? catalog.resolveOrigin(article.url(), article.journal()) : "-";
         String sinta = catalog != null ? catalog.resolveSintaRank(article.url(), article.journal()) : "-";
         return new Object[]{
@@ -575,7 +575,7 @@ public class ArticleTablePanel extends JPanel {
                 article.journal(),
                 sinta,
                 origin,
-                firstAuthor,
+                authors,
                 article.year(),
                 article.doi() == null || article.doi().isBlank() ? "-" : article.doi()
         };

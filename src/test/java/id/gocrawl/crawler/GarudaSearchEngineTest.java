@@ -126,5 +126,65 @@ public class GarudaSearchEngineTest {
         GarudaSearchEngine.SearchOptions fieldFail = new GarudaSearchEngine.SearchOptions("politik", "60", "ALL", null, null, 1);
         GarudaSearchEngine.PageResult fieldFailRes = engine.parseDocumentPage(sampleHtml, fieldFail, catalog);
         assertEquals("Jurnal Education (97) tidak lolos filter bidang 60", 0, fieldFailRes.articles().size());
+
+        // 6. Uji penyimpanan Publisher dari hasil Garuda ke katalog lokal (jurnal baru)
+        JournalCatalog freshCatalog = new JournalCatalog();
+        GarudaSearchEngine.PageResult freshRes = engine.parseDocumentPage(sampleHtml, opts, freshCatalog);
+        Article freshArticle = freshRes.articles().get(0);
+        assertEquals("Publisher dari HTML Garuda harus tersimpan di katalog",
+                "LPPM STAI Darussalam",
+                freshCatalog.resolveOrigin(freshArticle.url(), freshArticle.journal()));
+
+        // 7. Uji pembentukan URL parameter select=author dan pub=
+        GarudaSearchEngine.SearchOptions authorOnlyOpt = new GarudaSearchEngine.SearchOptions(
+                "", "author", "", "Romi Satria Wahono", "", "ALL", "ALL", null, null, 1);
+        assertEquals("URL pencarian penulis saja harus memakai select=author",
+                "https://garuda.kemdiktisaintek.go.id/documents?q=Romi+Satria+Wahono&select=author",
+                engine.buildSearchUrl(authorOnlyOpt));
+
+        GarudaSearchEngine.SearchOptions affilOpt = new GarudaSearchEngine.SearchOptions(
+                "machine learning", "title", "", "", "Universitas Brawijaya", "ALL", "ALL", 2022, 2025, 2);
+        assertEquals("URL pencarian afiliasi harus memakai pub=",
+                "https://garuda.kemdiktisaintek.go.id/documents?q=machine+learning&pub=Universitas+Brawijaya&from=2022&to=2025&page=2",
+                engine.buildSearchUrl(affilOpt));
+
+        // 8. Uji pencocokan nama penulis (urutan Last, First, penulis ke-2, dan inisial)
+        assertTrue("Cocok dengan format Last, First pada penulis kedua",
+                GarudaSearchEngine.matchesAuthor("Chandra, Jaya; Wahono, Romi Satria", "Romi Satria Wahono"));
+        assertTrue("Cocok dengan inisial nama depan",
+                GarudaSearchEngine.matchesAuthor("Suhartono, Bambang", "B. Suhartono"));
+        assertFalse("Tidak boleh mencampur token lintas penulis berbeda",
+                GarudaSearchEngine.matchesAuthor("Bambang Wijaya; Andi Suhartono", "B. Suhartono"));
+
+        // 9. Uji pemfilteran spesifik Penulis, Afiliasi, Jurnal, dan Kata Kunci+Penulis pada parseDocumentPage
+        GarudaSearchEngine.SearchOptions authorMatchOpt = new GarudaSearchEngine.SearchOptions(
+                "politik", "author", "", "Shodikin", "", "ALL", "ALL", null, null, 1);
+        assertEquals("Artikel dengan penulis kedua Shodikin & kata kunci politik harus lolos",
+                1, engine.parseDocumentPage(sampleHtml, authorMatchOpt, freshCatalog).articles().size());
+
+        GarudaSearchEngine.SearchOptions authorMissOpt = new GarudaSearchEngine.SearchOptions(
+                "politik", "author", "", "Widyaningsih", "", "ALL", "ALL", null, null, 1);
+        assertEquals("Artikel tanpa penulis Widyaningsih harus ditolak",
+                0, engine.parseDocumentPage(sampleHtml, authorMissOpt, freshCatalog).articles().size());
+
+        GarudaSearchEngine.SearchOptions affilMatchOpt = new GarudaSearchEngine.SearchOptions(
+                "politik", "title", "", "", "STAI Darussalam", "ALL", "ALL", null, null, 1);
+        assertEquals("Artikel dari afiliasi STAI Darussalam harus lolos",
+                1, engine.parseDocumentPage(sampleHtml, affilMatchOpt, freshCatalog).articles().size());
+
+        GarudaSearchEngine.SearchOptions affilMissOpt = new GarudaSearchEngine.SearchOptions(
+                "politik", "title", "", "", "Universitas Brawijaya", "ALL", "ALL", null, null, 1);
+        assertEquals("Artikel dari afiliasi berbeda harus ditolak",
+                0, engine.parseDocumentPage(sampleHtml, affilMissOpt, freshCatalog).articles().size());
+
+        GarudaSearchEngine.SearchOptions journalMatchOpt = new GarudaSearchEngine.SearchOptions(
+                "politik", "title", "Pengembangan Profesi", "", "", "ALL", "ALL", null, null, 1);
+        assertEquals("Artikel dari jurnal Pengembangan Profesi harus lolos",
+                1, engine.parseDocumentPage(sampleHtml, journalMatchOpt, freshCatalog).articles().size());
+
+        GarudaSearchEngine.SearchOptions journalMissOpt = new GarudaSearchEngine.SearchOptions(
+                "politik", "title", "Jurnal Informatika", "", "", "ALL", "ALL", null, null, 1);
+        assertEquals("Artikel dari jurnal lain harus ditolak",
+                0, engine.parseDocumentPage(sampleHtml, journalMissOpt, freshCatalog).articles().size());
     }
 }

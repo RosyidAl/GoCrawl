@@ -36,5 +36,53 @@ public class SearchControllerTest {
         assertTrue("Sumber kosong harus menghasilkan event unavailable", events.contains("unavailable"));
         assertFalse("Controller tanpa sumber tidak boleh menjalankan worker", controller.isRunning());
         assertEquals("Halaman awal kosong harus stabil", 0, controller.visiblePage().articles().size());
+
+        // Uji Request dengan Nama Penulis saja (tanpa kata kunci utama)
+        SearchController.Request authorOnlyReq = new SearchController.Request(
+                "", "", "  Romi Satria Wahono  ", "", "ALL", null, null, 10);
+        assertTrue("Pencarian penulis saja harus dianggap punya input kueri", authorOnlyReq.hasQueryInput());
+        assertTrue("Pencarian penulis harus mengaktifkan pemindaian terfilter", authorOnlyReq.requiresFilteredScan());
+        assertEquals("Nama penulis ternormalisasi", "Romi Satria Wahono", authorOnlyReq.author());
+
+        // Uji validasi try-catch GoCrawlGui.validateSearchInputs
+        boolean emptyThrew = false;
+        try {
+            GoCrawlGui.validateSearchInputs("", "", "", "");
+        } catch (IllegalArgumentException ex) {
+            emptyThrew = true;
+        }
+        assertTrue("Semua kolom kosong harus melempar IllegalArgumentException", emptyThrew);
+
+        boolean affilOnlyThrew = false;
+        try {
+            GoCrawlGui.validateSearchInputs("", "", "", "Universitas Brawijaya");
+        } catch (IllegalArgumentException ex) {
+            affilOnlyThrew = true;
+        }
+        assertTrue("Hanya mengisi Afiliasi tanpa kata kunci utama harus melempar IllegalArgumentException", affilOnlyThrew);
+
+        boolean journalOnlyThrew = false;
+        try {
+            GoCrawlGui.validateSearchInputs("", "Jurnal Sistem Informasi", "", "");
+        } catch (IllegalArgumentException ex) {
+            journalOnlyThrew = true;
+        }
+        assertTrue("Hanya mengisi Jurnal tanpa kata kunci utama harus melempar IllegalArgumentException", journalOnlyThrew);
+
+        boolean authorOnlyThrew = false;
+        try {
+            GoCrawlGui.validateSearchInputs("", "", "B. Suhartono", "");
+        } catch (IllegalArgumentException ex) {
+            authorOnlyThrew = true;
+        }
+        assertFalse("Mengisi Nama Penulis saja harus lolos validasi tanpa exception", authorOnlyThrew);
+
+        boolean fullSpecificThrew = false;
+        try {
+            GoCrawlGui.validateSearchInputs("machine learning", "Teknologi", "Wahono", "Universitas Brawijaya");
+        } catch (IllegalArgumentException ex) {
+            fullSpecificThrew = true;
+        }
+        assertFalse("Kombinasi lengkap kata kunci + filter spesifik harus lolos validasi", fullSpecificThrew);
     }
 }

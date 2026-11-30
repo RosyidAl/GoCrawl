@@ -1,5 +1,6 @@
 package id.gocrawl.crawler;
 
+import id.gocrawl.filter.QualityGate;
 import id.gocrawl.filter.TextSanitizer;
 import id.gocrawl.model.Article;
 import id.gocrawl.model.Journal;
@@ -97,12 +98,27 @@ public final class GarudaSearchEngine {
 
     public record SearchOptions(
             String keyword,
+            String searchBy,
+            String journalFilter,
+            String authorFilter,
+            String affiliationFilter,
             String subjectScopeId,
             String minSintaRank,
             Integer fromYear,
             Integer toYear,
             int page
     ) {
+        public SearchOptions(
+                String keyword,
+                String subjectScopeId,
+                String minSintaRank,
+                Integer fromYear,
+                Integer toYear,
+                int page
+        ) {
+            this(keyword, "title", "", "", "", subjectScopeId, minSintaRank, fromYear, toYear, page);
+        }
+
         public static SearchOptions of(String keyword) {
             return new SearchOptions(keyword, "ALL", "ALL", null, null, 1);
         }
@@ -117,17 +133,28 @@ public final class GarudaSearchEngine {
     ) {}
 
     /**
-     * Menjalankan kueri pencarian dokumen ke Portal Garuda untuk satu halaman tertentu.
-     * Diberi jeda minimum antar-request dan retry ber-backoff bila kena pembatasan (403/429/5xx).
+     * Menyusun URL endpoint `/documents` Portal Garuda sesuai mode pencarian
+     * (`select=author` untuk penulis, `pub=` untuk afiliasi/penerbit, serta rentang tahun).
      */
-    public synchronized PageResult searchPage(SearchOptions options, JournalCatalog catalog) throws IOException, InterruptedException {
-        if (options.keyword() == null || options.keyword().isBlank()) {
-            return new PageResult(Collections.emptyList(), 0, 0, 0, false);
-        }
+    public String buildSearchUrl(SearchOptions options) {
+        boolean byAuthor = "author".equalsIgnoreCase(options.searchBy())
+                || ((options.keyword() == null || options.keyword().isBlank())
+                && options.authorFilter() != null && !options.authorFilter().isBlank());
+
+        String primaryQuery = byAuthor && options.authorFilter() != null && !options.authorFilter().isBlank()
+                ? options.authorFilter().strip()
+                : (options.keyword() == null ? "" : options.keyword().strip());
 
         StringBuilder urlBuilder = new StringBuilder(baseUrl).append("/documents?q=")
-                .append(URLEncoder.encode(options.keyword().strip(), StandardCharsets.UTF_8));
+                .append(URLEncoder.encode(primaryQuery, StandardCharsets.UTF_8));
 
+        if (byAuthor) {
+            urlBuilder.append("&select=author");
+        }
+        if (options.affiliationFilter() != null && !options.affiliationFilter().isBlank()) {
+            urlBuilder.append("&pub=")
+                    .append(URLEncoder.encode(options.affiliationFilter().strip(), StandardCharsets.UTF_8));
+        }
         if (options.fromYear() != null) {
             urlBuilder.append("&from=").append(options.fromYear());
         }
@@ -137,8 +164,21 @@ public final class GarudaSearchEngine {
         if (options.page() > 1) {
             urlBuilder.append("&page=").append(options.page());
         }
+        return urlBuilder.toString();
+    }
 
-        String targetUrl = urlBuilder.toString();
+    /**
+     * Menjalankan kueri pencarian dokumen ke Portal Garuda untuk satu halaman tertentu.
+     * Diberi jeda minimum antar-request dan retry ber-backoff bila kena pembatasan (403/429/5xx).
+     */
+    public synchronized PageResult searchPage(SearchOptions options, JournalCatalog catalog) throws IOException, InterruptedException {
+        boolean hasKeyword = options.keyword() != null && !options.keyword().isBlank();
+        boolean hasAuthor = options.authorFilter() != null && !options.authorFilter().isBlank();
+        if (!hasKeyword && !hasAuthor) {
+            return new PageResult(Collections.emptyList(), 0, 0, 0, false);
+        }
+
+        String targetUrl = buildSearchUrl(options);
         HttpRequest request = HttpRequest.newBuilder(URI.create(targetUrl))
                 .header("User-Agent", USER_AGENT)
                 .header("Accept", "text/html,application/xhtml+xml,application/xml;q=0.9,*/*;q=0.8")
@@ -201,6 +241,37 @@ public final class GarudaSearchEngine {
         for (Element item : items) {
             Article article = parseArticleItem(item, catalog);
             if (article == null || article.title().isBlank()) continue;
+
+            // Evaluasi Kata Kunci Utama bila mode pencarian dasar adalah select=author
+            if ("author".equalsIgnoreCase(options.searchBy())
+                    && options.keyword() != null && !options.keyword().isBlank()) {
+                if (!QualityGate.matchesKeyword(article.title(), article.abstractText(), article.keywords(), options.keyword())) {
+                    continue;
+                }
+            }
+
+            // Evaluasi Filter Nama Penulis jika ditentukan
+            if (options.authorFilter() != null && !options.authorFilter().isBlank()) {
+                if (!matchesAuthor(article.authors(), options.authorFilter())) {
+                    continue;
+                }
+            }
+
+            // Evaluasi Filter Nama Jurnal jika ditentukan
+            if (options.journalFilter() != null && !options.journalFilter().isBlank()) {
+                if (!matchesJournal(article.journal(), options.journalFilter())) {
+                    continue;
+                }
+            }
+
+            // Evaluasi Filter Afiliasi / Institusi jika ditentukan
+            if (options.affiliationFilter() != null && !options.affiliationFilter().isBlank()) {
+                String itemPub = extractItemPublisher(item);
+                String origin = catalog != null ? catalog.resolveOrigin(article.url(), article.journal()) : "";
+                if (!matchesAffiliation(itemPub, origin, article.url(), options.affiliationFilter())) {
+                    continue;
+                }
+            }
 
             // Evaluasi Rentang Tahun jika ditentukan
             if (options.fromYear() != null || options.toYear() != null) {
@@ -301,16 +372,7 @@ public final class GarudaSearchEngine {
         }
 
         // 4. Asal Penerbit (Publisher)
-        String publisher = "-";
-        for (int i = 0; i < subtitleEls.size(); i++) {
-            Element sub = subtitleEls.get(i);
-            if (sub.text().toLowerCase(Locale.ROOT).contains("publisher")) {
-                if (i + 1 < subtitleEls.size()) {
-                    publisher = subtitleEls.get(i + 1).text().strip();
-                    break;
-                }
-            }
-        }
+        String publisher = extractItemPublisher(item);
 
         // 5. Tautan & DOI
         String url = "";
@@ -347,9 +409,11 @@ public final class GarudaSearchEngine {
             abstractText = TextSanitizer.clean(rawAbs);
         }
 
-        // 7. Pengayaan dari Master Catalog lokal jika tersedia
+        // 7. Simpan & perkaya informasi Publisher ke Master Catalog lokal jika tersedia
         if (catalog != null) {
-            if (publisher.equals("-") || publisher.isBlank()) {
+            if (!publisher.equals("-") && !publisher.isBlank()) {
+                catalog.rememberPublisher(url, journalName, publisher);
+            } else {
                 publisher = catalog.resolveOrigin(url, journalName);
             }
         }
@@ -358,6 +422,95 @@ public final class GarudaSearchEngine {
         String keywords = "";
 
         return new Article(title, authors, year, journalName, url, abstractText, doi, published, keywords);
+    }
+
+    private static String extractItemPublisher(Element item) {
+        if (item == null) return "-";
+        Elements subtitleEls = item.select(".subtitle-article");
+        for (int i = 0; i < subtitleEls.size(); i++) {
+            String subText = subtitleEls.get(i).text().strip();
+            if (subText.toLowerCase(Locale.ROOT).contains("publisher")) {
+                String inlinePub = subText.replaceFirst("(?i)^.*publisher\\s*:\\s*", "").strip();
+                if (!inlinePub.isEmpty() && !inlinePub.equals("-")) {
+                    return inlinePub;
+                }
+                if (i + 1 < subtitleEls.size()) {
+                    String nextPub = subtitleEls.get(i + 1).text().strip();
+                    if (!nextPub.isEmpty()) {
+                        return nextPub;
+                    }
+                }
+            }
+        }
+        return "-";
+    }
+
+    /**
+     * Mencocokkan daftar penulis artikel (dipisah ';', mendukung format "Last, First" maupun "First Last"
+     * serta inisial seperti "B. Suhartono") terhadap kueri nama penulis.
+     */
+    public static boolean matchesAuthor(String articleAuthors, String authorQuery) {
+        if (authorQuery == null || authorQuery.isBlank()) return true;
+        if (articleAuthors == null || articleAuthors.isBlank() || articleAuthors.equals("-")) return false;
+
+        String[] authorEntries = articleAuthors.split(";");
+        String[] queryAlternatives = authorQuery.split("(?i)\\s*;\\s*|\\s+\\bor\\b\\s+");
+
+        for (String alt : queryAlternatives) {
+            List<String> qTokens = Arrays.stream(alt.toLowerCase(Locale.ROOT).split("[\\s.,]+"))
+                    .map(String::strip)
+                    .filter(s -> !s.isEmpty())
+                    .toList();
+            if (qTokens.isEmpty()) continue;
+
+            for (String entry : authorEntries) {
+                List<String> entryWords = Arrays.stream(entry.toLowerCase(Locale.ROOT).split("[\\s.,]+"))
+                        .map(String::strip)
+                        .filter(s -> !s.isEmpty())
+                        .toList();
+                if (entryWords.isEmpty()) continue;
+
+                boolean allMatchSingleAuthor = qTokens.stream().allMatch(qt ->
+                        entryWords.stream().anyMatch(ew -> qt.length() == 1 ? ew.startsWith(qt) : ew.contains(qt))
+                );
+                if (allMatchSingleAuthor) {
+                    return true;
+                }
+            }
+        }
+        return false;
+    }
+
+    public static boolean matchesJournal(String articleJournal, String journalQuery) {
+        if (journalQuery == null || journalQuery.isBlank()) return true;
+        if (articleJournal == null || articleJournal.isBlank() || articleJournal.equals("-")) return false;
+        String haystack = articleJournal.toLowerCase(Locale.ROOT);
+        for (String group : journalQuery.split("(?i)\\s*,\\s*|\\s+\\bor\\b\\s+")) {
+            List<String> tokens = Arrays.stream(group.toLowerCase(Locale.ROOT).split("\\s+"))
+                    .filter(s -> !s.isBlank())
+                    .toList();
+            if (!tokens.isEmpty() && tokens.stream().allMatch(haystack::contains)) {
+                return true;
+            }
+        }
+        return false;
+    }
+
+    public static boolean matchesAffiliation(String publisher, String origin, String url, String affiliationQuery) {
+        if (affiliationQuery == null || affiliationQuery.isBlank()) return true;
+        String haystack = ((publisher == null ? "" : publisher) + " "
+                + (origin == null ? "" : origin) + " "
+                + (url == null ? "" : url)).toLowerCase(Locale.ROOT);
+        if (haystack.isBlank()) return false;
+        for (String group : affiliationQuery.split("(?i)\\s*,\\s*|\\s+\\bor\\b\\s+")) {
+            List<String> tokens = Arrays.stream(group.toLowerCase(Locale.ROOT).split("\\s+"))
+                    .filter(s -> !s.isBlank())
+                    .toList();
+            if (!tokens.isEmpty() && tokens.stream().allMatch(haystack::contains)) {
+                return true;
+            }
+        }
+        return false;
     }
 
     public static String extractYear(String text) {
