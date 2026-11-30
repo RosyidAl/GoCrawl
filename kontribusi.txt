@@ -1,0 +1,36 @@
+KONTRIBUSI ANGGOTA KELOMPOK 9
+Proyek Akhir Pemrograman Berorientasi Objek — GoCrawl
+Program Studi Informatika, Universitas Sebelas Maret (2026)
+
+====================================================================
+
+1. Rosyid Al Ansorri (L0125065)
+   Peran: Perancangan Arsitektur & Pengembangan Aplikasi
+   Kontribusi:
+   - Merancang struktur paket dan arsitektur aplikasi desktop GoCrawl.
+   - Mengimplementasikan modul crawler (Garuda & OJS), katalog jurnal,
+     resolusi akreditasi SINTA, pembersihan metadata, dan penyimpanan koleksi.
+   - Membangun antarmuka pengguna (Swing) serta menyiapkan paket rilis
+     (.jar dan installer .exe).
+   - Turut membantu menyusun draf awal laporan dan presentasi serta
+     mengatur pembagian tugas anggota kelompok.
+
+2. Daffabian Farel Rizky Putra (L0125134)
+   Peran: Penyusunan Laporan, Presentasi & Dokumentasi Proyek
+   Kontribusi:
+   - Menyusun laporan makalah proyek akhir secara terstruktur mulai dari
+     latar belakang, pembahasan fitur, hingga kesimpulan dan saran.
+   - Mendokumentasikan alur kerja aplikasi dan keterkaitan kelas dengan
+     konsep Pemrograman Berorientasi Objek berdasarkan implementasi aktual.
+   - Turut menyusun slide presentasi serta menyelaraskan isi laporan
+     dengan hasil pengembangan aplikasi.
+
+3. Arjuna Bagus Wicaksono (L0125005)
+   Peran: Pengujian Aplikasi (Testing) & Penyusunan Presentasi
+   Kontribusi:
+   - Melakukan pengujian fungsional pada aplikasi selama tahap pengembangan,
+     mencakup fitur pencarian, filter lanjutan, koleksi, dan ekspor data.
+   - Mengecek konsistensi tampilan dan interaksi antarmuka pada berbagai
+     skenario pencarian (Garuda dan sumber OJS).
+   - Mencatat kendala, memberikan masukan perbaikan selama iterasi
+     pengembangan, serta turut menyusun slide presentasi.
