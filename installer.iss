@@ -1,12 +1,12 @@
 [Setup]
 AppName=GoCrawl Desktop
-AppVersion=1.0.1
+AppVersion=1.0.2
 AppPublisher=GoCrawl
 DefaultDirName={localappdata}\Programs\GoCrawl
 DefaultGroupName=GoCrawl Desktop
 PrivilegesRequired=lowest
 OutputDir=dist
-OutputBaseFilename=GoCrawl-Setup-1.0.1
+OutputBaseFilename=GoCrawl-Setup-1.0.2
 Compression=lzma2
 SolidCompression=yes
 WizardStyle=modern

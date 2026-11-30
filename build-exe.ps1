@@ -27,7 +27,7 @@ jpackage `
     --main-class id.gocrawl.Main `
     --dest $distDir `
     --java-options "-Djavax.net.ssl.trustStoreType=Windows-ROOT" `
-    --app-version "1.0.1" `
+    --app-version "1.0.2" `
     --vendor "GoCrawl"
 if ($LASTEXITCODE -ne 0) {
     throw "jpackage gagal (exit code: $LASTEXITCODE)."
