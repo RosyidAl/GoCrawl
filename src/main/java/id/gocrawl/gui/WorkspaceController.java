@@ -1,7 +1,7 @@
 package id.gocrawl.gui;
 
-import id.gocrawl.Article;
-import id.gocrawl.ArticleStorage;
+import id.gocrawl.model.Article;
+import id.gocrawl.storage.ArticleStorage;
 
 import java.io.IOException;
 import java.nio.charset.StandardCharsets;

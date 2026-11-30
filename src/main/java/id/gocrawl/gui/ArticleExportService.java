@@ -1,7 +1,7 @@
 package id.gocrawl.gui;
 
-import id.gocrawl.Article;
-import id.gocrawl.JournalCatalog;
+import id.gocrawl.crawler.JournalCatalog;
+import id.gocrawl.model.Article;
 
 import java.io.BufferedWriter;
 import java.io.IOException;

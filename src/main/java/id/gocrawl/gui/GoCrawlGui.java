@@ -1,9 +1,10 @@
 package id.gocrawl.gui;
 
 import com.formdev.flatlaf.FlatLightLaf;
-import id.gocrawl.CrawlSource;
-import id.gocrawl.CrawlSourceStore;
-import id.gocrawl.*;
+import id.gocrawl.crawler.*;
+import id.gocrawl.filter.*;
+import id.gocrawl.model.*;
+import id.gocrawl.storage.*;
 
 import javax.swing.*;
 import javax.swing.border.EmptyBorder;

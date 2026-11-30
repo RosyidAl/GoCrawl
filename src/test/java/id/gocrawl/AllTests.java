@@ -1,5 +1,14 @@
 package id.gocrawl;
 
+import id.gocrawl.crawler.GarudaSearchEngineTest;
+import id.gocrawl.crawler.GarudaSubjectTest;
+import id.gocrawl.crawler.JournalCatalogTest;
+import id.gocrawl.filter.DeduplicationEngineTest;
+import id.gocrawl.filter.QualityGateTest;
+import id.gocrawl.filter.TextSanitizerTest;
+import id.gocrawl.filter.UrlFilterTest;
+import id.gocrawl.storage.CitationExporterTest;
+
 public class AllTests {
 
     public static void main(String[] args) {

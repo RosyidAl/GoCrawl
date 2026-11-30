@@ -1,8 +1,8 @@
 package id.gocrawl.gui;
 
-import id.gocrawl.Article;
-import id.gocrawl.CitationExporter;
-import id.gocrawl.JournalCatalog;
+import id.gocrawl.crawler.JournalCatalog;
+import id.gocrawl.model.Article;
+import id.gocrawl.storage.CitationExporter;
 
 import javax.swing.*;
 import javax.swing.border.CompoundBorder;

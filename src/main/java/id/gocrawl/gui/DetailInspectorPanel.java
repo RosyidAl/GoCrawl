@@ -1,7 +1,9 @@
 package id.gocrawl.gui;
 
-import id.gocrawl.Article;
-import id.gocrawl.JournalCatalog;
+import id.gocrawl.crawler.GarudaSubject;
+import id.gocrawl.crawler.JournalCatalog;
+import id.gocrawl.model.Article;
+import id.gocrawl.model.Journal;
 import org.jsoup.Jsoup;
 import org.jsoup.nodes.Document;
 import org.jsoup.nodes.Element;
@@ -317,17 +319,17 @@ public class DetailInspectorPanel extends JPanel {
 
         String subject = "-";
         if (catalog != null) {
-            id.gocrawl.Journal j = catalog.findByUrlOrHost(article.url());
+            Journal j = catalog.findByUrlOrHost(article.url());
             if (j == null) {
                 j = catalog.findByName(article.journal());
             }
             if (j != null) {
                 String subId = j.subjectId();
                 if ((subId == null || subId.isBlank() || subId.equals("-")) && j.subjectName() != null && !j.subjectName().isBlank()) {
-                    subId = id.gocrawl.GarudaSubject.resolveSubjectId(j.subjectName());
+                    subId = GarudaSubject.resolveSubjectId(j.subjectName());
                 }
                 if (subId != null && !subId.isBlank() && !subId.equals("-")) {
-                    String label = id.gocrawl.GarudaSubject.getDisplayLabel(subId);
+                    String label = GarudaSubject.getDisplayLabel(subId);
                     if (label != null && !label.equals("Unknown Subject")) {
                         subject = label;
                     }

@@ -1,7 +1,7 @@
 package id.gocrawl.gui;
 
-import id.gocrawl.CrawlSource;
-import id.gocrawl.CrawlSourceStore;
+import id.gocrawl.crawler.CrawlSourceStore;
+import id.gocrawl.model.CrawlSource;
 import org.jsoup.Jsoup;
 import org.jsoup.nodes.Document;
 import org.jsoup.nodes.Element;

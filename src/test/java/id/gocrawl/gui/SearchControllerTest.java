@@ -1,6 +1,6 @@
 package id.gocrawl.gui;
 
-import id.gocrawl.JournalCatalog;
+import id.gocrawl.crawler.JournalCatalog;
 
 import java.nio.file.Path;
 import java.util.ArrayList;

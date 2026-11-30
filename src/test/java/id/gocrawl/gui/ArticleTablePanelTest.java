@@ -1,8 +1,8 @@
 package id.gocrawl.gui;
 
 import com.formdev.flatlaf.FlatLightLaf;
-import id.gocrawl.Article;
-import id.gocrawl.JournalCatalog;
+import id.gocrawl.crawler.JournalCatalog;
+import id.gocrawl.model.Article;
 
 import javax.swing.*;
 import javax.swing.text.JTextComponent;

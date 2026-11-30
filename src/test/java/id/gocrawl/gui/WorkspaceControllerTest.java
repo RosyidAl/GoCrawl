@@ -1,6 +1,6 @@
 package id.gocrawl.gui;
 
-import id.gocrawl.Article;
+import id.gocrawl.model.Article;
 
 import java.io.IOException;
 import java.nio.file.Files;

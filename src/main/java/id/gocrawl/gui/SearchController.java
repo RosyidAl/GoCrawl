@@ -1,11 +1,15 @@
 package id.gocrawl.gui;
 
-import id.gocrawl.Article;
-import id.gocrawl.CrawlSource;
-import id.gocrawl.CrawlSourceStore;
-import id.gocrawl.GarudaSearchEngine;
-import id.gocrawl.JournalCatalog;
-import id.gocrawl.OjsCrawler;
+import id.gocrawl.crawler.CrawlSourceStore;
+import id.gocrawl.crawler.GarudaSearchEngine;
+import id.gocrawl.crawler.JournalCatalog;
+import id.gocrawl.crawler.OjsCrawler;
+import id.gocrawl.filter.DeduplicationEngine;
+import id.gocrawl.filter.QualityGate;
+import id.gocrawl.filter.TextSanitizer;
+import id.gocrawl.filter.UrlFilter;
+import id.gocrawl.model.Article;
+import id.gocrawl.model.CrawlSource;
 
 import javax.swing.SwingWorker;
 import java.nio.file.Path;

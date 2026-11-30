@@ -8,68 +8,28 @@
     "garudaId": "10419"
   },
   {
-    "queryKey": "eduthinkjurnalpemikiranpendidikanislam",
-    "journalName": "EDUTHINK: Jurnal Pemikiran Pendidikan Islam",
+    "queryKey": "journalofcomprehensivescience",
+    "journalName": "Journal of Comprehensive Science",
     "sintaRank": "-",
     "publisher": "-",
     "ojsUrl": "-",
     "garudaId": "-"
   },
   {
-    "queryKey": "jurnalansirupaijurnalpengembanganprofesigurupendidikanagamaislam",
-    "journalName": "JURNAL ANSIRU PAI : Jurnal Pengembangan Profesi Guru Pendidikan Agama Islam",
+    "queryKey": "jurnalilmiahmahasiswahukumjimhum",
+    "journalName": "Jurnal Ilmiah Mahasiswa Hukum [JIMHUM]",
     "sintaRank": "-",
     "publisher": "-",
     "ojsUrl": "-",
     "garudaId": "-"
   },
   {
-    "queryKey": "jurnalc",
-    "journalName": "Jurnal Civics: Media Kajian Kewarganegaraan",
-    "sintaRank": "S1",
-    "publisher": "Jurusan Pendidikan Kewarganegaraan dan Hukum Fakultas Ilmu Sosial Universitas Negeri Yogyakarta",
-    "ojsUrl": "https://journal.uny.ac.id/index.php/civics/index",
-    "garudaId": "474"
-  },
-  {
-    "queryKey": "jurnalb",
-    "journalName": "Jurnal Biometrika dan Kependudukan",
-    "sintaRank": "S1",
-    "publisher": "Universitas Airlangga",
-    "ojsUrl": "https://e-journal.unair.ac.id/JBK/issue/archive",
-    "garudaId": "8233"
-  },
-  {
-    "queryKey": "jurnalhukumadigama",
-    "journalName": "Jurnal Hukum Adigama",
-    "sintaRank": "-",
-    "publisher": "-",
-    "ojsUrl": "-",
-    "garudaId": "-"
-  },
-  {
-    "queryKey": "infotekjurnalinformatikadanteknologi",
-    "journalName": "Infotek : Jurnal Informatika dan Teknologi",
+    "queryKey": "alhukmijurnalhukumekonomisyariahdankeluargaislam",
+    "journalName": "Al-Hukmi : Jurnal Hukum Ekonomi Syariah dan Keluarga Islam",
     "sintaRank": "S4",
-    "publisher": "Universitas Hamzanwadi",
-    "ojsUrl": "http://e-journal.hamzanwadi.ac.id/index.php/infotek",
-    "garudaId": "18900"
-  },
-  {
-    "queryKey": "jurnalkolaboratifsains",
-    "journalName": "Jurnal Kolaboratif Sains",
-    "sintaRank": "S4",
-    "publisher": "Universitas Muhammadiyah Palu",
-    "ojsUrl": "https://jurnal.unismuhpalu.ac.id/index.php/JKS",
-    "garudaId": "23388"
-  },
-  {
-    "queryKey": "gunungdjaticonferenceseries",
-    "journalName": "Gunung Djati Conference Series",
-    "sintaRank": "-",
-    "publisher": "-",
-    "ojsUrl": "-",
-    "garudaId": "-"
+    "publisher": "Universitas Ibrahimy",
+    "ojsUrl": "https://journal.ibrahimy.ac.id/index.php/alhukmi",
+    "garudaId": "29485"
   },
   {
     "queryKey": "jurnalfilsafatindonesia",
@@ -78,14 +38,6 @@
     "publisher": "LPPM Undiksha",
     "ojsUrl": "https://ejournal.undiksha.ac.id/index.php/JFI/",
     "garudaId": "19364"
-  },
-  {
-    "queryKey": "jurnalkesehatansaintikameditory",
-    "journalName": "Jurnal Kesehatan Saintika Meditory",
-    "sintaRank": "S5",
-    "publisher": "Stikes Syedza Saintika Padang",
-    "ojsUrl": "https://jurnal.syedzasaintika.ac.id/index.php/meditory",
-    "garudaId": "21409"
   },
   {
     "queryKey": "jamastikajurnalmahasiswateknikinformatika",
@@ -120,60 +72,12 @@
     "garudaId": "24197"
   },
   {
-    "queryKey": "jurnala",
-    "journalName": "Jurnal Akuntansi dan Keuangan",
-    "sintaRank": "S1",
-    "publisher": "Universitas Kristen Petra Surabaya",
-    "ojsUrl": "https://jurnalakuntansi.petra.ac.id",
-    "garudaId": "25556"
-  },
-  {
     "queryKey": "konservasihayati",
     "journalName": "Konservasi Hayati",
     "sintaRank": "S3",
     "publisher": "Universitas Bengkulu (UNIB Press)",
     "ojsUrl": "https://ejournal.unib.ac.id/hayati/index",
     "garudaId": "18506"
-  },
-  {
-    "queryKey": "asasjurnalsastra",
-    "journalName": "ASAS : Jurnal Hukum Ekonomi Syariah",
-    "sintaRank": "S4",
-    "publisher": "Universitas Islam Negeri Raden Intan Lampung",
-    "ojsUrl": "http://ejournal.radenintan.ac.id/index.php/asas",
-    "garudaId": "5885"
-  },
-  {
-    "queryKey": "alkainahjournalofislamicstudies",
-    "journalName": "AL-KAINAH: Journal of Islamic Studies",
-    "sintaRank": "-",
-    "publisher": "-",
-    "ojsUrl": "-",
-    "garudaId": "-"
-  },
-  {
-    "queryKey": "jurnalbimapusatpublikasiilmupendidikanbahasadansastra",
-    "journalName": "Jurnal Bima: Pusat Publikasi Ilmu Pendidikan Bahasa dan Sastra",
-    "sintaRank": "S3",
-    "publisher": "Asosiasi Riset Ilmu Pendidikan Indonesia",
-    "ojsUrl": "https://journal.aripi.or.id/index.php/Bima",
-    "garudaId": "32114"
-  },
-  {
-    "queryKey": "journalwartaakab",
-    "journalName": "Warta AKAB",
-    "sintaRank": "S4",
-    "publisher": "Politeknik AKA Bogor",
-    "ojsUrl": "https://jurnal.aka.ac.id/index.php/warta_akab",
-    "garudaId": "22090"
-  },
-  {
-    "queryKey": "technoxplorejurnalilmukomputerdanteknologiinformasi",
-    "journalName": "Techno Xplore : Jurnal Ilmu Komputer dan Teknologi Informasi",
-    "sintaRank": "S5",
-    "publisher": "Universitas Buana Perjuangan Karawang",
-    "ojsUrl": "http://journal.ubpkarawang.ac.id/index.php/TeknikInformatikaSistemInfor/",
-    "garudaId": "16767"
   },
   {
     "queryKey": "netizenjournalofsocietyandbussiness",
@@ -192,20 +96,20 @@
     "garudaId": "-"
   },
   {
+    "queryKey": "asysyariyyahjurnalilmusyariahdanperbankanislam",
+    "journalName": "Asy Syar'iyyah : Jurnal Ilmu Syari'ah dan Perbankan Islam",
+    "sintaRank": "S3",
+    "publisher": "IAIN Syaikh Abdurrahman Siddik Bangka Belitung",
+    "ojsUrl": "https://jurnal.lp2msasbabel.ac.id/index.php/asy/",
+    "garudaId": "19823"
+  },
+  {
     "queryKey": "jurnalkajianbali",
     "journalName": "Jurnal Kajian Bali",
     "sintaRank": "S1",
     "publisher": "Universitas Udayana",
     "ojsUrl": "https://ejournal1.unud.ac.id/index.php/kajianbali",
     "garudaId": "5809"
-  },
-  {
-    "queryKey": "researchinactionforchemistryeducation",
-    "journalName": "Research In Action For Chemistry Education",
-    "sintaRank": "-",
-    "publisher": "-",
-    "ojsUrl": "-",
-    "garudaId": "-"
   },
   {
     "queryKey": "sintesis",
@@ -232,30 +136,6 @@
     "garudaId": "22026"
   },
   {
-    "queryKey": "kresnajurnalrisetdanpengabdianmasyarakat",
-    "journalName": "Kresna: Jurnal Riset dan Pengabdian Masyarakat",
-    "sintaRank": "S4",
-    "publisher": "DRPM Universitas Budi Luhur",
-    "ojsUrl": "https://jurnaldrpm.budiluhur.ac.id/index.php/Kresna",
-    "garudaId": "23384"
-  },
-  {
-    "queryKey": "jurnalintelekdancendikiawannusantara",
-    "journalName": "Jurnal Intelek Dan Cendikiawan Nusantara",
-    "sintaRank": "-",
-    "publisher": "-",
-    "ojsUrl": "-",
-    "garudaId": "-"
-  },
-  {
-    "queryKey": "nusantarajournalforsoutheastasianislamicstudies",
-    "journalName": "Nusantara Journal for Southeast Asian Islamic Studies",
-    "sintaRank": "-",
-    "publisher": "-",
-    "ojsUrl": "-",
-    "garudaId": "-"
-  },
-  {
     "queryKey": "jurnalalmanar",
     "journalName": "Al-Manar : Jurnal Komunikasi dan Pendidikan Islam",
     "sintaRank": "S5",
@@ -280,28 +160,12 @@
     "garudaId": "-"
   },
   {
-    "queryKey": "journalofinformaticselectricalandelectronicsengineering",
-    "journalName": "Journal of Informatics, Electrical and Electronics Engineering",
-    "sintaRank": "-",
-    "publisher": "-",
-    "ojsUrl": "-",
-    "garudaId": "-"
-  },
-  {
     "queryKey": "publikjurnaladministrasipublik",
     "journalName": "@-Publik: Jurnal Administrasi Publik",
     "sintaRank": "-",
     "publisher": "-",
     "ojsUrl": "-",
     "garudaId": "-"
-  },
-  {
-    "queryKey": "eksaktajournalofsciencesanddataanalysis",
-    "journalName": "EKSAKTA: Journal of Sciences and Data Analysis",
-    "sintaRank": "S3",
-    "publisher": "Universitas Islam Indonesia",
-    "ojsUrl": "https://journal.uii.ac.id/Eksakta",
-    "garudaId": "571"
   },
   {
     "queryKey": "jurnalsasindounpam",
@@ -320,30 +184,6 @@
     "garudaId": "14925"
   },
   {
-    "queryKey": "jurnalbegaweteknologiinformasi",
-    "journalName": "Jurnal Begawe Teknologi Informasi",
-    "sintaRank": "S5",
-    "publisher": "Universitas Mataram",
-    "ojsUrl": "http://begawe.unram.ac.id/index.php/JBTI",
-    "garudaId": "24400"
-  },
-  {
-    "queryKey": "khidmatunajurnalpengabdianmasyarakat",
-    "journalName": "Khidmatuna: Jurnal Pengabdian Masyarakat",
-    "sintaRank": "S3",
-    "publisher": "Lembaga Penerbitan, Penelitian dan Pengabdian Masyarakat (LP3M) Institut Agama Islam Syarifuddin Lumajang Indonesia.",
-    "ojsUrl": "https://ejournal.iaisyarifuddin.ac.id/index.php/khidmatuna",
-    "garudaId": "31559"
-  },
-  {
-    "queryKey": "jasie",
-    "journalName": "JASIEK (Jurnal Aplikasi Sains, Informasi, Elektronika dan Komputer)",
-    "sintaRank": "S2",
-    "publisher": "Universitas Merdeka Malang",
-    "ojsUrl": "https://jurnal.unmer.ac.id/index.php/jasiek/",
-    "garudaId": "15921"
-  },
-  {
     "queryKey": "journalofinnovativeandcreativity",
     "journalName": "Journal of Innovative and Creativity",
     "sintaRank": "S5",
@@ -360,76 +200,12 @@
     "garudaId": "-"
   },
   {
-    "queryKey": "islamiccommunicationjournal",
-    "journalName": "Islamic Communication Journal",
-    "sintaRank": "S2",
-    "publisher": "Program Studi Komunikasi dan Penyiaran Islam Fakultas Dakwah dan Komunikasi",
-    "ojsUrl": "https://journal.walisongo.ac.id/index.php/icj",
-    "garudaId": "9602"
-  },
-  {
-    "queryKey": "jurnalmahasiswateknikinformatika",
-    "journalName": "Algoritme Jurnal Mahasiswa Teknik Informatika",
-    "sintaRank": "S4",
-    "publisher": "Universitas Multi Data Palembang",
-    "ojsUrl": "https://jurnal.mdp.ac.id/index.php/algoritme",
-    "garudaId": "24585"
-  },
-  {
-    "queryKey": "indonesianjournalofislamicstudies",
-    "journalName": "Indonesian Journal of Islamic Studies (IJIS)",
-    "sintaRank": "-",
-    "publisher": "-",
-    "ojsUrl": "-",
-    "garudaId": "-"
-  },
-  {
-    "queryKey": "jurnalpendidikanguru",
-    "journalName": "Primary: Jurnal Pendidikan Guru Sekolah Dasar",
-    "sintaRank": "S2",
-    "publisher": "Universitas Riau",
-    "ojsUrl": "https://primary.ejournal.unri.ac.id/index.php/JPFKIP",
-    "garudaId": "6095"
-  },
-  {
     "queryKey": "fountainofinformaticsjournal",
     "journalName": "Fountain of Informatics Journal",
     "sintaRank": "S3",
     "publisher": "Universitas Darussalam Gontor",
     "ojsUrl": "http://ejournal.unida.gontor.ac.id/index.php/FIJ/",
     "garudaId": "9785"
-  },
-  {
-    "queryKey": "jurnalpenginderaanjauhdanpengolahandatacitradigital",
-    "journalName": "Jurnal Penginderaan Jauh dan Pengolahan Data Citra Digital",
-    "sintaRank": "S2",
-    "publisher": "Institut Teknologi Sepuluh Nopember Surabaya",
-    "ojsUrl": "https://journal.its.ac.id/index.php/inderaja/index",
-    "garudaId": "42041"
-  },
-  {
-    "queryKey": "krinokjurnalpendidikansejarahdansejarah",
-    "journalName": "Krinok:Jurnal Linguistik Budaya",
-    "sintaRank": "S5",
-    "publisher": "Universitas Muara Bungo",
-    "ojsUrl": "https://ojs.umb-bungo.ac.id/index.php/Krinok",
-    "garudaId": "22756"
-  },
-  {
-    "queryKey": "qolamunajurnalstudiislam",
-    "journalName": "Qolamuna : Jurnal Studi Islam",
-    "sintaRank": "-",
-    "publisher": "-",
-    "ojsUrl": "-",
-    "garudaId": "-"
-  },
-  {
-    "queryKey": "jurnalmultidisiplinerkapalamada",
-    "journalName": "Jurnal Multidisipliner Kapalamada",
-    "sintaRank": "S5",
-    "publisher": "Pusat Studi Ekonomi Publikasi Ilmiah dan Pengembangan SDM",
-    "ojsUrl": "https://azramedia-indonesia.azramediaindonesia.com/index.php/Kapalamada",
-    "garudaId": "32885"
   },
   {
     "queryKey": "caritajurnalsejarahdanbudaya",
@@ -456,28 +232,12 @@
     "garudaId": "37787"
   },
   {
-    "queryKey": "indonesianjournalofinformaticresearchandsoftwareengineering",
-    "journalName": "Indonesian Journal of Informatic Research and Software Engineering (IJIRSE)",
-    "sintaRank": "-",
-    "publisher": "-",
-    "ojsUrl": "-",
-    "garudaId": "-"
-  },
-  {
     "queryKey": "jejakjurnalpendidikansejarahsejarah",
     "journalName": "JEJAK: Jurnal Ekonomi dan Kebijakan",
     "sintaRank": "S2",
     "publisher": "Universitas Negeri Semarang",
     "ojsUrl": "https://journal.unnes.ac.id/journals/jejak",
     "garudaId": "41389"
-  },
-  {
-    "queryKey": "rabbayanijurnalpendidikandanperadabanislami",
-    "journalName": "RABBAYANI: Jurnal Pendidikan dan Peradaban Islami",
-    "sintaRank": "-",
-    "publisher": "-",
-    "ojsUrl": "-",
-    "garudaId": "-"
   },
   {
     "queryKey": "jurnalmasyarakatdanbudaya",
@@ -512,20 +272,20 @@
     "garudaId": "-"
   },
   {
+    "queryKey": "jurnalhukumlexgeneralis",
+    "journalName": "Jurnal Hukum Lex Generalis",
+    "sintaRank": "S4",
+    "publisher": "CV Rewang Rencang",
+    "ojsUrl": "https://ojs.rewangrencang.com/index.php/JHLG",
+    "garudaId": "19972"
+  },
+  {
     "queryKey": "resolusirekayasateknikinformatikadaninformasi",
     "journalName": "Resolusi: Jurnal Sosial Politik",
     "sintaRank": "S5",
     "publisher": "Universitas Sains Al-Qur'an",
     "ojsUrl": "https://ojs.unsiq.ac.id/index.php/resolusi",
     "garudaId": "18329"
-  },
-  {
-    "queryKey": "jurnalrectumtinjauanyuridispenanganantindakpidana",
-    "journalName": "JURNAL RECTUM: Tinjauan Yuridis Penanganan Tindak Pidana",
-    "sintaRank": "S4",
-    "publisher": "Universitas Darma Agung",
-    "ojsUrl": "http://jurnal.darmaagung.ac.id/index.php/jurnalrectum",
-    "garudaId": "20101"
   },
   {
     "queryKey": "jurnalresti",
@@ -536,14 +296,6 @@
     "garudaId": "10256"
   },
   {
-    "queryKey": "abdimasunwahas",
-    "journalName": "Abdimas UNWAHAS : Jurnal Pengabdian Masyarakat UNWAHAS",
-    "sintaRank": "S5",
-    "publisher": "LP2M Universitas Wahid Hasyim Semarang",
-    "ojsUrl": "https://publikasiilmiah.unwahas.ac.id/index.php/ABD/issue/archive",
-    "garudaId": "16654"
-  },
-  {
     "queryKey": "nusrajurnalpenelitiandanilmupendidikan",
     "journalName": "NUSRA: Jurnal Penelitian dan Ilmu Pendidikan",
     "sintaRank": "S3",
@@ -552,28 +304,12 @@
     "garudaId": "23757"
   },
   {
-    "queryKey": "transformatikajurnalbahasasastradanpengajarannya",
-    "journalName": "Jurnal Transformatika",
-    "sintaRank": "S3",
-    "publisher": "Universitas Semarang",
-    "ojsUrl": "http://journals.usm.ac.id/index.php/transformatika",
-    "garudaId": "7612"
-  },
-  {
     "queryKey": "islamnusantarajournalforthestudyofislamichistoryandculture",
     "journalName": "ISLAM NUSANTARA: Journal for the Study of Islamic History and Culture",
     "sintaRank": "S3",
     "publisher": "Universitas Nahdlatul Ulama Indonesia",
     "ojsUrl": "https://journal.unusia.ac.id/index.php/ISLAMNUSANTARA",
     "garudaId": "21871"
-  },
-  {
-    "queryKey": "emergingstatisticsanddatasciencejournal",
-    "journalName": "Emerging Statistics and Data Science Journal",
-    "sintaRank": "-",
-    "publisher": "-",
-    "ojsUrl": "-",
-    "garudaId": "-"
   },
   {
     "queryKey": "majalahilmiahglobe",
@@ -592,32 +328,8 @@
     "garudaId": "-"
   },
   {
-    "queryKey": "pendasjurnalilmiahpendidikandasar",
-    "journalName": "Pendas : Jurnal Ilmiah Pendidikan Dasar",
-    "sintaRank": "S4",
-    "publisher": "Universitas Pasundan",
-    "ojsUrl": "http://journal.unpas.ac.id/index.php/pendas",
-    "garudaId": "12005"
-  },
-  {
     "queryKey": "ipteq",
     "journalName": "IPTEQ",
-    "sintaRank": "-",
-    "publisher": "-",
-    "ojsUrl": "-",
-    "garudaId": "-"
-  },
-  {
-    "queryKey": "linguaskolastika",
-    "journalName": "Lingua Skolastika",
-    "sintaRank": "-",
-    "publisher": "-",
-    "ojsUrl": "-",
-    "garudaId": "-"
-  },
-  {
-    "queryKey": "pimathematicseducationjournal",
-    "journalName": "Pi: Mathematics Education Journal",
     "sintaRank": "-",
     "publisher": "-",
     "ojsUrl": "-",
@@ -640,14 +352,6 @@
     "garudaId": "-"
   },
   {
-    "queryKey": "jurnalsainsindonesia",
-    "journalName": "Jurnal Bioteknologi & Biosains Indonesia",
-    "sintaRank": "S2",
-    "publisher": "Balai Bioteknologi, Badan Pengkajian dan Penerapan Teknologi (BPPT)",
-    "ojsUrl": "http://ejurnal.bppt.go.id/index.php/JBBI/index",
-    "garudaId": "39277"
-  },
-  {
     "queryKey": "syntaxliteratejurnalilmiahindonesia",
     "journalName": "Syntax Literate Jurnal Ilmiah Indonesia",
     "sintaRank": "-",
@@ -664,68 +368,12 @@
     "garudaId": "-"
   },
   {
-    "queryKey": "jurnalilmiahsisteminformasidanilmukomputer",
-    "journalName": "Jurnal Ilmiah Sistem Informasi dan Ilmu Komputer",
-    "sintaRank": "S5",
-    "publisher": "Barenlitbangda Kabupaten Semarang",
-    "ojsUrl": "http://journal.sinov.id/index.php/juisik",
-    "garudaId": "27462"
-  },
-  {
-    "queryKey": "alaminjurnalilmupendidikandansosialhumaniora",
-    "journalName": "Al-Amin: Jurnal Ilmu Pendidikan dan Sosial Humaniora",
-    "sintaRank": "S5",
-    "publisher": "Universitas Islam Al-Kifayah Riau",
-    "ojsUrl": "https://ejournal.alkifayahriau.ac.id/index.php/alamin",
-    "garudaId": "32804"
-  },
-  {
-    "queryKey": "jagomipajurnalpendidikanmatematikadanipa",
-    "journalName": "JagoMIPA: Jurnal Pendidikan Matematika dan IPA",
-    "sintaRank": "S3",
-    "publisher": "Yayasan Pendidikan Bima Berilmu",
-    "ojsUrl": "https://jurnal.bimaberilmu.com/index.php/jagomipa",
-    "garudaId": "21785"
-  },
-  {
-    "queryKey": "infotekjarjurnalnasionalinformatikadanteknologijaringan",
-    "journalName": "InfoTekJar : Jurnal Nasional Informatika dan Teknologi Jaringan",
-    "sintaRank": "S4",
-    "publisher": "Universitas Islam Sumatera Utara",
-    "ojsUrl": "https://jurnal.uisu.ac.id/index.php/infotekjar",
-    "garudaId": "9538"
-  },
-  {
     "queryKey": "jitel",
     "journalName": "JITEL (Jurnal Ilmiah Telekomunikasi, Elektronika, dan Listrik Tenaga)",
     "sintaRank": "S4",
     "publisher": "Politeknik Negeri Bandung",
     "ojsUrl": "https://jitel.polban.ac.id/jitel",
     "garudaId": "22651"
-  },
-  {
-    "queryKey": "alittihadjurnalpemikirandanhukumislam",
-    "journalName": "Al-Ittihad: Jurnal Pemikiran dan Hukum Islam",
-    "sintaRank": "S5",
-    "publisher": "Sekolah Tinggi Ilmu Syariah Al-Ittihad Bima",
-    "ojsUrl": "https://e-journal.stisbima.ac.id/index.php/ittihad",
-    "garudaId": "16905"
-  },
-  {
-    "queryKey": "refleksi",
-    "journalName": "REFLEKSI",
-    "sintaRank": "S2",
-    "publisher": "Fakultas Ushuluddin UIN Syarif Hidayatullah Jakarta",
-    "ojsUrl": "http://journal.uinjkt.ac.id/index.php/refleksi/index",
-    "garudaId": "4983"
-  },
-  {
-    "queryKey": "khazanahjurnalsejarahdankebudayaanislam",
-    "journalName": "Khazanah: Jurnal Studi Islam dan Humaniora",
-    "sintaRank": "S2",
-    "publisher": "Universitas Islam Negeri Antasari",
-    "ojsUrl": "http://jurnal.uin-antasari.ac.id/index.php/khazanah",
-    "garudaId": "13761"
   },
   {
     "queryKey": "installinformationsystemandtechnologyjournal",
@@ -752,28 +400,12 @@
     "garudaId": "12388"
   },
   {
-    "queryKey": "liwauldakwahjurnalkajiandakwahdanmasyarakatislam",
-    "journalName": "Liwaul Dakwah: Jurnal Kajian Dakwah dan Masyarakat Islam",
-    "sintaRank": "S4",
-    "publisher": "Institut Agama Islam Negeri Lhokseumawe",
-    "ojsUrl": "https://journal.iainlhokseumawe.ac.id/index.php/liwauldakwah",
-    "garudaId": "37432"
-  },
-  {
     "queryKey": "supremasihukum",
     "journalName": "Supremasi Hukum: Jurnal Kajian Ilmu Hukum",
     "sintaRank": "S2",
     "publisher": "Universitas Islam Negeri Sunan Kalijaga Yogyakarta",
     "ojsUrl": "https://ejournal.uin-suka.ac.id/syariah/Supremasi",
     "garudaId": "27436"
-  },
-  {
-    "queryKey": "jurnalintelekinsancendikia",
-    "journalName": "Jurnal Intelek Insan Cendikia",
-    "sintaRank": "-",
-    "publisher": "-",
-    "ojsUrl": "-",
-    "garudaId": "-"
   },
   {
     "queryKey": "tadhkirahjurnalterapanhukumislamdankajianfilsafatsyariah",
@@ -784,36 +416,12 @@
     "garudaId": "-"
   },
   {
-    "queryKey": "jurnalilmiahekonomiislam",
-    "journalName": "Jurnal Ilmiah Ekonomi Islam",
-    "sintaRank": "S3",
-    "publisher": "LPPM STIE AAS Surakarta",
-    "ojsUrl": "http://www.jurnal.stie-aas.ac.id/index.php/jei/",
-    "garudaId": "10171"
-  },
-  {
-    "queryKey": "jurnalhutantropis",
-    "journalName": "Jurnal Hutan Tropis",
-    "sintaRank": "S2",
-    "publisher": "Fakultas Kehutanan Universitas Lambung Mangkurat dan Persatuan Sarjana Kehutanan Indonesia",
-    "ojsUrl": "https://ppjp.ulm.ac.id/journal/index.php/jht/issue/archive",
-    "garudaId": "26073"
-  },
-  {
     "queryKey": "atthariqjurnalstudiislamdanbudaya",
     "journalName": "AT-THARIQ: Jurnal Studi Islam dan Budaya",
     "sintaRank": "S5",
     "publisher": "Rumah Jurnal Sufyan Tsauri",
     "ojsUrl": "https://ejournal.stais.ac.id/index.php/trq",
     "garudaId": "27392"
-  },
-  {
-    "queryKey": "journalofinformationtechnologycomputerscienceandelectricalengineering",
-    "journalName": "Journal of Information Technology, computer science and Electrical Engineering",
-    "sintaRank": "-",
-    "publisher": "-",
-    "ojsUrl": "-",
-    "garudaId": "-"
   },
   {
     "queryKey": "jurnalbiologyeducation",
@@ -824,12 +432,12 @@
     "garudaId": "37147"
   },
   {
-    "queryKey": "ideasjurnalpendidikansosialdanbudaya",
-    "journalName": "IDEAS : Journal on English Language Teaching and Learning, Linguistics and Literature",
-    "sintaRank": "S3",
-    "publisher": "Institut Agama Islam Negeri Palopo",
-    "ojsUrl": "http://ejournal.iainpalopo.ac.id/index.php/ideas/index",
-    "garudaId": "16787"
+    "queryKey": "talimjurnalpendidikanagamaislamdanmanajemenpendidikanislam",
+    "journalName": "Ta lim Jurnal Pendidikan Agama Islam dan Manajemen Pendidikan Islam",
+    "sintaRank": "-",
+    "publisher": "-",
+    "ojsUrl": "-",
+    "garudaId": "-"
   },
   {
     "queryKey": "buletinilmiahsarjanateknikelektro",
@@ -840,12 +448,12 @@
     "garudaId": "16332"
   },
   {
-    "queryKey": "talimjurnalpendidikanagamaislamdanmanajemenpendidikanislam",
-    "journalName": "Ta lim Jurnal Pendidikan Agama Islam dan Manajemen Pendidikan Islam",
-    "sintaRank": "-",
-    "publisher": "-",
-    "ojsUrl": "-",
-    "garudaId": "-"
+    "queryKey": "ideasjurnalpendidikansosialdanbudaya",
+    "journalName": "IDEAS : Journal on English Language Teaching and Learning, Linguistics and Literature",
+    "sintaRank": "S3",
+    "publisher": "Institut Agama Islam Negeri Palopo",
+    "ojsUrl": "http://ejournal.iainpalopo.ac.id/index.php/ideas/index",
+    "garudaId": "16787"
   },
   {
     "queryKey": "rechtsregeljurnalilmuhukum",
@@ -862,22 +470,6 @@
     "publisher": "UNIVERSITAS ISLAM NEGERI KIAI HAJI ACHMAD SIDDIQ JEMBER",
     "ojsUrl": "https://vektor.iain-jember.ac.id/index.php/vtr",
     "garudaId": "22227"
-  },
-  {
-    "queryKey": "jurnalpekommas",
-    "journalName": "Jurnal Pekommas",
-    "sintaRank": "S4",
-    "publisher": "Sekolah Tinggi Multi Media \",
-    "ojsUrl": "https://jurnal.kominfo.go.id/index.php/pekommas/index",
-    "garudaId": "6557"
-  },
-  {
-    "queryKey": "procediaofsocialsciencesandhumanities",
-    "journalName": "Procedia of Social Sciences and Humanities",
-    "sintaRank": "-",
-    "publisher": "-",
-    "ojsUrl": "-",
-    "garudaId": "-"
   },
   {
     "queryKey": "annurjurnalstudiislam",
@@ -904,12 +496,12 @@
     "garudaId": "13469"
   },
   {
-    "queryKey": "jurnalilmukomputerdaninformatika",
-    "journalName": "Khazanah Informatika: Jurnal Ilmu Komputer dan Informatika",
-    "sintaRank": "S2",
-    "publisher": "Muhammadiyah University Press",
-    "ojsUrl": "http://journals.ums.ac.id/index.php/khif",
-    "garudaId": "8568"
+    "queryKey": "muamalahjurnalhukumekonomisyariah",
+    "journalName": "Muamalah",
+    "sintaRank": "S5",
+    "publisher": "Universitas Islam Negeri Raden Fatah Palembang",
+    "ojsUrl": "http://jurnal.radenfatah.ac.id/index.php/Almuamalah",
+    "garudaId": "9520"
   },
   {
     "queryKey": "journalofdatainsights",
@@ -928,60 +520,12 @@
     "garudaId": "12580"
   },
   {
-    "queryKey": "tarikhjournalofislamichistoryandcivilization",
-    "journalName": "Tarikh : Journal of Islamic History and Civilization",
-    "sintaRank": "-",
-    "publisher": "-",
-    "ojsUrl": "-",
-    "garudaId": "-"
-  },
-  {
-    "queryKey": "didaktikjurnalilmiahpgsdstkipsubang",
-    "journalName": "Didaktik : Jurnal Ilmiah PGSD STKIP Subang",
-    "sintaRank": "-",
-    "publisher": "-",
-    "ojsUrl": "-",
-    "garudaId": "-"
-  },
-  {
     "queryKey": "jurnalhakam",
     "journalName": "Hakam : Jurnal Kajian Hukum Islam dan Hukum Ekonomi Islam",
     "sintaRank": "S2",
     "publisher": "Universitas Nurul Jadid Paiton Probolinggo",
     "ojsUrl": "https://ejournal.unuja.ac.id/index.php/hakam",
     "garudaId": "24800"
-  },
-  {
-    "queryKey": "jisipjurnalilmusosialdanpendidikan",
-    "journalName": "JISIP (Jurnal Ilmu Sosial dan Pendidikan)",
-    "sintaRank": "S4",
-    "publisher": "Lembaga Penelitian dan Pendidikan (LPP) Mandala",
-    "ojsUrl": "http://ejournal.mandalanursa.org/index.php/JISIP/issue/archive",
-    "garudaId": "14493"
-  },
-  {
-    "queryKey": "jurnalfarmasetis",
-    "journalName": "Jurnal Farmasetis",
-    "sintaRank": "S4",
-    "publisher": "STIKES Kendal",
-    "ojsUrl": "https://journal2.stikeskendal.ac.id/index.php/far",
-    "garudaId": "29790"
-  },
-  {
-    "queryKey": "malcomindonesianjournalofmachinelearningandcomputerscience",
-    "journalName": "Malcom: Indonesian Journal of Machine Learning and Computer Science",
-    "sintaRank": "S3",
-    "publisher": "Institut Riset dan Publikasi Indonesia",
-    "ojsUrl": "https://journal.irpi.or.id/index.php/malcom",
-    "garudaId": "27540"
-  },
-  {
-    "queryKey": "mathunesajurnalilmiahmatematika",
-    "journalName": "MATHunesa: Jurnal Ilmiah Matematika",
-    "sintaRank": "S4",
-    "publisher": "Universitas Negeri Surabaya",
-    "ojsUrl": "https://ejournal.unesa.ac.id/index.php/mathunesa",
-    "garudaId": "24080"
   },
   {
     "queryKey": "hukumislam",
@@ -992,22 +536,6 @@
     "garudaId": "11468"
   },
   {
-    "queryKey": "jurnalbastra",
-    "journalName": "Sirok Bastra",
-    "sintaRank": "S4",
-    "publisher": "Kantor Bahasa Kepulauan Bangka Belitung",
-    "ojsUrl": "http://sirokbastra.kemdikbud.go.id/index.php/sirokbastra/index",
-    "garudaId": "16276"
-  },
-  {
-    "queryKey": "historiamadaniajurnalilmusejarah",
-    "journalName": "Historia Madania: Jurnal Ilmu Sejarah",
-    "sintaRank": "S3",
-    "publisher": "UIN Sunan Gunung Djati Bandung",
-    "ojsUrl": "https://journal.uinsgd.ac.id/index.php/historia",
-    "garudaId": "18831"
-  },
-  {
     "queryKey": "elfurqaniajurnalushuluddindanilmuilmukeislaman",
     "journalName": "El-Furqania : Jurnal Ushuluddin dan Ilmu-Ilmu Keislaman",
     "sintaRank": "-",
@@ -1016,8 +544,8 @@
     "garudaId": "-"
   },
   {
-    "queryKey": "journalofgoldengenerationeducation",
-    "journalName": "Journal of Golden Generation Education",
+    "queryKey": "islamcontemporaryissues",
+    "journalName": "Islam & Contemporary Issues",
     "sintaRank": "-",
     "publisher": "-",
     "ojsUrl": "-",
@@ -1040,22 +568,6 @@
     "garudaId": "-"
   },
   {
-    "queryKey": "revormajurnalpendidikandanpemikiran",
-    "journalName": "Revorma: Jurnal Pendidikan dan Pemikiran",
-    "sintaRank": "S5",
-    "publisher": "Madrasah Aliyah Negeri 1 Kota Kediri",
-    "ojsUrl": "https://ejournal-revorma.sch.id/index.php/mansa",
-    "garudaId": "35651"
-  },
-  {
-    "queryKey": "bimasterbuletinilmiahmatematikastatistikadanterapannya",
-    "journalName": "BIMASTER : Buletin Ilmiah Matematika, Statistika dan Terapannya",
-    "sintaRank": "-",
-    "publisher": "-",
-    "ojsUrl": "-",
-    "garudaId": "-"
-  },
-  {
     "queryKey": "faiyadhahjournalofislamiceducationmanagement",
     "journalName": "Faiyadhah | Journal of Islamic Education Management",
     "sintaRank": "-",
@@ -1064,12 +576,12 @@
     "garudaId": "-"
   },
   {
-    "queryKey": "jbsijurnalbahasadansastraindonesia",
-    "journalName": "JBSI: Jurnal Bahasa dan Sastra Indonesia",
-    "sintaRank": "S4",
-    "publisher": "Information Technology and Science",
-    "ojsUrl": "https://jurnal.itscience.org/index.php/jbsi",
-    "garudaId": "30176"
+    "queryKey": "jurnaladdustur",
+    "journalName": "Jurnal Ad Dustur",
+    "sintaRank": "-",
+    "publisher": "-",
+    "ojsUrl": "-",
+    "garudaId": "-"
   },
   {
     "queryKey": "journalofresearchandpublicationinnovation",
@@ -1096,22 +608,6 @@
     "garudaId": "-"
   },
   {
-    "queryKey": "ganecswara",
-    "journalName": "GANEC SWARA",
-    "sintaRank": "S4",
-    "publisher": "Yayasan Al-Amin Qalbu",
-    "ojsUrl": "https://jurnal.yalamqa.com/index.php/gara",
-    "garudaId": "14606"
-  },
-  {
-    "queryKey": "raudhahproudtobeprofessional81",
-    "journalName": "Raudhah - Proud To Be Professional مجلد 8 عدد 1",
-    "sintaRank": "-",
-    "publisher": "-",
-    "ojsUrl": "-",
-    "garudaId": "-"
-  },
-  {
     "queryKey": "ihsanikajurnalpendidikanagamaislam",
     "journalName": "IHSANIKA : Jurnal Pendidikan Agama Islam",
     "sintaRank": "-",
@@ -1128,14 +624,6 @@
     "garudaId": "-"
   },
   {
-    "queryKey": "jeeeu",
-    "journalName": "JEEE-U Journal of Electrical and Electronic Engineering-UMSIDA",
-    "sintaRank": "S4",
-    "publisher": "Universitas Muhammadiyah Sidoarjo",
-    "ojsUrl": "https://jeeeu.umsida.ac.id/index.php/jeeeu",
-    "garudaId": "21993"
-  },
-  {
     "queryKey": "arrisalahmediakeislamanpendidikandanhukumislam",
     "journalName": "Ar-Risalah: Media Keislaman, Pendidikan dan Hukum Islam",
     "sintaRank": "S4",
@@ -1144,28 +632,12 @@
     "garudaId": "18841"
   },
   {
-    "queryKey": "paramurobijurnalpendidikanagamaislam",
-    "journalName": "PARAMUROBI: JURNAL PENDIDIKAN AGAMA ISLAM",
-    "sintaRank": "S4",
-    "publisher": "Program Studi Pendidikan Agama Islam Fakultas Ilmu Tarbiyah dan Keguruan UNSIQ Wonosobo",
-    "ojsUrl": "https://ojs.unsiq.ac.id/index.php/paramurobi",
+    "queryKey": "journalofislamiceconomicandlaw",
+    "journalName": "Journal of Islamic Economic and Law (JIEL)",
+    "sintaRank": "-",
+    "publisher": "-",
+    "ojsUrl": "-",
     "garudaId": "-"
-  },
-  {
-    "queryKey": "jurnalstudiagamadanmasyarakat",
-    "journalName": "Jurnal Studi Agama dan Masyarakat",
-    "sintaRank": "S2",
-    "publisher": "Universitas Islam Negeri Palangka Raya",
-    "ojsUrl": "http://e-journal.iain-palangkaraya.ac.id/index.php/jsam",
-    "garudaId": "8978"
-  },
-  {
-    "queryKey": "jurnalsistemteknikindustri",
-    "journalName": "Jurnal Sistem Teknik Industri",
-    "sintaRank": "S4",
-    "publisher": "Universitas Sumatera Utara",
-    "ojsUrl": "https://talenta.usu.ac.id/jsti/index",
-    "garudaId": "16256"
   },
   {
     "queryKey": "pentagonjurnalmatematikadanilmupengetahuanalam",
@@ -1208,36 +680,12 @@
     "garudaId": "32241"
   },
   {
-    "queryKey": "experimentalstudentexperiences",
-    "journalName": "Experimental Student Experiences",
-    "sintaRank": "-",
-    "publisher": "-",
-    "ojsUrl": "-",
-    "garudaId": "-"
-  },
-  {
     "queryKey": "journalofearthenergyengineering",
     "journalName": "Journal of Earth Energy Engineering",
     "sintaRank": "S3",
     "publisher": "UIR Press",
     "ojsUrl": "http://journal.uir.ac.id/index.php/JEEE/",
     "garudaId": "10100"
-  },
-  {
-    "queryKey": "historiaislamicajournalofislamichistoryandcivilization",
-    "journalName": "Historia Islamica: Journal of Islamic History and Civilization",
-    "sintaRank": "S4",
-    "publisher": "Institut Agama Islam Negeri Manado",
-    "ojsUrl": "https://ejournal.iain-manado.ac.id/index.php/historia",
-    "garudaId": "31333"
-  },
-  {
-    "queryKey": "studentscientificcreativityjournal",
-    "journalName": "Student Scientific Creativity Journal",
-    "sintaRank": "S5",
-    "publisher": "Amik Veteran Purwokerto",
-    "ojsUrl": "https://journal.amikveteran.ac.id/index.php/sscj",
-    "garudaId": "29021"
   },
   {
     "queryKey": "jurnalilmiahbiosaintropis",
@@ -1256,40 +704,16 @@
     "garudaId": "15972"
   },
   {
-    "queryKey": "journalofmanagementspecialists",
-    "journalName": "Journal of Management Specialists",
-    "sintaRank": "-",
-    "publisher": "-",
-    "ojsUrl": "-",
-    "garudaId": "-"
-  },
-  {
-    "queryKey": "ieraislamiceducationandresearchacademy",
-    "journalName": "IERA, Islamic Education and Research Academy",
-    "sintaRank": "-",
-    "publisher": "-",
-    "ojsUrl": "-",
-    "garudaId": "-"
+    "queryKey": "logikajurnalpenelitianuniversitaskuningan",
+    "journalName": "Logika : Jurnal Penelitian Universitas Kuningan",
+    "sintaRank": "S5",
+    "publisher": "Universitas Kuningan",
+    "ojsUrl": "https://journal.uniku.ac.id/index.php/logika",
+    "garudaId": "8339"
   },
   {
     "queryKey": "jurnalmatematikakomputasidanstatistika",
     "journalName": "Jurnal Matematika Komputasi dan Statistika",
-    "sintaRank": "-",
-    "publisher": "-",
-    "ojsUrl": "-",
-    "garudaId": "-"
-  },
-  {
-    "queryKey": "multidisciplinaryresearchjournal",
-    "journalName": "ACCELERATION: Multidisciplinary Research Journal",
-    "sintaRank": "S4",
-    "publisher": "PT. Akselerasi Karya Mandiri",
-    "ojsUrl": "https://e-publisher.my.id/index.php/amrj",
-    "garudaId": "37301"
-  },
-  {
-    "queryKey": "journalislamicstudiesofmuhammadiyah",
-    "journalName": "Journal Islamic Studies of Muhammadiyah",
     "sintaRank": "-",
     "publisher": "-",
     "ojsUrl": "-",
@@ -1304,36 +728,12 @@
     "garudaId": "13442"
   },
   {
-    "queryKey": "nuranijurnalstudiagamadanperadabanspiritual",
-    "journalName": "Nurani: Jurnal Kajian Syariah dan Masyarakat",
-    "sintaRank": "S2",
-    "publisher": "Universitas Islam Negeri Raden Fatah Palembang",
-    "ojsUrl": "http://jurnal.radenfatah.ac.id/index.php/Nurani",
-    "garudaId": "7616"
-  },
-  {
     "queryKey": "tasamuhjurnalstudiislam",
     "journalName": "Tasamuh",
     "sintaRank": "S4",
     "publisher": "Fakultas Dakwah dan Ilmu Komunikasi UIN Mataram",
     "ojsUrl": "http://journal.uinmataram.ac.id/index.php/tasamuh",
     "garudaId": "24016"
-  },
-  {
-    "queryKey": "manajerialjurnalinovasimanajemendansupervisipendidikan",
-    "journalName": "Jurnal Manajerial",
-    "sintaRank": "S3",
-    "publisher": "Universitas Muhammadiyah Gresik",
-    "ojsUrl": "http://journal.umg.ac.id/index.php/manajerial/issue/archive",
-    "garudaId": "15263"
-  },
-  {
-    "queryKey": "artikulasijurnalpendidikan",
-    "journalName": "Artikulasi : Jurnal Pendidikan",
-    "sintaRank": "S4",
-    "publisher": "Universitas Simalungun",
-    "ojsUrl": "https://jurnal.usi.ac.id/index.php/artikulasi",
-    "garudaId": "22746"
   },
   {
     "queryKey": "journalofemerginginformationsystemsandbusinessintelligence",
@@ -1352,36 +752,12 @@
     "garudaId": "25684"
   },
   {
-    "queryKey": "jurnalmedikahutama",
-    "journalName": "Jurnal Medika Hutama",
-    "sintaRank": "-",
-    "publisher": "-",
-    "ojsUrl": "-",
-    "garudaId": "-"
-  },
-  {
     "queryKey": "jurnalpenelitianilmupendidikanindonesia",
     "journalName": "Jurnal Penelitian Ilmu Pendidikan Indonesia",
     "sintaRank": "S5",
     "publisher": "Universitas Pahlawan Tuanku Tambusai",
     "ojsUrl": "https://jpion.org/index.php/jpi",
     "garudaId": "28876"
-  },
-  {
-    "queryKey": "jurnalmanajemenpendidikandanilmusosial",
-    "journalName": "Jurnal Manajemen Pendidikan dan Ilmu Sosial (JMPIS)",
-    "sintaRank": "S3",
-    "publisher": "DINASTI REVIEW",
-    "ojsUrl": "https://dinastirev.org/JMPIS",
-    "garudaId": "19612"
-  },
-  {
-    "queryKey": "annadwah",
-    "journalName": "An Nadwah",
-    "sintaRank": "S5",
-    "publisher": "Universitas Islam Negeri Sumatera Utara",
-    "ojsUrl": "http://jurnal.uinsu.ac.id/index.php/nadwah",
-    "garudaId": "15421"
   },
   {
     "queryKey": "plenojure",
@@ -1392,36 +768,12 @@
     "garudaId": "15307"
   },
   {
-    "queryKey": "jurnalalaqidah",
-    "journalName": "JURNAL AL-AQIDAH",
-    "sintaRank": "-",
-    "publisher": "-",
-    "ojsUrl": "-",
-    "garudaId": "-"
-  },
-  {
-    "queryKey": "edukata",
-    "journalName": "EDU-KATA: Jurnal Bahasa, Sastra, dan Pembelajarannya",
-    "sintaRank": "S4",
-    "publisher": "Universitas Islam Darul Ulum",
-    "ojsUrl": "http://e-jurnal.unisda.ac.id/index.php/kata",
-    "garudaId": "11692"
-  },
-  {
     "queryKey": "hoaqjurnalteknologiinformasi",
     "journalName": "HOAQ (High Education of Organization Archive Quality) : Jurnal Teknologi Informasi",
     "sintaRank": "S3",
     "publisher": "Sekolah Tinggi Manajemen Informatika Komputer Uyelindo Kupang",
     "ojsUrl": "https://publikasi.uyelindo.ac.id/index.php/hoaq",
     "garudaId": "21507"
-  },
-  {
-    "queryKey": "jurnalbioslogos",
-    "journalName": "Jurnal Bios Logos",
-    "sintaRank": "S3",
-    "publisher": "Universitas Sam Ratulangi",
-    "ojsUrl": "https://ejournal.unsrat.ac.id/index.php/bioslogos/issue/archive",
-    "garudaId": "1026"
   },
   {
     "queryKey": "jurnalartefak",
@@ -1448,14 +800,6 @@
     "garudaId": "19967"
   },
   {
-    "queryKey": "empirismajurnalpemikirandankebudayaanislam",
-    "journalName": "Empirisma: Jurnal Pemikiran dan Kebudayaan Islam",
-    "sintaRank": "-",
-    "publisher": "-",
-    "ojsUrl": "-",
-    "garudaId": "-"
-  },
-  {
     "queryKey": "islamijahjournalofislamicsocialsciences",
     "journalName": "Islamijah: Journal of Islamic Social Sciences",
     "sintaRank": "S5",
@@ -1464,8 +808,8 @@
     "garudaId": "18159"
   },
   {
-    "queryKey": "jurnalonlinemahasiswabidangpertanian",
-    "journalName": "Jurnal Online Mahasiswa (JOM) Bidang Pertanian",
+    "queryKey": "lawjurnal",
+    "journalName": "Law Jurnal",
     "sintaRank": "-",
     "publisher": "-",
     "ojsUrl": "-",
@@ -1504,12 +848,12 @@
     "garudaId": "-"
   },
   {
-    "queryKey": "alhikmahjournalforreligiousstudies",
-    "journalName": "Al-Hikmah Journal for Religious Studies",
-    "sintaRank": "-",
-    "publisher": "-",
-    "ojsUrl": "-",
-    "garudaId": "-"
+    "queryKey": "journalofshariaeconomyandislamictourism",
+    "journalName": "Journal of Sharia Economy and Islamic Tourism",
+    "sintaRank": "S5",
+    "publisher": "Universitas Muhammadiyah Mataram",
+    "ojsUrl": "https://journal.ummat.ac.id/index.php/jseit",
+    "garudaId": "40717"
   },
   {
     "queryKey": "dinamikapembelajaranjurnalpendidikandanbahasa",
@@ -1528,28 +872,12 @@
     "garudaId": "-"
   },
   {
-    "queryKey": "madanijurnalilmiahmultidisiplin",
-    "journalName": "Madani: Jurnal Pengabdian Masyarakat dan Kewirausahaan",
-    "sintaRank": "S3",
-    "publisher": "Universitas Internasional Batam",
-    "ojsUrl": "https://journal.uib.ac.id/index.php/madani/index",
-    "garudaId": "31776"
-  },
-  {
     "queryKey": "jurnalpenelitianpendidikanipa",
     "journalName": "Jurnal Penelitian Pendidikan IPA (JPPIPA)",
     "sintaRank": "S5",
     "publisher": "Pascasarjana Universitas Mataram",
     "ojsUrl": "http://jppipa.unram.ac.id/index.php/jppipa/index",
     "garudaId": "10942"
-  },
-  {
-    "queryKey": "griyajournalofmathematicseducationandapplication",
-    "journalName": "Griya Journal of Mathematics Education and Application",
-    "sintaRank": "-",
-    "publisher": "-",
-    "ojsUrl": "-",
-    "garudaId": "-"
   },
   {
     "queryKey": "entalpipendidikankimia",
@@ -1568,36 +896,12 @@
     "garudaId": "16838"
   },
   {
-    "queryKey": "procediaofengineeringandlifescience",
-    "journalName": "Procedia of Engineering and Life Science",
+    "queryKey": "dialoglegaljurnalsyariahjurisprudensidantatanegara",
+    "journalName": "Dialog Legal: Jurnal Syariah, Jurisprudensi dan Tata Negara",
     "sintaRank": "-",
     "publisher": "-",
     "ojsUrl": "-",
     "garudaId": "-"
-  },
-  {
-    "queryKey": "jurnalsisfokom",
-    "journalName": "Jurnal Sisfokom (Sistem Informasi dan Komputer)",
-    "sintaRank": "S3",
-    "publisher": "LPPM ISB Atma Luhur",
-    "ojsUrl": "http://jurnal.atmaluhur.ac.id/index.php/sisfokom/index",
-    "garudaId": "12764"
-  },
-  {
-    "queryKey": "tarikhunajurnalsejarahperadabanislam",
-    "journalName": "Tarikhuna: Journal of History and History Education",
-    "sintaRank": "S4",
-    "publisher": "Universitas Islam Negeri Imam Bonjol Padang",
-    "ojsUrl": "https://ejournal.uinib.ac.id/jurnal/index.php/tarikhuna",
-    "garudaId": "21450"
-  },
-  {
-    "queryKey": "jurnalmetamorfosa",
-    "journalName": "METAMORFOSA Journal of Biological Sciences",
-    "sintaRank": "S3",
-    "publisher": "Universitas Udayana",
-    "ojsUrl": "https://ojs.unud.ac.id/index.php/metamorfosa/index",
-    "garudaId": "940"
   },
   {
     "queryKey": "citizenjurnalilmiahmultidisiplinindonesia",
@@ -1616,14 +920,6 @@
     "garudaId": "-"
   },
   {
-    "queryKey": "diglosiajurnalpendidikankebahasaandankesusastraanindonesia",
-    "journalName": "Diglosia: Jurnal Kajian Bahasa, Sastra, dan Pengajarannya",
-    "sintaRank": "S2",
-    "publisher": "Universitas Mulawarman",
-    "ojsUrl": "http://diglosiaunmul.com/index.php/diglosia",
-    "garudaId": "12551"
-  },
-  {
     "queryKey": "inisiasi",
     "journalName": "Inisiasi",
     "sintaRank": "S5",
@@ -1640,36 +936,12 @@
     "garudaId": "29188"
   },
   {
-    "queryKey": "journalofadministrationandinternationaldevelopment",
-    "journalName": "Journal of Administration and International Development",
-    "sintaRank": "S5",
-    "publisher": "Politeknik Imigrasi",
-    "ojsUrl": "https://journal.poltekim.ac.id/jaid",
-    "garudaId": "32658"
-  },
-  {
     "queryKey": "humanisjurnalilmuilmusosialdanhumaniora",
     "journalName": "HUMANIS",
     "sintaRank": "S3",
     "publisher": "Universitas Udayana",
     "ojsUrl": "https://ojs.unud.ac.id/index.php/sastra/issue/archive",
     "garudaId": "44657"
-  },
-  {
-    "queryKey": "studiaeconomicajurnalekonomiislamstudiaeconomicajurnalekonomiislam",
-    "journalName": "Studia Economica: Jurnal Ekonomi Islam",
-    "sintaRank": "S4",
-    "publisher": "Universitas Islam Negeri Sumatera Utara",
-    "ojsUrl": "http://jurnal.uinsu.ac.id/index.php/studiaeconomica",
-    "garudaId": "9286"
-  },
-  {
-    "queryKey": "ecobuss",
-    "journalName": "eCo-Buss",
-    "sintaRank": "S5",
-    "publisher": "Komunitas Dosen Indonesia",
-    "ojsUrl": "https://jurnal.kdi.or.id/index.php/eb",
-    "garudaId": "16637"
   },
   {
     "queryKey": "lisanalhaljurnalpengembanganpemikirandankebudayaan",
@@ -1680,14 +952,6 @@
     "garudaId": "15869"
   },
   {
-    "queryKey": "beritabiologi",
-    "journalName": "Berita Biologi",
-    "sintaRank": "S2",
-    "publisher": "Badan Riset dan Inovasi Nasional",
-    "ojsUrl": "https://ejournal.brin.go.id/berita_biologi",
-    "garudaId": "43421"
-  },
-  {
     "queryKey": "jurnalteknikinformatikadansisteminformasi",
     "journalName": "METHODIKA: Jurnal Teknik Informatika dan Sistem Informasi",
     "sintaRank": "S4",
@@ -1696,36 +960,12 @@
     "garudaId": "13367"
   },
   {
-    "queryKey": "kibascenderawasih",
-    "journalName": "Kibas Cenderawasih : Jurnal Ilmiah Kebahasaan dan Kesastraan",
+    "queryKey": "akademikjurnalmahasiswahumanis",
+    "journalName": "AKADEMIK: Jurnal Mahasiswa Humanis",
     "sintaRank": "S4",
-    "publisher": "Balai Bahasa Provinsi Papua",
-    "ojsUrl": "http://kibascenderawasih.kemdikbud.go.id/index.php/kibas",
-    "garudaId": "23377"
-  },
-  {
-    "queryKey": "jurnalaliqtishad",
-    "journalName": "Al-Iqtishad : Jurnal Ilmu Ekonomi Syariah (Journal of Islamic Economics)",
-    "sintaRank": "S2",
-    "publisher": "Universitas Islam Negeri Syarif Hidayatullah Jakarta",
-    "ojsUrl": "https://journal.uinjkt.ac.id/index.php/iqtishad/index",
-    "garudaId": "6183"
-  },
-  {
-    "queryKey": "alilmiyajurnalpendidikanislam",
-    "journalName": "Al-Ilmiya: Jurnal Pendidikan Islam",
-    "sintaRank": "-",
-    "publisher": "-",
-    "ojsUrl": "-",
-    "garudaId": "-"
-  },
-  {
-    "queryKey": "jurnalteknikkimia",
-    "journalName": "CHEMICA Jurnal Teknik Kimia",
-    "sintaRank": "S2",
-    "publisher": "Program Studi Teknik Kimia, Fakultas Teknologi Industri, Universitas Ahmad Dahlan",
-    "ojsUrl": "http://journal.uad.ac.id/index.php/CHEMICA/",
-    "garudaId": "6018"
+    "publisher": "Perhimpunan Sarjana Ekonomi dan Bisnis",
+    "ojsUrl": "https://ojs.pseb.or.id/index.php/jmh/index",
+    "garudaId": "24666"
   },
   {
     "queryKey": "journalofinternationalmultidisciplinaryresearch",
@@ -1736,44 +976,12 @@
     "garudaId": "36904"
   },
   {
-    "queryKey": "indonesianjournalofhealthinformationmanagement",
-    "journalName": "Indonesian Journal of Health Information Management",
-    "sintaRank": "-",
-    "publisher": "-",
-    "ojsUrl": "-",
-    "garudaId": "-"
-  },
-  {
     "queryKey": "jurnalilmiahwahanapendidikan",
     "journalName": "Jurnal Ilmiah Wahana Pendidikan",
     "sintaRank": "S5",
     "publisher": "peneliti.net Bekerja sama dengan Asosiasi Dosen Pemerhati Pendidikan Indonesia (ADPPI)",
     "ojsUrl": "https://jurnal.peneliti.net/index.php/JIWP/index",
     "garudaId": "21282"
-  },
-  {
-    "queryKey": "eltadibjournalofislamiceducation",
-    "journalName": "EL-TA’DIB: Journal of Islamic Education",
-    "sintaRank": "-",
-    "publisher": "-",
-    "ojsUrl": "-",
-    "garudaId": "-"
-  },
-  {
-    "queryKey": "journaloflexgeneralis",
-    "journalName": "Journal of Lex Generalis (JLG)",
-    "sintaRank": "-",
-    "publisher": "-",
-    "ojsUrl": "-",
-    "garudaId": "-"
-  },
-  {
-    "queryKey": "bahterajurnalpendidikanbahasadansastra",
-    "journalName": "BAHTERA : Jurnal Pendidikan Bahasa dan Sastra",
-    "sintaRank": "S4",
-    "publisher": "Program Studi Pendidikan Bahasa Program Pascasarjana Universitas Negeri Jakarta",
-    "ojsUrl": "http://journal.unj.ac.id/unj/index.php/bahtera/",
-    "garudaId": "14892"
   },
   {
     "queryKey": "jurnalpendidikandankeguruan",
@@ -1792,14 +1000,6 @@
     "garudaId": "13474"
   },
   {
-    "queryKey": "jurnalteknologiinformatikadankomputer",
-    "journalName": "Jurnal Teknologi Informatika dan Komputer",
-    "sintaRank": "S4",
-    "publisher": "Universitas Mohammad Husni Thamrin",
-    "ojsUrl": "http://journal.thamrin.ac.id/index.php/jtik",
-    "garudaId": "19214"
-  },
-  {
     "queryKey": "jurnalmanajemenakuntansi",
     "journalName": "Entrepreneurship Bisnis Manajemen Akuntansi (E-BISMA)",
     "sintaRank": "S2",
@@ -1808,56 +1008,8 @@
     "garudaId": "20351"
   },
   {
-    "queryKey": "aksiomajurnalmatematikadanpendidikanmatematika",
-    "journalName": "AKSIOMA: Jurnal Program Studi Pendidikan Matematika",
-    "sintaRank": "S2",
-    "publisher": "Universitas Muhammadiyah Metro",
-    "ojsUrl": "http://ojs.fkip.ummetro.ac.id/index.php/matematika",
-    "garudaId": "7291"
-  },
-  {
-    "queryKey": "almaktabahjurnalstudiislaminterdisiplin",
-    "journalName": "Al-Maktabah: Jurnal Studi Islam Interdisiplin",
-    "sintaRank": "-",
-    "publisher": "-",
-    "ojsUrl": "-",
-    "garudaId": "-"
-  },
-  {
-    "queryKey": "litrajurnalhukumlingkungantataruangdanagraria",
-    "journalName": "LITRA: Jurnal Hukum Lingkungan, Tata Ruang, dan Agraria",
-    "sintaRank": "S4",
-    "publisher": "Departemen Hukum Lingkungan, Tata Ruang, dan Agraria Fakultas Hukum Universitas Padjadjaran",
-    "ojsUrl": "https://jurnal.fh.unpad.ac.id/index.php/litra",
-    "garudaId": "33066"
-  },
-  {
     "queryKey": "jurnalpengabdianmasyarakatpimas",
     "journalName": "Jurnal Pengabdian Masyarakat - PIMAS",
-    "sintaRank": "-",
-    "publisher": "-",
-    "ojsUrl": "-",
-    "garudaId": "-"
-  },
-  {
-    "queryKey": "jurnalsilvasamalas",
-    "journalName": "Jurnal Silva Samalas: Journal of Forestry and Plant Science",
-    "sintaRank": "S3",
-    "publisher": "Universitas Pendidikan Mandalika",
-    "ojsUrl": "https://e-journal.undikma.ac.id/index.php/jss",
-    "garudaId": "21261"
-  },
-  {
-    "queryKey": "academiaopen",
-    "journalName": "Academia Open",
-    "sintaRank": "S3",
-    "publisher": "Universitas Muhammadiyah Sidoarjo",
-    "ojsUrl": "https://acopen.umsida.ac.id/index.php/acopen/login",
-    "garudaId": "45712"
-  },
-  {
-    "queryKey": "syams",
-    "journalName": "Syams",
     "sintaRank": "-",
     "publisher": "-",
     "ojsUrl": "-",
@@ -1872,14 +1024,6 @@
     "garudaId": "28577"
   },
   {
-    "queryKey": "journalofsocialscienceanddigitalmarketing",
-    "journalName": "Journal of Social Science and Digital Marketing",
-    "sintaRank": "-",
-    "publisher": "-",
-    "ojsUrl": "-",
-    "garudaId": "-"
-  },
-  {
     "queryKey": "jurnalilmiahpendidikankebudayaandanagama",
     "journalName": "JURNAL ILMIAH PENDIDIKAN KEBUDAYAAN DAN AGAMA",
     "sintaRank": "-",
@@ -1890,22 +1034,6 @@
   {
     "queryKey": "inveritatelux",
     "journalName": "IN VERITATE LUX",
-    "sintaRank": "-",
-    "publisher": "-",
-    "ojsUrl": "-",
-    "garudaId": "-"
-  },
-  {
-    "queryKey": "jurnalkajianbudayadanhumaniora",
-    "journalName": "Jurnal Kajian Budaya dan Humaniora (JKBH)",
-    "sintaRank": "S5",
-    "publisher": "Lembaga Independen Tradisi Adat, Sejarah dan Budaya Nusantara",
-    "ojsUrl": "https://ejournal.lintasbudayanusantara.net/index.php/jkbh",
-    "garudaId": "37536"
-  },
-  {
-    "queryKey": "jurnalabdielkhazanahpemikiranteologipendidikanagamakristendanmusikgereja",
-    "journalName": "Jurnal Abdiel: Khazanah Pemikiran Teologi, Pendidikan Agama Kristen dan Musik Gereja",
     "sintaRank": "-",
     "publisher": "-",
     "ojsUrl": "-",
@@ -1936,12 +1064,12 @@
     "garudaId": "-"
   },
   {
-    "queryKey": "linguistikjurnalbahasadansastra",
-    "journalName": "Linguistik : Jurnal Bahasa dan Sastra",
-    "sintaRank": "-",
-    "publisher": "-",
-    "ojsUrl": "-",
-    "garudaId": "-"
+    "queryKey": "salamjurnalsosialdanbudayasyari",
+    "journalName": "SALAM: Jurnal Sosial dan Budaya Syar-i",
+    "sintaRank": "S4",
+    "publisher": "Universitas Islam Negeri Syarif Hidayatullah Jakarta",
+    "ojsUrl": "http://journal.uinjkt.ac.id/index.php/salam",
+    "garudaId": "7176"
   },
   {
     "queryKey": "jurnalembajurnalrisetekonomimanajemenbisnisdanakuntansi",
@@ -1950,14 +1078,6 @@
     "publisher": "-",
     "ojsUrl": "-",
     "garudaId": "-"
-  },
-  {
-    "queryKey": "comservajurnalpenelitiandanpengabdianmasyarakat",
-    "journalName": "COMSERVA",
-    "sintaRank": "S4",
-    "publisher": "Publikasi Indonesia",
-    "ojsUrl": "https://comserva.publikasiindonesia.id/index.php/comserva",
-    "garudaId": "24247"
   },
   {
     "queryKey": "journalofsciencetechnologyandvisualculture",
@@ -1976,32 +1096,8 @@
     "garudaId": "-"
   },
   {
-    "queryKey": "hastawiyata",
-    "journalName": "Hasta Wiyata",
-    "sintaRank": "S4",
-    "publisher": "Prodi Diksasindo, Fakultas Ilmu Budaya, Universitas Brawijaya",
-    "ojsUrl": "https://hastawiyata.ub.ac.id/index.php/hastawiyata",
-    "garudaId": "14612"
-  },
-  {
     "queryKey": "amicuscuriae",
     "journalName": "AMICUS CURIAE",
-    "sintaRank": "-",
-    "publisher": "-",
-    "ojsUrl": "-",
-    "garudaId": "-"
-  },
-  {
-    "queryKey": "prosidingsainsnasionaldanteknologi",
-    "journalName": "Prosiding Sains Nasional dan Teknologi",
-    "sintaRank": "-",
-    "publisher": "-",
-    "ojsUrl": "-",
-    "garudaId": "-"
-  },
-  {
-    "queryKey": "journalofmidwiferyscienceandwomenshealth",
-    "journalName": "Journal of Midwifery Science and Women's Health",
     "sintaRank": "-",
     "publisher": "-",
     "ojsUrl": "-",
@@ -2016,12 +1112,12 @@
     "garudaId": "-"
   },
   {
-    "queryKey": "milangjournalofmathematicsanditsapplications",
-    "journalName": "MILANG Journal of Mathematics and Its Applications",
-    "sintaRank": "-",
-    "publisher": "-",
-    "ojsUrl": "-",
-    "garudaId": "-"
+    "queryKey": "literasijurnalilmiahpendidikanbahasasastraindonesiadandaerah",
+    "journalName": "Literasi: Jurnal Ilmiah Pendidikan Bahasa, Sastra Indonesia dan Daerah",
+    "sintaRank": "S3",
+    "publisher": "Universitas Pasundan",
+    "ojsUrl": "http://journal.unpas.ac.id/index.php/literasi",
+    "garudaId": "13825"
   },
   {
     "queryKey": "jurnalelektronikilmukomputerudayana",
@@ -2032,60 +1128,12 @@
     "garudaId": "979"
   },
   {
-    "queryKey": "literasijurnalilmiahpendidikanbahasasastraindonesiadandaerah",
-    "journalName": "Literasi: Jurnal Ilmiah Pendidikan Bahasa, Sastra Indonesia dan Daerah",
-    "sintaRank": "S3",
-    "publisher": "Universitas Pasundan",
-    "ojsUrl": "http://journal.unpas.ac.id/index.php/literasi",
-    "garudaId": "13825"
-  },
-  {
-    "queryKey": "journalofclassroomactionresearch",
-    "journalName": "Journal of Classroom Action Research",
-    "sintaRank": "S4",
-    "publisher": "Universitas Mataram",
-    "ojsUrl": "http://jppipa.unram.ac.id/index.php/jcar",
-    "garudaId": "18347"
-  },
-  {
-    "queryKey": "elbanatjurnalpemikirandanpendidikanislam",
-    "journalName": "EL-BANAT: Jurnal Pemikiran dan Pendidikan Islam",
-    "sintaRank": "S4",
-    "publisher": "STAI YPBWI Surabaya",
-    "ojsUrl": "http://ejournal.kopertais4.or.id/susi/index.php/elbanat",
-    "garudaId": "10748"
-  },
-  {
-    "queryKey": "endogamijurnalilmiahkajianantropologi",
-    "journalName": "Endogami: Jurnal Ilmiah Kajian Antropologi",
-    "sintaRank": "S3",
-    "publisher": "Program Studi Antropologi Universitas Diponegoro",
-    "ojsUrl": "https://ejournal.undip.ac.id/index.php/endogami/issue/archive",
-    "garudaId": "12617"
-  },
-  {
     "queryKey": "shautunajurnalilmiahmahasiswaperbandinganmazhab",
     "journalName": "Shautuna: Jurnal Ilmiah Mahasiswa Perbandingan Mazhab",
     "sintaRank": "S3",
     "publisher": "Universitas Islam Negeri Alauddin Makassar",
     "ojsUrl": "http://journal.uin-alauddin.ac.id/index.php/shautuna",
     "garudaId": "23492"
-  },
-  {
-    "queryKey": "alimanjurnalkeislamandankemasyarakatan",
-    "journalName": "Al Iman: Jurnal Keislaman dan Kemasyarakatan",
-    "sintaRank": "-",
-    "publisher": "-",
-    "ojsUrl": "-",
-    "garudaId": "-"
-  },
-  {
-    "queryKey": "jurnaleducatiofkipunma",
-    "journalName": "Jurnal Educatio FKIP UNMA",
-    "sintaRank": "S4",
-    "publisher": "Universitas Majalengka",
-    "ojsUrl": "http://ejournal.unma.ac.id/index.php/educatio/",
-    "garudaId": "17471"
   },
   {
     "queryKey": "jiipjurnalilmiahilmupendidikan",
@@ -2104,20 +1152,12 @@
     "garudaId": "-"
   },
   {
-    "queryKey": "geram",
-    "journalName": "GERAM (GERAKAN AKTIF MENULIS)",
-    "sintaRank": "S3",
-    "publisher": "Universitas Islam Riau",
-    "ojsUrl": "https://journal.uir.ac.id/index.php/geram/index",
-    "garudaId": "15340"
-  },
-  {
-    "queryKey": "istinarahrisetkeagamaansosialdanbudaya",
-    "journalName": "Istinarah: Riset Keagamaan, Sosial dan Budaya",
-    "sintaRank": "S4",
-    "publisher": "Universitas Islam Negeri Mahmud Yunus Batusangkar",
-    "ojsUrl": "https://ejournal.uinmybatusangkar.ac.id/ojs/index.php/istinarah",
-    "garudaId": "18392"
+    "queryKey": "jurnalpanjikeadilanjurnalilmiahnasionalmahasiswahukum",
+    "journalName": "PANJI KEADILAN Jurnal Ilmiah Nasional Mahasiswa Hukum",
+    "sintaRank": "S5",
+    "publisher": "Universitas Muhammadiyah Bengkulu",
+    "ojsUrl": "http://jurnal.umb.ac.id/index.php/panjikeadilan",
+    "garudaId": "19728"
   },
   {
     "queryKey": "insologijurnalsainsdanteknologi",
@@ -2128,14 +1168,6 @@
     "garudaId": "-"
   },
   {
-    "queryKey": "radiantjournalofappliedsocialandeducationstudies",
-    "journalName": "RADIANT: Journal of Applied, Social, and Education Studies",
-    "sintaRank": "S3",
-    "publisher": "Politeknik Assalaam Surakarta",
-    "ojsUrl": "https://radiant.politeknikassalaam.ac.id/index.php/radiant/index",
-    "garudaId": "42151"
-  },
-  {
     "queryKey": "voxpopulijurnalumumpengabdiankepadamasyarakat",
     "journalName": "Vox Populi",
     "sintaRank": "S4",
@@ -2144,24 +1176,16 @@
     "garudaId": "17939"
   },
   {
-    "queryKey": "mdpstudentconference",
-    "journalName": "MDP Student Conference",
-    "sintaRank": "-",
-    "publisher": "-",
-    "ojsUrl": "-",
-    "garudaId": "-"
+    "queryKey": "radiantjournalofappliedsocialandeducationstudies",
+    "journalName": "RADIANT: Journal of Applied, Social, and Education Studies",
+    "sintaRank": "S3",
+    "publisher": "Politeknik Assalaam Surakarta",
+    "ojsUrl": "https://radiant.politeknikassalaam.ac.id/index.php/radiant/index",
+    "garudaId": "42151"
   },
   {
-    "queryKey": "risalahjurnalpendidikandanstudiislam",
-    "journalName": "Risalah, Jurnal Pendidikan dan Studi Islam",
-    "sintaRank": "-",
-    "publisher": "-",
-    "ojsUrl": "-",
-    "garudaId": "-"
-  },
-  {
-    "queryKey": "indonesianjournalofeconomybusinessentrepreneurshipandfinance",
-    "journalName": "Indonesian Journal of Economy, Business, Entrepreneurship and Finance",
+    "queryKey": "bandungconferenceserieslawstudies",
+    "journalName": "Bandung Conference Series: Law Studies",
     "sintaRank": "-",
     "publisher": "-",
     "ojsUrl": "-",
@@ -2176,28 +1200,12 @@
     "garudaId": "-"
   },
   {
-    "queryKey": "abdimasyarakat",
-    "journalName": "Jurnal Abdi Masyarakat Saburai (JAMS)",
-    "sintaRank": "S3",
-    "publisher": "Universitas Sang Bumi Ruwa Jurai",
-    "ojsUrl": "https://jurnal.saburai.id/index.php/JAMS",
-    "garudaId": "22177"
-  },
-  {
     "queryKey": "jurnalproduktivitasjurnalfakultasekonomiuniversitasmuhammadiyahpontianak",
     "journalName": "Jurnal Produktivitas : Jurnal Fakultas Ekonomi Universitas Muhammadiyah Pontianak",
     "sintaRank": "S5",
     "publisher": "Universitas Muhammadiyah Pontianak",
     "ojsUrl": "http://openjurnal.unmuhpnk.ac.id/index.php/jp",
     "garudaId": "14197"
-  },
-  {
-    "queryKey": "computerscienceandinformationtechnology",
-    "journalName": "Al'Adzkiya International of Computer Science and Information Technology Journal",
-    "sintaRank": "S2",
-    "publisher": "Universitas Muhammadiyah Sumatera Utara",
-    "ojsUrl": "https://aladzkiyajournal.com/index.php/AIoCSIT",
-    "garudaId": "41059"
   },
   {
     "queryKey": "supremasijurnalpemikiranpenelitianilmuilmusosialhukumdanpengajarannya",
@@ -2208,36 +1216,12 @@
     "garudaId": "18885"
   },
   {
-    "queryKey": "jurnalsisteminformasidanteknologiinformasi",
-    "journalName": "JSITIK: Jurnal Sistem Informasi dan Teknologi Informasi Komputer",
-    "sintaRank": "S5",
-    "publisher": "Cipta Media Harmoni",
-    "ojsUrl": "https://jurnal.ciptamediaharmoni.id/index.php/jsitik",
-    "garudaId": "29548"
-  },
-  {
-    "queryKey": "sajaratunjurnalsejarahdanpembelajaransejarah",
-    "journalName": "SAJARATUN : Jurnal Sejarah dan Pembelajaran Sejarah",
+    "queryKey": "mitsaqislamicfamilylawjournal",
+    "journalName": "Mitsaq : Islamic Family Law Journal",
     "sintaRank": "S4",
-    "publisher": "Universitas Flores",
-    "ojsUrl": "https://e-journal.uniflor.ac.id/index.php/sajaratun",
-    "garudaId": "35431"
-  },
-  {
-    "queryKey": "journalofsport",
-    "journalName": "Champions: Education Journal of Sport, Health, and Recreation",
-    "sintaRank": "S3",
-    "publisher": "Yayasan Insan Mulia Bima",
-    "ojsUrl": "https://ejournal.imbima.org/index.php/champions",
-    "garudaId": "36875"
-  },
-  {
-    "queryKey": "aththariqjurnaldakwahdankomunikasi",
-    "journalName": "Ath Thariq Jurnal Dakwah dan Komunikasi",
-    "sintaRank": "-",
-    "publisher": "-",
-    "ojsUrl": "-",
-    "garudaId": "-"
+    "publisher": "Universitas Islam Negeri Sultan Aji Muhammad Idris Samarinda",
+    "ojsUrl": "https://journal.uinsi.ac.id/index.php/mitsaq",
+    "garudaId": "40543"
   },
   {
     "queryKey": "anthoreducationandlearningjournal",
@@ -2248,60 +1232,12 @@
     "garudaId": "28646"
   },
   {
-    "queryKey": "edimensiarsitekturpetra",
-    "journalName": "eDimensi Arsitektur Petra",
-    "sintaRank": "-",
-    "publisher": "-",
-    "ojsUrl": "-",
-    "garudaId": "-"
-  },
-  {
-    "queryKey": "humansouthasianjournalofsocialstudies",
-    "journalName": "HUMAN: South Asian Journal of Social Studies",
-    "sintaRank": "-",
-    "publisher": "-",
-    "ojsUrl": "-",
-    "garudaId": "-"
-  },
-  {
     "queryKey": "fortech",
     "journalName": "EDUFORTECH",
     "sintaRank": "S4",
     "publisher": "Universitas Pendidikan Indonesia",
     "ojsUrl": "https://ejournal.upi.edu/index.php/edufortech",
     "garudaId": "11282"
-  },
-  {
-    "queryKey": "sintaksispublikasiparaahlibahasadansastrainggris",
-    "journalName": "Sintaksis : Publikasi Para ahli Bahasa dan Sastra Inggris",
-    "sintaRank": "-",
-    "publisher": "-",
-    "ojsUrl": "-",
-    "garudaId": "-"
-  },
-  {
-    "queryKey": "jurnalpendidikanpemudanusantara",
-    "journalName": "Jurnal Pendidikan Pemuda Nusantara",
-    "sintaRank": "S5",
-    "publisher": "sekolah tinggi keguruan ilmu pendidikan muhammadiyah pagaralam",
-    "ojsUrl": "http://jurnal.stkipm-pagaralam.ac.id/index.php/jppn",
-    "garudaId": "21947"
-  },
-  {
-    "queryKey": "digitalzonejurnalteknologiinformasidankomunikasi",
-    "journalName": "Digital Zone: Jurnal teknologi informasi dan Komunikasi",
-    "sintaRank": "S3",
-    "publisher": "Fakultas ilmu Komputer-universitas lancang kuning",
-    "ojsUrl": "https://journal.unilak.ac.id/index.php/dz/issue/archive",
-    "garudaId": "13553"
-  },
-  {
-    "queryKey": "tajdidjurnalpemikirankeislamandankemanusiaan",
-    "journalName": "Tajdid: Jurnal Pemikiran Keislaman dan Kemanusiaan",
-    "sintaRank": "-",
-    "publisher": "-",
-    "ojsUrl": "-",
-    "garudaId": "-"
   },
   {
     "queryKey": "jurnalmantik",
@@ -2312,8 +1248,8 @@
     "garudaId": "7096"
   },
   {
-    "queryKey": "annajmujurnalmanajemenpendidikanislam",
-    "journalName": "An-Najmu: Jurnal Manajemen Pendidikan Islam",
+    "queryKey": "interdisciplinaryexplorationsinresearchjournal",
+    "journalName": "Interdisciplinary Explorations in Research Journal",
     "sintaRank": "-",
     "publisher": "-",
     "ojsUrl": "-",
@@ -2328,36 +1264,12 @@
     "garudaId": "35684"
   },
   {
-    "queryKey": "sajakjurnalpenelitiandanpengabdiansastrabahasadanpendidikan",
-    "journalName": "Sajak: Jurnal Penelitian dan Pengabdian Sastra, Bahasa, dan Pendidikan",
-    "sintaRank": "-",
-    "publisher": "-",
-    "ojsUrl": "-",
-    "garudaId": "-"
-  },
-  {
     "queryKey": "mahagurujurnalpendidikangurusekolahdasar",
     "journalName": "Mahaguru: Jurnal Pendidikan Guru Sekolah Dasar",
     "sintaRank": "-",
     "publisher": "-",
     "ojsUrl": "-",
     "garudaId": "-"
-  },
-  {
-    "queryKey": "informasiinteraktifjurnalinformatikadanteknologiinformasi",
-    "journalName": "Informasi Interaktif",
-    "sintaRank": "S5",
-    "publisher": "Universitas Janabadra",
-    "ojsUrl": "http://informasiinteraktif.janabadra.ac.id/index.php/jii/index",
-    "garudaId": "14916"
-  },
-  {
-    "queryKey": "muraijurnalpapuateologikonstekstual",
-    "journalName": "MURAI: Jurnal Papua Teologi Kontekstual",
-    "sintaRank": "S5",
-    "publisher": "Sekolah Tinggi Filsafat Teologi GKI Isaak Samuel Kijne Jayapura",
-    "ojsUrl": "http://ojs.stftkijne.ac.id/index.php/jmp",
-    "garudaId": "28664"
   },
   {
     "queryKey": "jurnalpendidikanbahasadanbudaya",
@@ -2384,14 +1296,6 @@
     "garudaId": "-"
   },
   {
-    "queryKey": "tamaddun",
-    "journalName": "Jurnal Tamaddun",
-    "sintaRank": "S4",
-    "publisher": "Institut Agama Islam Negeri Syekh Nurjati Cirebon",
-    "ojsUrl": "http://syekhnurjati.ac.id/jurnal/index.php/tamaddun",
-    "garudaId": "9456"
-  },
-  {
     "queryKey": "potretpemikiran",
     "journalName": "Potret Pemikiran",
     "sintaRank": "S4",
@@ -2400,40 +1304,8 @@
     "garudaId": "16623"
   },
   {
-    "queryKey": "journalofdatascience",
-    "journalName": "\",
-    "sintaRank": "-",
-    "publisher": "-",
-    "ojsUrl": "-",
-    "garudaId": "-"
-  },
-  {
-    "queryKey": "attarbawijurnalpendidikansosialdankebudayaan",
-    "journalName": "At-Tarbawi : Jurnal Pendidikan, Sosial dan Kebudayaan",
-    "sintaRank": "S2",
-    "publisher": "Institut Agama Islam Negeri Zawiyah Cot Kala Langsa",
-    "ojsUrl": "https://journal.iainlangsa.ac.id/index.php/tarbawi",
-    "garudaId": "18091"
-  },
-  {
     "queryKey": "journalofhumanitiessocialsciencesandeducation",
     "journalName": "Journal of Humanities, Social Sciences, and Education",
-    "sintaRank": "-",
-    "publisher": "-",
-    "ojsUrl": "-",
-    "garudaId": "-"
-  },
-  {
-    "queryKey": "agrisosioekonomi",
-    "journalName": "AGRI-SOSIOEKONOMI",
-    "sintaRank": "S5",
-    "publisher": "UNIVERSITAS SAM RATULANGI",
-    "ojsUrl": "https://ejournal.unsrat.ac.id/index.php/jisep",
-    "garudaId": "29521"
-  },
-  {
-    "queryKey": "abdidalemjurnalpengabdiankepadamasyarakat",
-    "journalName": "ABDI DALEM: Jurnal Pengabdian Kepada Masyarakat",
     "sintaRank": "-",
     "publisher": "-",
     "ojsUrl": "-",
@@ -2464,60 +1336,12 @@
     "garudaId": "25901"
   },
   {
-    "queryKey": "jurnalsosialhumanioradanpendidikan",
-    "journalName": "Inovasi: Jurnal Sosial Humaniora Dan Pendidikan",
-    "sintaRank": "S4",
-    "publisher": "Lembaga Pengembangan Kinerja Dosen",
-    "ojsUrl": "https://journalcenter.org/index.php/inovasi",
-    "garudaId": "46141"
-  },
-  {
-    "queryKey": "jurnaldidacticalmathematics",
-    "journalName": "Jurnal Didactical Mathematics",
-    "sintaRank": "S3",
-    "publisher": "Universitas Majalengka",
-    "ojsUrl": "https://ejournal.unma.ac.id/index.php/dm",
-    "garudaId": "15073"
-  },
-  {
-    "queryKey": "jurnalpengembanganteknologiinformasidanilmukomputer",
-    "journalName": "Jurnal Pengembangan Teknologi Informasi dan Ilmu Komputer",
-    "sintaRank": "-",
-    "publisher": "-",
-    "ojsUrl": "-",
-    "garudaId": "-"
-  },
-  {
     "queryKey": "fairvaluejurnalilmiahakuntansidankeuangan",
     "journalName": "FAIR VALUE",
     "sintaRank": "S5",
     "publisher": "Institut Manajemen Koperasi Indosesia",
     "ojsUrl": "https://journal.ikopin.ac.id/index.php/fairvalue",
     "garudaId": "13139"
-  },
-  {
-    "queryKey": "elailaah",
-    "journalName": "El 'Ailaah",
-    "sintaRank": "-",
-    "publisher": "-",
-    "ojsUrl": "-",
-    "garudaId": "-"
-  },
-  {
-    "queryKey": "jurnalhumanitaskatalisatorperubahandaninovatorpendidikan",
-    "journalName": "Jurnal Humanitas: Katalisator Perubahan dan Inovator Pendidikan",
-    "sintaRank": "S3",
-    "publisher": "Universitas Hamzanwadi",
-    "ojsUrl": "http://e-journal.hamzanwadi.ac.id/index.php/jhm",
-    "garudaId": "8800"
-  },
-  {
-    "queryKey": "jurnalmnajemenekonomiakuntansi",
-    "journalName": "Jurnal Mnajemen | Ekonomi | Akuntansi",
-    "sintaRank": "-",
-    "publisher": "-",
-    "ojsUrl": "-",
-    "garudaId": "-"
   },
   {
     "queryKey": "judexlaguens",
@@ -2544,14 +1368,6 @@
     "garudaId": "-"
   },
   {
-    "queryKey": "jurnalilmukesehatanindonesia",
-    "journalName": "Jurnal Ilmu Kesehatan Indonesia",
-    "sintaRank": "S3",
-    "publisher": "Universitas Andalas",
-    "ojsUrl": "http://jikesi.fk.unand.ac.id/index.php/jikesi",
-    "garudaId": "25341"
-  },
-  {
     "queryKey": "heuristikjurnalpendidikansejarah",
     "journalName": "Heuristik : Jurnal Pendidikan Sejarah",
     "sintaRank": "S5",
@@ -2560,36 +1376,12 @@
     "garudaId": "21998"
   },
   {
-    "queryKey": "ijabahindonesianjournalofshariaeconomicsbusinessandhalalstudies",
-    "journalName": "IJABAH: Indonesian Journal of Sharia Economics, Business, and Halal Studies",
-    "sintaRank": "-",
-    "publisher": "-",
-    "ojsUrl": "-",
-    "garudaId": "-"
-  },
-  {
     "queryKey": "sasando",
     "journalName": "Sasando : Jurnal Bahasa, Sastra Indonesia, dan Pengajarannya",
     "sintaRank": "S5",
     "publisher": "Universitas Pancasakti Tegal",
     "ojsUrl": "https://sasando.upstegal.ac.id/index.php/sasando/index",
     "garudaId": "16973"
-  },
-  {
-    "queryKey": "jurnalilmiahuniversitasbatangharijambi",
-    "journalName": "Jurnal Ilmiah Universitas Batanghari Jambi",
-    "sintaRank": "S5",
-    "publisher": "Lembaga Penelitian dan Pengabdian pada Masyarakat",
-    "ojsUrl": "http://ji.unbari.ac.id/index.php/ilmiah",
-    "garudaId": "10658"
-  },
-  {
-    "queryKey": "jpaijurnalpendidikanagamaislamjpai",
-    "journalName": "J-PAI: Jurnal Pendidikan Agama Islam",
-    "sintaRank": "S2",
-    "publisher": "Jurusan Pendidikan Agama Islam Universitas Islam Negeri Maulana Malik Ibrahim Malang",
-    "ojsUrl": "http://ejournal.uin-malang.ac.id/index.php/jpai/issue/archive",
-    "garudaId": "8555"
   },
   {
     "queryKey": "penajustisiamediakomunikasidankajianhukum",
@@ -2656,36 +1448,12 @@
     "garudaId": "10672"
   },
   {
-    "queryKey": "indonesiamedicusveterinus",
-    "journalName": "Indonesia Medicus Veterinus",
-    "sintaRank": "S4",
-    "publisher": "Jurnal Veteriner dan Suara Satwa, Fakultas Kedokteran Hewan, Unud",
-    "ojsUrl": "http://ojs.unud.ac.id/index.php/imv/index",
-    "garudaId": "974"
-  },
-  {
-    "queryKey": "jurnalveteriner",
-    "journalName": "Jurnal Ilmu Ternak dan Veteriner",
-    "sintaRank": "S1",
-    "publisher": "Aliansi Peneliti Pertanian Indonesia (APPERTANI)",
-    "ojsUrl": "https://medpub.appertani.org/index.php/jitv",
-    "garudaId": "7168"
-  },
-  {
     "queryKey": "jurnaljeumpa",
     "journalName": "Jurnal Jeumpa",
     "sintaRank": "S3",
     "publisher": "Universitas Samudra",
     "ojsUrl": "https://ejurnalunsam.id/index.php/jempa",
     "garudaId": "21699"
-  },
-  {
-    "queryKey": "aksiologijurnalpendidikandanilmusosial",
-    "journalName": "Aksiologi : Jurnal Pendidikan dan Ilmu Sosial",
-    "sintaRank": "S4",
-    "publisher": "Indonesian Journal Publisher",
-    "ojsUrl": "http://aksiologi.pubmedia.id/index.php/aksiologi",
-    "garudaId": "21211"
   },
   {
     "queryKey": "hukumahjurnalhukumislam",
@@ -2712,20 +1480,1628 @@
     "garudaId": "-"
   },
   {
-    "queryKey": "kalimahjurnalstudiagamadanpemikiranislam",
-    "journalName": "Kalimah Jurnal Studi Agama dan Pemikiran Islam",
-    "sintaRank": "S2",
-    "publisher": "Fakultas Ushuluddin Universitas Darussalam (UNIDA) Gontor-Indonesia",
-    "ojsUrl": "http://ejournal.unida.gontor.ac.id/index.php/kalimah/index",
-    "garudaId": "7638"
-  },
-  {
     "queryKey": "fastjurnalsainsdanteknologi",
     "journalName": "FaST - Jurnal Sains dan Teknologi (Journal of Science and Technology)",
     "sintaRank": "-",
     "publisher": "-",
     "ojsUrl": "-",
     "garudaId": "-"
+  },
+  {
+    "queryKey": "joshjournalofsharia",
+    "journalName": "Journal of Sharia (JOSH)",
+    "sintaRank": "S5",
+    "publisher": "Institut Pesantren Sunan Drajat Lamongan",
+    "ojsUrl": "https://ejournal.insud.ac.id/index.php/josh",
+    "garudaId": "27491"
+  },
+  {
+    "queryKey": "sainteklahankering",
+    "journalName": "Saintek Lahan Kering",
+    "sintaRank": "-",
+    "publisher": "-",
+    "ojsUrl": "-",
+    "garudaId": "-"
+  },
+  {
+    "queryKey": "jurnalilmufaalolahragaindonesia",
+    "journalName": "JURNAL ILMU FAAL OLAHRAGA INDONESIA",
+    "sintaRank": "-",
+    "publisher": "-",
+    "ojsUrl": "-",
+    "garudaId": "-"
+  },
+  {
+    "queryKey": "ahkam",
+    "journalName": "Al-Ahkam: Jurnal Ilmu Syariah dan Hukum",
+    "sintaRank": "S1",
+    "publisher": "Fakultas Syari'ah UIN Raden Mas Said Surakarta",
+    "ojsUrl": "https://ejournal.uinsaid.ac.id/index.php/al-ahkam/",
+    "garudaId": "38430"
+  },
+  {
+    "queryKey": "journalofcomputerscienceandinformaticsengineering",
+    "journalName": "Journal of Computer Science and Informatics Engineering",
+    "sintaRank": "S4",
+    "publisher": "Ali Institute of Research and Publication",
+    "ojsUrl": "https://journal.aira.or.id/index.php/cosie",
+    "garudaId": "24569"
+  },
+  {
+    "queryKey": "jurnalreviewpendidikandanpengajaran",
+    "journalName": "Jurnal Review Pendidikan dan Pengajaran (JRPP)",
+    "sintaRank": "S5",
+    "publisher": "LPPM Universitas Pahlawan Tuanku Tambusai",
+    "ojsUrl": "https://journal.universitaspahlawan.ac.id/index.php/jrpp",
+    "garudaId": "15592"
+  },
+  {
+    "queryKey": "altadibjurnalilmupendidikan",
+    "journalName": "Al Tadib : Jurnal Ilmu Pendidikan",
+    "sintaRank": "-",
+    "publisher": "-",
+    "ojsUrl": "-",
+    "garudaId": "-"
+  },
+  {
+    "queryKey": "juralrisetrumpunilmuteknik",
+    "journalName": "JURAL RISET RUMPUN ILMU TEKNIK",
+    "sintaRank": "-",
+    "publisher": "-",
+    "ojsUrl": "-",
+    "garudaId": "-"
+  },
+  {
+    "queryKey": "journalofsocialresearch",
+    "journalName": "Indonesian Journal of Social Research (IJSR)",
+    "sintaRank": "S2",
+    "publisher": "Universitas Djuanda Bogor",
+    "ojsUrl": "http://iojs.unida.ac.id/index.php/IJSR",
+    "garudaId": "19958"
+  },
+  {
+    "queryKey": "batuthahjurnalsejarahpadabanislam",
+    "journalName": "Batuthah: Jurnal Sejarah Peradaban Islam",
+    "sintaRank": "S5",
+    "publisher": "Universitas Islam Internasional Darullughah Waddawah",
+    "ojsUrl": "https://ejournal.uiidalwa.ac.id/index.php/batuthah",
+    "garudaId": "33272"
+  },
+  {
+    "queryKey": "jurnalpendidikaninformatikadansains",
+    "journalName": "Jurnal Pendidikan Informatika dan Sains",
+    "sintaRank": "S3",
+    "publisher": "Lembaga Penelitian IKIP PGRI Pontianak",
+    "ojsUrl": "https://journal.ikippgriptk.ac.id/index.php/saintek",
+    "garudaId": "-"
+  },
+  {
+    "queryKey": "indonesianjournalofconservation",
+    "journalName": "Indonesian Journal of Conservation",
+    "sintaRank": "-",
+    "publisher": "-",
+    "ojsUrl": "-",
+    "garudaId": "-"
+  },
+  {
+    "queryKey": "jimjurnalilmiahmahasiswapendidikansejarah",
+    "journalName": "JIM: Jurnal Ilmiah Mahasiswa Pendidikan Sejarah",
+    "sintaRank": "S2",
+    "publisher": "Universitas Syiah Kuala",
+    "ojsUrl": "http://jim.usk.ac.id/index.php/sejarah",
+    "garudaId": "32397"
+  },
+  {
+    "queryKey": "journalofislamicandmuhammadiyahstudies",
+    "journalName": "Journal of Islamic and Muhammadiyah Studies",
+    "sintaRank": "S5",
+    "publisher": "Universitas Muhammadiyah Sidoarjo",
+    "ojsUrl": "https://jims.umsida.ac.id/index.php/jims",
+    "garudaId": "27124"
+  },
+  {
+    "queryKey": "jurnalintegrasiproses",
+    "journalName": "Jurnal Integrasi Proses",
+    "sintaRank": "S3",
+    "publisher": "Jurusan Teknik Kimia Universitas Sultan Ageng Tirtayasa",
+    "ojsUrl": "http://jurnal.untirta.ac.id/index.php/jip",
+    "garudaId": "-"
+  },
+  {
+    "queryKey": "lexadministratum",
+    "journalName": "LEX ADMINISTRATUM",
+    "sintaRank": "-",
+    "publisher": "-",
+    "ojsUrl": "-",
+    "garudaId": "-"
+  },
+  {
+    "queryKey": "alqiblahjurnalstudiislamdanbahasaarab",
+    "journalName": "AL-QIBLAH: Jurnal Studi Islam dan Bahasa Arab",
+    "sintaRank": "-",
+    "publisher": "-",
+    "ojsUrl": "-",
+    "garudaId": "-"
+  },
+  {
+    "queryKey": "sawerigading",
+    "journalName": "Sawerigading",
+    "sintaRank": "S2",
+    "publisher": "Balai Bahasa Provinsi Sulawesi Selatan",
+    "ojsUrl": "https://sawerigading.kemendikdasmen.go.id/index.php/sawerigading",
+    "garudaId": "44042"
+  },
+  {
+    "queryKey": "jurnalansirupaijurnalpengembanganprofesigurupendidikanagamaislam",
+    "journalName": "JURNAL ANSIRU PAI : Jurnal Pengembangan Profesi Guru Pendidikan Agama Islam",
+    "sintaRank": "-",
+    "publisher": "-",
+    "ojsUrl": "-",
+    "garudaId": "-"
+  },
+  {
+    "queryKey": "eduthinkjurnalpemikiranpendidikanislam",
+    "journalName": "EDUTHINK: Jurnal Pemikiran Pendidikan Islam",
+    "sintaRank": "-",
+    "publisher": "-",
+    "ojsUrl": "-",
+    "garudaId": "-"
+  },
+  {
+    "queryKey": "jurnalc",
+    "journalName": "Jurnal Civics: Media Kajian Kewarganegaraan",
+    "sintaRank": "S1",
+    "publisher": "Jurusan Pendidikan Kewarganegaraan dan Hukum Fakultas Ilmu Sosial Universitas Negeri Yogyakarta",
+    "ojsUrl": "https://journal.uny.ac.id/index.php/civics/index",
+    "garudaId": "474"
+  },
+  {
+    "queryKey": "jurnalb",
+    "journalName": "Jurnal Biometrika dan Kependudukan",
+    "sintaRank": "S1",
+    "publisher": "Universitas Airlangga",
+    "ojsUrl": "https://e-journal.unair.ac.id/JBK/issue/archive",
+    "garudaId": "8233"
+  },
+  {
+    "queryKey": "jurnalhukumadigama",
+    "journalName": "Jurnal Hukum Adigama",
+    "sintaRank": "-",
+    "publisher": "-",
+    "ojsUrl": "-",
+    "garudaId": "-"
+  },
+  {
+    "queryKey": "infotekjurnalinformatikadanteknologi",
+    "journalName": "Infotek : Jurnal Informatika dan Teknologi",
+    "sintaRank": "S4",
+    "publisher": "Universitas Hamzanwadi",
+    "ojsUrl": "http://e-journal.hamzanwadi.ac.id/index.php/infotek",
+    "garudaId": "18900"
+  },
+  {
+    "queryKey": "jurnalhukumdanhamwarasains",
+    "journalName": "Jurnal Hukum dan HAM Wara Sains",
+    "sintaRank": "-",
+    "publisher": "-",
+    "ojsUrl": "-",
+    "garudaId": "-"
+  },
+  {
+    "queryKey": "jurnalkolaboratifsains",
+    "journalName": "Jurnal Kolaboratif Sains",
+    "sintaRank": "S4",
+    "publisher": "Universitas Muhammadiyah Palu",
+    "ojsUrl": "https://jurnal.unismuhpalu.ac.id/index.php/JKS",
+    "garudaId": "23388"
+  },
+  {
+    "queryKey": "gunungdjaticonferenceseries",
+    "journalName": "Gunung Djati Conference Series",
+    "sintaRank": "-",
+    "publisher": "-",
+    "ojsUrl": "-",
+    "garudaId": "-"
+  },
+  {
+    "queryKey": "jurnalkesehatansaintikameditory",
+    "journalName": "Jurnal Kesehatan Saintika Meditory",
+    "sintaRank": "S5",
+    "publisher": "Stikes Syedza Saintika Padang",
+    "ojsUrl": "https://jurnal.syedzasaintika.ac.id/index.php/meditory",
+    "garudaId": "21409"
+  },
+  {
+    "queryKey": "jurnala",
+    "journalName": "Jurnal Akuntansi dan Keuangan",
+    "sintaRank": "S1",
+    "publisher": "Universitas Kristen Petra Surabaya",
+    "ojsUrl": "https://jurnalakuntansi.petra.ac.id",
+    "garudaId": "25556"
+  },
+  {
+    "queryKey": "asasjurnalsastra",
+    "journalName": "ASAS : Jurnal Hukum Ekonomi Syariah",
+    "sintaRank": "S4",
+    "publisher": "Universitas Islam Negeri Raden Intan Lampung",
+    "ojsUrl": "http://ejournal.radenintan.ac.id/index.php/asas",
+    "garudaId": "5885"
+  },
+  {
+    "queryKey": "alkainahjournalofislamicstudies",
+    "journalName": "AL-KAINAH: Journal of Islamic Studies",
+    "sintaRank": "-",
+    "publisher": "-",
+    "ojsUrl": "-",
+    "garudaId": "-"
+  },
+  {
+    "queryKey": "jurnalbimapusatpublikasiilmupendidikanbahasadansastra",
+    "journalName": "Jurnal Bima: Pusat Publikasi Ilmu Pendidikan Bahasa dan Sastra",
+    "sintaRank": "S3",
+    "publisher": "Asosiasi Riset Ilmu Pendidikan Indonesia",
+    "ojsUrl": "https://journal.aripi.or.id/index.php/Bima",
+    "garudaId": "32114"
+  },
+  {
+    "queryKey": "journalwartaakab",
+    "journalName": "Warta AKAB",
+    "sintaRank": "S4",
+    "publisher": "Politeknik AKA Bogor",
+    "ojsUrl": "https://jurnal.aka.ac.id/index.php/warta_akab",
+    "garudaId": "22090"
+  },
+  {
+    "queryKey": "technoxplorejurnalilmukomputerdanteknologiinformasi",
+    "journalName": "Techno Xplore : Jurnal Ilmu Komputer dan Teknologi Informasi",
+    "sintaRank": "S5",
+    "publisher": "Universitas Buana Perjuangan Karawang",
+    "ojsUrl": "http://journal.ubpkarawang.ac.id/index.php/TeknikInformatikaSistemInfor/",
+    "garudaId": "16767"
+  },
+  {
+    "queryKey": "researchinactionforchemistryeducation",
+    "journalName": "Research In Action For Chemistry Education",
+    "sintaRank": "-",
+    "publisher": "-",
+    "ojsUrl": "-",
+    "garudaId": "-"
+  },
+  {
+    "queryKey": "kresnajurnalrisetdanpengabdianmasyarakat",
+    "journalName": "Kresna: Jurnal Riset dan Pengabdian Masyarakat",
+    "sintaRank": "S4",
+    "publisher": "DRPM Universitas Budi Luhur",
+    "ojsUrl": "https://jurnaldrpm.budiluhur.ac.id/index.php/Kresna",
+    "garudaId": "23384"
+  },
+  {
+    "queryKey": "jurnalintelekdancendikiawannusantara",
+    "journalName": "Jurnal Intelek Dan Cendikiawan Nusantara",
+    "sintaRank": "-",
+    "publisher": "-",
+    "ojsUrl": "-",
+    "garudaId": "-"
+  },
+  {
+    "queryKey": "nusantarajournalforsoutheastasianislamicstudies",
+    "journalName": "Nusantara Journal for Southeast Asian Islamic Studies",
+    "sintaRank": "-",
+    "publisher": "-",
+    "ojsUrl": "-",
+    "garudaId": "-"
+  },
+  {
+    "queryKey": "journalofinformaticselectricalandelectronicsengineering",
+    "journalName": "Journal of Informatics, Electrical and Electronics Engineering",
+    "sintaRank": "-",
+    "publisher": "-",
+    "ojsUrl": "-",
+    "garudaId": "-"
+  },
+  {
+    "queryKey": "eksaktajournalofsciencesanddataanalysis",
+    "journalName": "EKSAKTA: Journal of Sciences and Data Analysis",
+    "sintaRank": "S3",
+    "publisher": "Universitas Islam Indonesia",
+    "ojsUrl": "https://journal.uii.ac.id/Eksakta",
+    "garudaId": "571"
+  },
+  {
+    "queryKey": "jurnalbegaweteknologiinformasi",
+    "journalName": "Jurnal Begawe Teknologi Informasi",
+    "sintaRank": "S5",
+    "publisher": "Universitas Mataram",
+    "ojsUrl": "http://begawe.unram.ac.id/index.php/JBTI",
+    "garudaId": "24400"
+  },
+  {
+    "queryKey": "khidmatunajurnalpengabdianmasyarakat",
+    "journalName": "Khidmatuna: Jurnal Pengabdian Masyarakat",
+    "sintaRank": "S3",
+    "publisher": "Lembaga Penerbitan, Penelitian dan Pengabdian Masyarakat (LP3M) Institut Agama Islam Syarifuddin Lumajang Indonesia.",
+    "ojsUrl": "https://ejournal.iaisyarifuddin.ac.id/index.php/khidmatuna",
+    "garudaId": "31559"
+  },
+  {
+    "queryKey": "jasie",
+    "journalName": "JASIEK (Jurnal Aplikasi Sains, Informasi, Elektronika dan Komputer)",
+    "sintaRank": "S2",
+    "publisher": "Universitas Merdeka Malang",
+    "ojsUrl": "https://jurnal.unmer.ac.id/index.php/jasiek/",
+    "garudaId": "15921"
+  },
+  {
+    "queryKey": "islamiccommunicationjournal",
+    "journalName": "Islamic Communication Journal",
+    "sintaRank": "S2",
+    "publisher": "Program Studi Komunikasi dan Penyiaran Islam Fakultas Dakwah dan Komunikasi",
+    "ojsUrl": "https://journal.walisongo.ac.id/index.php/icj",
+    "garudaId": "9602"
+  },
+  {
+    "queryKey": "jurnalmahasiswateknikinformatika",
+    "journalName": "Algoritme Jurnal Mahasiswa Teknik Informatika",
+    "sintaRank": "S4",
+    "publisher": "Universitas Multi Data Palembang",
+    "ojsUrl": "https://jurnal.mdp.ac.id/index.php/algoritme",
+    "garudaId": "24585"
+  },
+  {
+    "queryKey": "indonesianjournalofislamicstudies",
+    "journalName": "Indonesian Journal of Islamic Studies (IJIS)",
+    "sintaRank": "-",
+    "publisher": "-",
+    "ojsUrl": "-",
+    "garudaId": "-"
+  },
+  {
+    "queryKey": "jurnalpendidikanguru",
+    "journalName": "Primary: Jurnal Pendidikan Guru Sekolah Dasar",
+    "sintaRank": "S2",
+    "publisher": "Universitas Riau",
+    "ojsUrl": "https://primary.ejournal.unri.ac.id/index.php/JPFKIP",
+    "garudaId": "6095"
+  },
+  {
+    "queryKey": "jurnalpenginderaanjauhdanpengolahandatacitradigital",
+    "journalName": "Jurnal Penginderaan Jauh dan Pengolahan Data Citra Digital",
+    "sintaRank": "S2",
+    "publisher": "Institut Teknologi Sepuluh Nopember Surabaya",
+    "ojsUrl": "https://journal.its.ac.id/index.php/inderaja/index",
+    "garudaId": "42041"
+  },
+  {
+    "queryKey": "aldaliljurnalilmusosialpolitikdanhukum",
+    "journalName": "AL-DALIL: Jurnal Ilmu Sosial, Politik, dan Hukum",
+    "sintaRank": "-",
+    "publisher": "-",
+    "ojsUrl": "-",
+    "garudaId": "-"
+  },
+  {
+    "queryKey": "krinokjurnalpendidikansejarahdansejarah",
+    "journalName": "Krinok:Jurnal Linguistik Budaya",
+    "sintaRank": "S5",
+    "publisher": "Universitas Muara Bungo",
+    "ojsUrl": "https://ojs.umb-bungo.ac.id/index.php/Krinok",
+    "garudaId": "22756"
+  },
+  {
+    "queryKey": "qolamunajurnalstudiislam",
+    "journalName": "Qolamuna : Jurnal Studi Islam",
+    "sintaRank": "-",
+    "publisher": "-",
+    "ojsUrl": "-",
+    "garudaId": "-"
+  },
+  {
+    "queryKey": "jurnalmultidisiplinerkapalamada",
+    "journalName": "Jurnal Multidisipliner Kapalamada",
+    "sintaRank": "S5",
+    "publisher": "Pusat Studi Ekonomi Publikasi Ilmiah dan Pengembangan SDM",
+    "ojsUrl": "https://azramedia-indonesia.azramediaindonesia.com/index.php/Kapalamada",
+    "garudaId": "32885"
+  },
+  {
+    "queryKey": "indonesianjournalofinformaticresearchandsoftwareengineering",
+    "journalName": "Indonesian Journal of Informatic Research and Software Engineering (IJIRSE)",
+    "sintaRank": "-",
+    "publisher": "-",
+    "ojsUrl": "-",
+    "garudaId": "-"
+  },
+  {
+    "queryKey": "rabbayanijurnalpendidikandanperadabanislami",
+    "journalName": "RABBAYANI: Jurnal Pendidikan dan Peradaban Islami",
+    "sintaRank": "-",
+    "publisher": "-",
+    "ojsUrl": "-",
+    "garudaId": "-"
+  },
+  {
+    "queryKey": "jurnalrectumtinjauanyuridispenanganantindakpidana",
+    "journalName": "JURNAL RECTUM: Tinjauan Yuridis Penanganan Tindak Pidana",
+    "sintaRank": "S4",
+    "publisher": "Universitas Darma Agung",
+    "ojsUrl": "http://jurnal.darmaagung.ac.id/index.php/jurnalrectum",
+    "garudaId": "20101"
+  },
+  {
+    "queryKey": "abdimasunwahas",
+    "journalName": "Abdimas UNWAHAS : Jurnal Pengabdian Masyarakat UNWAHAS",
+    "sintaRank": "S5",
+    "publisher": "LP2M Universitas Wahid Hasyim Semarang",
+    "ojsUrl": "https://publikasiilmiah.unwahas.ac.id/index.php/ABD/issue/archive",
+    "garudaId": "16654"
+  },
+  {
+    "queryKey": "maqasid",
+    "journalName": "Jurnal Al-Maqasid : Jurnal Ilmu Kesyariahan dan Keperdataan",
+    "sintaRank": "S4",
+    "publisher": "Fakultas Syariah dan Ilmu Hukum IAIN Padangsidimpuan",
+    "ojsUrl": "http://jurnal.iain-padangsidimpuan.ac.id/index.php/almaqasid/index",
+    "garudaId": "34304"
+  },
+  {
+    "queryKey": "transformatikajurnalbahasasastradanpengajarannya",
+    "journalName": "Jurnal Transformatika",
+    "sintaRank": "S3",
+    "publisher": "Universitas Semarang",
+    "ojsUrl": "http://journals.usm.ac.id/index.php/transformatika",
+    "garudaId": "7612"
+  },
+  {
+    "queryKey": "emergingstatisticsanddatasciencejournal",
+    "journalName": "Emerging Statistics and Data Science Journal",
+    "sintaRank": "-",
+    "publisher": "-",
+    "ojsUrl": "-",
+    "garudaId": "-"
+  },
+  {
+    "queryKey": "muhammadiyahlawreviewjournal",
+    "journalName": "Muhammadiyah Law Review",
+    "sintaRank": "S6",
+    "publisher": "Universitas Muhammadiyah Metro",
+    "ojsUrl": "https://ojs.ummetro.ac.id/index.php/law",
+    "garudaId": "24213"
+  },
+  {
+    "queryKey": "pendasjurnalilmiahpendidikandasar",
+    "journalName": "Pendas : Jurnal Ilmiah Pendidikan Dasar",
+    "sintaRank": "S4",
+    "publisher": "Universitas Pasundan",
+    "ojsUrl": "http://journal.unpas.ac.id/index.php/pendas",
+    "garudaId": "12005"
+  },
+  {
+    "queryKey": "linguaskolastika",
+    "journalName": "Lingua Skolastika",
+    "sintaRank": "-",
+    "publisher": "-",
+    "ojsUrl": "-",
+    "garudaId": "-"
+  },
+  {
+    "queryKey": "pimathematicseducationjournal",
+    "journalName": "Pi: Mathematics Education Journal",
+    "sintaRank": "-",
+    "publisher": "-",
+    "ojsUrl": "-",
+    "garudaId": "-"
+  },
+  {
+    "queryKey": "jurnalsainsindonesia",
+    "journalName": "Jurnal Bioteknologi & Biosains Indonesia",
+    "sintaRank": "S2",
+    "publisher": "Balai Bioteknologi, Badan Pengkajian dan Penerapan Teknologi (BPPT)",
+    "ojsUrl": "http://ejurnal.bppt.go.id/index.php/JBBI/index",
+    "garudaId": "39277"
+  },
+  {
+    "queryKey": "asa",
+    "journalName": "ASA",
+    "sintaRank": "-",
+    "publisher": "-",
+    "ojsUrl": "-",
+    "garudaId": "-"
+  },
+  {
+    "queryKey": "jurnalilmiahsisteminformasidanilmukomputer",
+    "journalName": "Jurnal Ilmiah Sistem Informasi dan Ilmu Komputer",
+    "sintaRank": "S5",
+    "publisher": "Barenlitbangda Kabupaten Semarang",
+    "ojsUrl": "http://journal.sinov.id/index.php/juisik",
+    "garudaId": "27462"
+  },
+  {
+    "queryKey": "alaminjurnalilmupendidikandansosialhumaniora",
+    "journalName": "Al-Amin: Jurnal Ilmu Pendidikan dan Sosial Humaniora",
+    "sintaRank": "S5",
+    "publisher": "Universitas Islam Al-Kifayah Riau",
+    "ojsUrl": "https://ejournal.alkifayahriau.ac.id/index.php/alamin",
+    "garudaId": "32804"
+  },
+  {
+    "queryKey": "jagomipajurnalpendidikanmatematikadanipa",
+    "journalName": "JagoMIPA: Jurnal Pendidikan Matematika dan IPA",
+    "sintaRank": "S3",
+    "publisher": "Yayasan Pendidikan Bima Berilmu",
+    "ojsUrl": "https://jurnal.bimaberilmu.com/index.php/jagomipa",
+    "garudaId": "21785"
+  },
+  {
+    "queryKey": "infotekjarjurnalnasionalinformatikadanteknologijaringan",
+    "journalName": "InfoTekJar : Jurnal Nasional Informatika dan Teknologi Jaringan",
+    "sintaRank": "S4",
+    "publisher": "Universitas Islam Sumatera Utara",
+    "ojsUrl": "https://jurnal.uisu.ac.id/index.php/infotekjar",
+    "garudaId": "9538"
+  },
+  {
+    "queryKey": "alittihadjurnalpemikirandanhukumislam",
+    "journalName": "Al-Ittihad: Jurnal Pemikiran dan Hukum Islam",
+    "sintaRank": "S5",
+    "publisher": "Sekolah Tinggi Ilmu Syariah Al-Ittihad Bima",
+    "ojsUrl": "https://e-journal.stisbima.ac.id/index.php/ittihad",
+    "garudaId": "16905"
+  },
+  {
+    "queryKey": "refleksi",
+    "journalName": "REFLEKSI",
+    "sintaRank": "S2",
+    "publisher": "Fakultas Ushuluddin UIN Syarif Hidayatullah Jakarta",
+    "ojsUrl": "http://journal.uinjkt.ac.id/index.php/refleksi/index",
+    "garudaId": "4983"
+  },
+  {
+    "queryKey": "khazanahjurnalsejarahdankebudayaanislam",
+    "journalName": "Khazanah: Jurnal Studi Islam dan Humaniora",
+    "sintaRank": "S2",
+    "publisher": "Universitas Islam Negeri Antasari",
+    "ojsUrl": "http://jurnal.uin-antasari.ac.id/index.php/khazanah",
+    "garudaId": "13761"
+  },
+  {
+    "queryKey": "liwauldakwahjurnalkajiandakwahdanmasyarakatislam",
+    "journalName": "Liwaul Dakwah: Jurnal Kajian Dakwah dan Masyarakat Islam",
+    "sintaRank": "S4",
+    "publisher": "Institut Agama Islam Negeri Lhokseumawe",
+    "ojsUrl": "https://journal.iainlhokseumawe.ac.id/index.php/liwauldakwah",
+    "garudaId": "37432"
+  },
+  {
+    "queryKey": "jurnalintelekinsancendikia",
+    "journalName": "Jurnal Intelek Insan Cendikia",
+    "sintaRank": "-",
+    "publisher": "-",
+    "ojsUrl": "-",
+    "garudaId": "-"
+  },
+  {
+    "queryKey": "jurnalilmiahekonomiislam",
+    "journalName": "Jurnal Ilmiah Ekonomi Islam",
+    "sintaRank": "S3",
+    "publisher": "LPPM STIE AAS Surakarta",
+    "ojsUrl": "http://www.jurnal.stie-aas.ac.id/index.php/jei/",
+    "garudaId": "10171"
+  },
+  {
+    "queryKey": "jurnalhutantropis",
+    "journalName": "Jurnal Hutan Tropis",
+    "sintaRank": "S2",
+    "publisher": "Fakultas Kehutanan Universitas Lambung Mangkurat dan Persatuan Sarjana Kehutanan Indonesia",
+    "ojsUrl": "https://ppjp.ulm.ac.id/journal/index.php/jht/issue/archive",
+    "garudaId": "26073"
+  },
+  {
+    "queryKey": "journalofinformationtechnologycomputerscienceandelectricalengineering",
+    "journalName": "Journal of Information Technology, computer science and Electrical Engineering",
+    "sintaRank": "-",
+    "publisher": "-",
+    "ojsUrl": "-",
+    "garudaId": "-"
+  },
+  {
+    "queryKey": "jurnalpenelitianserambihukum",
+    "journalName": "JURNAL PENELITIAN SERAMBI HUKUM",
+    "sintaRank": "-",
+    "publisher": "-",
+    "ojsUrl": "-",
+    "garudaId": "-"
+  },
+  {
+    "queryKey": "jurnalpekommas",
+    "journalName": "Jurnal Pekommas",
+    "sintaRank": "S4",
+    "publisher": "Sekolah Tinggi Multi Media \",
+    "ojsUrl": "https://jurnal.kominfo.go.id/index.php/pekommas/index",
+    "garudaId": "6557"
+  },
+  {
+    "queryKey": "procediaofsocialsciencesandhumanities",
+    "journalName": "Procedia of Social Sciences and Humanities",
+    "sintaRank": "-",
+    "publisher": "-",
+    "ojsUrl": "-",
+    "garudaId": "-"
+  },
+  {
+    "queryKey": "jurnalilmukomputerdaninformatika",
+    "journalName": "Khazanah Informatika: Jurnal Ilmu Komputer dan Informatika",
+    "sintaRank": "S2",
+    "publisher": "Muhammadiyah University Press",
+    "ojsUrl": "http://journals.ums.ac.id/index.php/khif",
+    "garudaId": "8568"
+  },
+  {
+    "queryKey": "tarikhjournalofislamichistoryandcivilization",
+    "journalName": "Tarikh : Journal of Islamic History and Civilization",
+    "sintaRank": "-",
+    "publisher": "-",
+    "ojsUrl": "-",
+    "garudaId": "-"
+  },
+  {
+    "queryKey": "didaktikjurnalilmiahpgsdstkipsubang",
+    "journalName": "Didaktik : Jurnal Ilmiah PGSD STKIP Subang",
+    "sintaRank": "-",
+    "publisher": "-",
+    "ojsUrl": "-",
+    "garudaId": "-"
+  },
+  {
+    "queryKey": "jisipjurnalilmusosialdanpendidikan",
+    "journalName": "JISIP (Jurnal Ilmu Sosial dan Pendidikan)",
+    "sintaRank": "S4",
+    "publisher": "Lembaga Penelitian dan Pendidikan (LPP) Mandala",
+    "ojsUrl": "http://ejournal.mandalanursa.org/index.php/JISIP/issue/archive",
+    "garudaId": "14493"
+  },
+  {
+    "queryKey": "jurnalfarmasetis",
+    "journalName": "Jurnal Farmasetis",
+    "sintaRank": "S4",
+    "publisher": "STIKES Kendal",
+    "ojsUrl": "https://journal2.stikeskendal.ac.id/index.php/far",
+    "garudaId": "29790"
+  },
+  {
+    "queryKey": "malcomindonesianjournalofmachinelearningandcomputerscience",
+    "journalName": "Malcom: Indonesian Journal of Machine Learning and Computer Science",
+    "sintaRank": "S3",
+    "publisher": "Institut Riset dan Publikasi Indonesia",
+    "ojsUrl": "https://journal.irpi.or.id/index.php/malcom",
+    "garudaId": "27540"
+  },
+  {
+    "queryKey": "mathunesajurnalilmiahmatematika",
+    "journalName": "MATHunesa: Jurnal Ilmiah Matematika",
+    "sintaRank": "S4",
+    "publisher": "Universitas Negeri Surabaya",
+    "ojsUrl": "https://ejournal.unesa.ac.id/index.php/mathunesa",
+    "garudaId": "24080"
+  },
+  {
+    "queryKey": "jurnalbastra",
+    "journalName": "Sirok Bastra",
+    "sintaRank": "S4",
+    "publisher": "Kantor Bahasa Kepulauan Bangka Belitung",
+    "ojsUrl": "http://sirokbastra.kemdikbud.go.id/index.php/sirokbastra/index",
+    "garudaId": "16276"
+  },
+  {
+    "queryKey": "jurnalilmiahgaluhjustisi",
+    "journalName": "Jurnal Ilmiah Galuh Justisi",
+    "sintaRank": "S4",
+    "publisher": "Universitas Galuh",
+    "ojsUrl": "https://jurnal.unigal.ac.id/index.php/galuhjustisi",
+    "garudaId": "14409"
+  },
+  {
+    "queryKey": "historiamadaniajurnalilmusejarah",
+    "journalName": "Historia Madania: Jurnal Ilmu Sejarah",
+    "sintaRank": "S3",
+    "publisher": "UIN Sunan Gunung Djati Bandung",
+    "ojsUrl": "https://journal.uinsgd.ac.id/index.php/historia",
+    "garudaId": "18831"
+  },
+  {
+    "queryKey": "journalofgoldengenerationeducation",
+    "journalName": "Journal of Golden Generation Education",
+    "sintaRank": "-",
+    "publisher": "-",
+    "ojsUrl": "-",
+    "garudaId": "-"
+  },
+  {
+    "queryKey": "revormajurnalpendidikandanpemikiran",
+    "journalName": "Revorma: Jurnal Pendidikan dan Pemikiran",
+    "sintaRank": "S5",
+    "publisher": "Madrasah Aliyah Negeri 1 Kota Kediri",
+    "ojsUrl": "https://ejournal-revorma.sch.id/index.php/mansa",
+    "garudaId": "35651"
+  },
+  {
+    "queryKey": "bimasterbuletinilmiahmatematikastatistikadanterapannya",
+    "journalName": "BIMASTER : Buletin Ilmiah Matematika, Statistika dan Terapannya",
+    "sintaRank": "-",
+    "publisher": "-",
+    "ojsUrl": "-",
+    "garudaId": "-"
+  },
+  {
+    "queryKey": "jbsijurnalbahasadansastraindonesia",
+    "journalName": "JBSI: Jurnal Bahasa dan Sastra Indonesia",
+    "sintaRank": "S4",
+    "publisher": "Information Technology and Science",
+    "ojsUrl": "https://jurnal.itscience.org/index.php/jbsi",
+    "garudaId": "30176"
+  },
+  {
+    "queryKey": "ganecswara",
+    "journalName": "GANEC SWARA",
+    "sintaRank": "S4",
+    "publisher": "Yayasan Al-Amin Qalbu",
+    "ojsUrl": "https://jurnal.yalamqa.com/index.php/gara",
+    "garudaId": "14606"
+  },
+  {
+    "queryKey": "raudhahproudtobeprofessional81",
+    "journalName": "Raudhah - Proud To Be Professional مجلد 8 عدد 1",
+    "sintaRank": "-",
+    "publisher": "-",
+    "ojsUrl": "-",
+    "garudaId": "-"
+  },
+  {
+    "queryKey": "jeeeu",
+    "journalName": "JEEE-U Journal of Electrical and Electronic Engineering-UMSIDA",
+    "sintaRank": "S4",
+    "publisher": "Universitas Muhammadiyah Sidoarjo",
+    "ojsUrl": "https://jeeeu.umsida.ac.id/index.php/jeeeu",
+    "garudaId": "21993"
+  },
+  {
+    "queryKey": "paramurobijurnalpendidikanagamaislam",
+    "journalName": "PARAMUROBI: JURNAL PENDIDIKAN AGAMA ISLAM",
+    "sintaRank": "S4",
+    "publisher": "Program Studi Pendidikan Agama Islam Fakultas Ilmu Tarbiyah dan Keguruan UNSIQ Wonosobo",
+    "ojsUrl": "https://ojs.unsiq.ac.id/index.php/paramurobi",
+    "garudaId": "-"
+  },
+  {
+    "queryKey": "jurnalstudiagamadanmasyarakat",
+    "journalName": "Jurnal Studi Agama dan Masyarakat",
+    "sintaRank": "S2",
+    "publisher": "Universitas Islam Negeri Palangka Raya",
+    "ojsUrl": "http://e-journal.iain-palangkaraya.ac.id/index.php/jsam",
+    "garudaId": "8978"
+  },
+  {
+    "queryKey": "jurnalsistemteknikindustri",
+    "journalName": "Jurnal Sistem Teknik Industri",
+    "sintaRank": "S4",
+    "publisher": "Universitas Sumatera Utara",
+    "ojsUrl": "https://talenta.usu.ac.id/jsti/index",
+    "garudaId": "16256"
+  },
+  {
+    "queryKey": "experimentalstudentexperiences",
+    "journalName": "Experimental Student Experiences",
+    "sintaRank": "-",
+    "publisher": "-",
+    "ojsUrl": "-",
+    "garudaId": "-"
+  },
+  {
+    "queryKey": "historiaislamicajournalofislamichistoryandcivilization",
+    "journalName": "Historia Islamica: Journal of Islamic History and Civilization",
+    "sintaRank": "S4",
+    "publisher": "Institut Agama Islam Negeri Manado",
+    "ojsUrl": "https://ejournal.iain-manado.ac.id/index.php/historia",
+    "garudaId": "31333"
+  },
+  {
+    "queryKey": "studentscientificcreativityjournal",
+    "journalName": "Student Scientific Creativity Journal",
+    "sintaRank": "S5",
+    "publisher": "Amik Veteran Purwokerto",
+    "ojsUrl": "https://journal.amikveteran.ac.id/index.php/sscj",
+    "garudaId": "29021"
+  },
+  {
+    "queryKey": "journalofmanagementspecialists",
+    "journalName": "Journal of Management Specialists",
+    "sintaRank": "-",
+    "publisher": "-",
+    "ojsUrl": "-",
+    "garudaId": "-"
+  },
+  {
+    "queryKey": "ieraislamiceducationandresearchacademy",
+    "journalName": "IERA, Islamic Education and Research Academy",
+    "sintaRank": "-",
+    "publisher": "-",
+    "ojsUrl": "-",
+    "garudaId": "-"
+  },
+  {
+    "queryKey": "multidisciplinaryresearchjournal",
+    "journalName": "ACCELERATION: Multidisciplinary Research Journal",
+    "sintaRank": "S4",
+    "publisher": "PT. Akselerasi Karya Mandiri",
+    "ojsUrl": "https://e-publisher.my.id/index.php/amrj",
+    "garudaId": "37301"
+  },
+  {
+    "queryKey": "journalislamicstudiesofmuhammadiyah",
+    "journalName": "Journal Islamic Studies of Muhammadiyah",
+    "sintaRank": "-",
+    "publisher": "-",
+    "ojsUrl": "-",
+    "garudaId": "-"
+  },
+  {
+    "queryKey": "nuranijurnalstudiagamadanperadabanspiritual",
+    "journalName": "Nurani: Jurnal Kajian Syariah dan Masyarakat",
+    "sintaRank": "S2",
+    "publisher": "Universitas Islam Negeri Raden Fatah Palembang",
+    "ojsUrl": "http://jurnal.radenfatah.ac.id/index.php/Nurani",
+    "garudaId": "7616"
+  },
+  {
+    "queryKey": "manajerialjurnalinovasimanajemendansupervisipendidikan",
+    "journalName": "Jurnal Manajerial",
+    "sintaRank": "S3",
+    "publisher": "Universitas Muhammadiyah Gresik",
+    "ojsUrl": "http://journal.umg.ac.id/index.php/manajerial/issue/archive",
+    "garudaId": "15263"
+  },
+  {
+    "queryKey": "artikulasijurnalpendidikan",
+    "journalName": "Artikulasi : Jurnal Pendidikan",
+    "sintaRank": "S4",
+    "publisher": "Universitas Simalungun",
+    "ojsUrl": "https://jurnal.usi.ac.id/index.php/artikulasi",
+    "garudaId": "22746"
+  },
+  {
+    "queryKey": "jurnalmedikahutama",
+    "journalName": "Jurnal Medika Hutama",
+    "sintaRank": "-",
+    "publisher": "-",
+    "ojsUrl": "-",
+    "garudaId": "-"
+  },
+  {
+    "queryKey": "annadwah",
+    "journalName": "An Nadwah",
+    "sintaRank": "S5",
+    "publisher": "Universitas Islam Negeri Sumatera Utara",
+    "ojsUrl": "http://jurnal.uinsu.ac.id/index.php/nadwah",
+    "garudaId": "15421"
+  },
+  {
+    "queryKey": "jurnalmanajemenpendidikandanilmusosial",
+    "journalName": "Jurnal Manajemen Pendidikan dan Ilmu Sosial (JMPIS)",
+    "sintaRank": "S3",
+    "publisher": "DINASTI REVIEW",
+    "ojsUrl": "https://dinastirev.org/JMPIS",
+    "garudaId": "19612"
+  },
+  {
+    "queryKey": "jurnalalaqidah",
+    "journalName": "JURNAL AL-AQIDAH",
+    "sintaRank": "-",
+    "publisher": "-",
+    "ojsUrl": "-",
+    "garudaId": "-"
+  },
+  {
+    "queryKey": "edukata",
+    "journalName": "EDU-KATA: Jurnal Bahasa, Sastra, dan Pembelajarannya",
+    "sintaRank": "S4",
+    "publisher": "Universitas Islam Darul Ulum",
+    "ojsUrl": "http://e-jurnal.unisda.ac.id/index.php/kata",
+    "garudaId": "11692"
+  },
+  {
+    "queryKey": "jurnalbioslogos",
+    "journalName": "Jurnal Bios Logos",
+    "sintaRank": "S3",
+    "publisher": "Universitas Sam Ratulangi",
+    "ojsUrl": "https://ejournal.unsrat.ac.id/index.php/bioslogos/issue/archive",
+    "garudaId": "1026"
+  },
+  {
+    "queryKey": "empirismajurnalpemikirandankebudayaanislam",
+    "journalName": "Empirisma: Jurnal Pemikiran dan Kebudayaan Islam",
+    "sintaRank": "-",
+    "publisher": "-",
+    "ojsUrl": "-",
+    "garudaId": "-"
+  },
+  {
+    "queryKey": "jurnalonlinemahasiswabidangpertanian",
+    "journalName": "Jurnal Online Mahasiswa (JOM) Bidang Pertanian",
+    "sintaRank": "-",
+    "publisher": "-",
+    "ojsUrl": "-",
+    "garudaId": "-"
+  },
+  {
+    "queryKey": "alhikmahjournalforreligiousstudies",
+    "journalName": "Al-Hikmah Journal for Religious Studies",
+    "sintaRank": "-",
+    "publisher": "-",
+    "ojsUrl": "-",
+    "garudaId": "-"
+  },
+  {
+    "queryKey": "madanijurnalilmiahmultidisiplin",
+    "journalName": "Madani: Jurnal Pengabdian Masyarakat dan Kewirausahaan",
+    "sintaRank": "S3",
+    "publisher": "Universitas Internasional Batam",
+    "ojsUrl": "https://journal.uib.ac.id/index.php/madani/index",
+    "garudaId": "31776"
+  },
+  {
+    "queryKey": "griyajournalofmathematicseducationandapplication",
+    "journalName": "Griya Journal of Mathematics Education and Application",
+    "sintaRank": "-",
+    "publisher": "-",
+    "ojsUrl": "-",
+    "garudaId": "-"
+  },
+  {
+    "queryKey": "procediaofengineeringandlifescience",
+    "journalName": "Procedia of Engineering and Life Science",
+    "sintaRank": "-",
+    "publisher": "-",
+    "ojsUrl": "-",
+    "garudaId": "-"
+  },
+  {
+    "queryKey": "jurnalsisfokom",
+    "journalName": "Jurnal Sisfokom (Sistem Informasi dan Komputer)",
+    "sintaRank": "S3",
+    "publisher": "LPPM ISB Atma Luhur",
+    "ojsUrl": "http://jurnal.atmaluhur.ac.id/index.php/sisfokom/index",
+    "garudaId": "12764"
+  },
+  {
+    "queryKey": "tarikhunajurnalsejarahperadabanislam",
+    "journalName": "Tarikhuna: Journal of History and History Education",
+    "sintaRank": "S4",
+    "publisher": "Universitas Islam Negeri Imam Bonjol Padang",
+    "ojsUrl": "https://ejournal.uinib.ac.id/jurnal/index.php/tarikhuna",
+    "garudaId": "21450"
+  },
+  {
+    "queryKey": "jurnalmetamorfosa",
+    "journalName": "METAMORFOSA Journal of Biological Sciences",
+    "sintaRank": "S3",
+    "publisher": "Universitas Udayana",
+    "ojsUrl": "https://ojs.unud.ac.id/index.php/metamorfosa/index",
+    "garudaId": "940"
+  },
+  {
+    "queryKey": "diglosiajurnalpendidikankebahasaandankesusastraanindonesia",
+    "journalName": "Diglosia: Jurnal Kajian Bahasa, Sastra, dan Pengajarannya",
+    "sintaRank": "S2",
+    "publisher": "Universitas Mulawarman",
+    "ojsUrl": "http://diglosiaunmul.com/index.php/diglosia",
+    "garudaId": "12551"
+  },
+  {
+    "queryKey": "journalofadministrationandinternationaldevelopment",
+    "journalName": "Journal of Administration and International Development",
+    "sintaRank": "S5",
+    "publisher": "Politeknik Imigrasi",
+    "ojsUrl": "https://journal.poltekim.ac.id/jaid",
+    "garudaId": "32658"
+  },
+  {
+    "queryKey": "studiaeconomicajurnalekonomiislamstudiaeconomicajurnalekonomiislam",
+    "journalName": "Studia Economica: Jurnal Ekonomi Islam",
+    "sintaRank": "S4",
+    "publisher": "Universitas Islam Negeri Sumatera Utara",
+    "ojsUrl": "http://jurnal.uinsu.ac.id/index.php/studiaeconomica",
+    "garudaId": "9286"
+  },
+  {
+    "queryKey": "ecobuss",
+    "journalName": "eCo-Buss",
+    "sintaRank": "S5",
+    "publisher": "Komunitas Dosen Indonesia",
+    "ojsUrl": "https://jurnal.kdi.or.id/index.php/eb",
+    "garudaId": "16637"
+  },
+  {
+    "queryKey": "beritabiologi",
+    "journalName": "Berita Biologi",
+    "sintaRank": "S2",
+    "publisher": "Badan Riset dan Inovasi Nasional",
+    "ojsUrl": "https://ejournal.brin.go.id/berita_biologi",
+    "garudaId": "43421"
+  },
+  {
+    "queryKey": "kibascenderawasih",
+    "journalName": "Kibas Cenderawasih : Jurnal Ilmiah Kebahasaan dan Kesastraan",
+    "sintaRank": "S4",
+    "publisher": "Balai Bahasa Provinsi Papua",
+    "ojsUrl": "http://kibascenderawasih.kemdikbud.go.id/index.php/kibas",
+    "garudaId": "23377"
+  },
+  {
+    "queryKey": "jurnalaliqtishad",
+    "journalName": "Al-Iqtishad : Jurnal Ilmu Ekonomi Syariah (Journal of Islamic Economics)",
+    "sintaRank": "S2",
+    "publisher": "Universitas Islam Negeri Syarif Hidayatullah Jakarta",
+    "ojsUrl": "https://journal.uinjkt.ac.id/index.php/iqtishad/index",
+    "garudaId": "6183"
+  },
+  {
+    "queryKey": "alilmiyajurnalpendidikanislam",
+    "journalName": "Al-Ilmiya: Jurnal Pendidikan Islam",
+    "sintaRank": "-",
+    "publisher": "-",
+    "ojsUrl": "-",
+    "garudaId": "-"
+  },
+  {
+    "queryKey": "jurnalteknikkimia",
+    "journalName": "CHEMICA Jurnal Teknik Kimia",
+    "sintaRank": "S2",
+    "publisher": "Program Studi Teknik Kimia, Fakultas Teknologi Industri, Universitas Ahmad Dahlan",
+    "ojsUrl": "http://journal.uad.ac.id/index.php/CHEMICA/",
+    "garudaId": "6018"
+  },
+  {
+    "queryKey": "indonesianjournalofhealthinformationmanagement",
+    "journalName": "Indonesian Journal of Health Information Management",
+    "sintaRank": "-",
+    "publisher": "-",
+    "ojsUrl": "-",
+    "garudaId": "-"
+  },
+  {
+    "queryKey": "eltadibjournalofislamiceducation",
+    "journalName": "EL-TA’DIB: Journal of Islamic Education",
+    "sintaRank": "-",
+    "publisher": "-",
+    "ojsUrl": "-",
+    "garudaId": "-"
+  },
+  {
+    "queryKey": "journaloflexgeneralis",
+    "journalName": "Journal of Lex Generalis (JLG)",
+    "sintaRank": "-",
+    "publisher": "-",
+    "ojsUrl": "-",
+    "garudaId": "-"
+  },
+  {
+    "queryKey": "bahterajurnalpendidikanbahasadansastra",
+    "journalName": "BAHTERA : Jurnal Pendidikan Bahasa dan Sastra",
+    "sintaRank": "S4",
+    "publisher": "Program Studi Pendidikan Bahasa Program Pascasarjana Universitas Negeri Jakarta",
+    "ojsUrl": "http://journal.unj.ac.id/unj/index.php/bahtera/",
+    "garudaId": "14892"
+  },
+  {
+    "queryKey": "jurnalteknologiinformatikadankomputer",
+    "journalName": "Jurnal Teknologi Informatika dan Komputer",
+    "sintaRank": "S4",
+    "publisher": "Universitas Mohammad Husni Thamrin",
+    "ojsUrl": "http://journal.thamrin.ac.id/index.php/jtik",
+    "garudaId": "19214"
+  },
+  {
+    "queryKey": "litrajurnalhukumlingkungantataruangdanagraria",
+    "journalName": "LITRA: Jurnal Hukum Lingkungan, Tata Ruang, dan Agraria",
+    "sintaRank": "S4",
+    "publisher": "Departemen Hukum Lingkungan, Tata Ruang, dan Agraria Fakultas Hukum Universitas Padjadjaran",
+    "ojsUrl": "https://jurnal.fh.unpad.ac.id/index.php/litra",
+    "garudaId": "33066"
+  },
+  {
+    "queryKey": "almaktabahjurnalstudiislaminterdisiplin",
+    "journalName": "Al-Maktabah: Jurnal Studi Islam Interdisiplin",
+    "sintaRank": "-",
+    "publisher": "-",
+    "ojsUrl": "-",
+    "garudaId": "-"
+  },
+  {
+    "queryKey": "aksiomajurnalmatematikadanpendidikanmatematika",
+    "journalName": "AKSIOMA: Jurnal Program Studi Pendidikan Matematika",
+    "sintaRank": "S2",
+    "publisher": "Universitas Muhammadiyah Metro",
+    "ojsUrl": "http://ojs.fkip.ummetro.ac.id/index.php/matematika",
+    "garudaId": "7291"
+  },
+  {
+    "queryKey": "jurnalsilvasamalas",
+    "journalName": "Jurnal Silva Samalas: Journal of Forestry and Plant Science",
+    "sintaRank": "S3",
+    "publisher": "Universitas Pendidikan Mandalika",
+    "ojsUrl": "https://e-journal.undikma.ac.id/index.php/jss",
+    "garudaId": "21261"
+  },
+  {
+    "queryKey": "academiaopen",
+    "journalName": "Academia Open",
+    "sintaRank": "S3",
+    "publisher": "Universitas Muhammadiyah Sidoarjo",
+    "ojsUrl": "https://acopen.umsida.ac.id/index.php/acopen/login",
+    "garudaId": "45712"
+  },
+  {
+    "queryKey": "syams",
+    "journalName": "Syams",
+    "sintaRank": "-",
+    "publisher": "-",
+    "ojsUrl": "-",
+    "garudaId": "-"
+  },
+  {
+    "queryKey": "journalofsocialscienceanddigitalmarketing",
+    "journalName": "Journal of Social Science and Digital Marketing",
+    "sintaRank": "-",
+    "publisher": "-",
+    "ojsUrl": "-",
+    "garudaId": "-"
+  },
+  {
+    "queryKey": "jurnalkajianbudayadanhumaniora",
+    "journalName": "Jurnal Kajian Budaya dan Humaniora (JKBH)",
+    "sintaRank": "S5",
+    "publisher": "Lembaga Independen Tradisi Adat, Sejarah dan Budaya Nusantara",
+    "ojsUrl": "https://ejournal.lintasbudayanusantara.net/index.php/jkbh",
+    "garudaId": "37536"
+  },
+  {
+    "queryKey": "jurnalabdielkhazanahpemikiranteologipendidikanagamakristendanmusikgereja",
+    "journalName": "Jurnal Abdiel: Khazanah Pemikiran Teologi, Pendidikan Agama Kristen dan Musik Gereja",
+    "sintaRank": "-",
+    "publisher": "-",
+    "ojsUrl": "-",
+    "garudaId": "-"
+  },
+  {
+    "queryKey": "linguistikjurnalbahasadansastra",
+    "journalName": "Linguistik : Jurnal Bahasa dan Sastra",
+    "sintaRank": "-",
+    "publisher": "-",
+    "ojsUrl": "-",
+    "garudaId": "-"
+  },
+  {
+    "queryKey": "comservajurnalpenelitiandanpengabdianmasyarakat",
+    "journalName": "COMSERVA",
+    "sintaRank": "S4",
+    "publisher": "Publikasi Indonesia",
+    "ojsUrl": "https://comserva.publikasiindonesia.id/index.php/comserva",
+    "garudaId": "24247"
+  },
+  {
+    "queryKey": "hastawiyata",
+    "journalName": "Hasta Wiyata",
+    "sintaRank": "S4",
+    "publisher": "Prodi Diksasindo, Fakultas Ilmu Budaya, Universitas Brawijaya",
+    "ojsUrl": "https://hastawiyata.ub.ac.id/index.php/hastawiyata",
+    "garudaId": "14612"
+  },
+  {
+    "queryKey": "prosidingsainsnasionaldanteknologi",
+    "journalName": "Prosiding Sains Nasional dan Teknologi",
+    "sintaRank": "-",
+    "publisher": "-",
+    "ojsUrl": "-",
+    "garudaId": "-"
+  },
+  {
+    "queryKey": "journalofmidwiferyscienceandwomenshealth",
+    "journalName": "Journal of Midwifery Science and Women's Health",
+    "sintaRank": "-",
+    "publisher": "-",
+    "ojsUrl": "-",
+    "garudaId": "-"
+  },
+  {
+    "queryKey": "milangjournalofmathematicsanditsapplications",
+    "journalName": "MILANG Journal of Mathematics and Its Applications",
+    "sintaRank": "-",
+    "publisher": "-",
+    "ojsUrl": "-",
+    "garudaId": "-"
+  },
+  {
+    "queryKey": "journalofclassroomactionresearch",
+    "journalName": "Journal of Classroom Action Research",
+    "sintaRank": "S4",
+    "publisher": "Universitas Mataram",
+    "ojsUrl": "http://jppipa.unram.ac.id/index.php/jcar",
+    "garudaId": "18347"
+  },
+  {
+    "queryKey": "almanhajjurnalhukumdanpranatasosialislam",
+    "journalName": "Al-Manhaj: Jurnal Hukum dan Pranata Sosial Islam",
+    "sintaRank": "S3",
+    "publisher": "Institut Agama Islam Sunan Giri Ponorogo",
+    "ojsUrl": "https://ejournal.insuriponorogo.ac.id/index.php/Almanhaj",
+    "garudaId": "18708"
+  },
+  {
+    "queryKey": "elbanatjurnalpemikirandanpendidikanislam",
+    "journalName": "EL-BANAT: Jurnal Pemikiran dan Pendidikan Islam",
+    "sintaRank": "S4",
+    "publisher": "STAI YPBWI Surabaya",
+    "ojsUrl": "http://ejournal.kopertais4.or.id/susi/index.php/elbanat",
+    "garudaId": "10748"
+  },
+  {
+    "queryKey": "endogamijurnalilmiahkajianantropologi",
+    "journalName": "Endogami: Jurnal Ilmiah Kajian Antropologi",
+    "sintaRank": "S3",
+    "publisher": "Program Studi Antropologi Universitas Diponegoro",
+    "ojsUrl": "https://ejournal.undip.ac.id/index.php/endogami/issue/archive",
+    "garudaId": "12617"
+  },
+  {
+    "queryKey": "alimanjurnalkeislamandankemasyarakatan",
+    "journalName": "Al Iman: Jurnal Keislaman dan Kemasyarakatan",
+    "sintaRank": "-",
+    "publisher": "-",
+    "ojsUrl": "-",
+    "garudaId": "-"
+  },
+  {
+    "queryKey": "jurnaleducatiofkipunma",
+    "journalName": "Jurnal Educatio FKIP UNMA",
+    "sintaRank": "S4",
+    "publisher": "Universitas Majalengka",
+    "ojsUrl": "http://ejournal.unma.ac.id/index.php/educatio/",
+    "garudaId": "17471"
+  },
+  {
+    "queryKey": "geram",
+    "journalName": "GERAM (GERAKAN AKTIF MENULIS)",
+    "sintaRank": "S3",
+    "publisher": "Universitas Islam Riau",
+    "ojsUrl": "https://journal.uir.ac.id/index.php/geram/index",
+    "garudaId": "15340"
+  },
+  {
+    "queryKey": "istinarahrisetkeagamaansosialdanbudaya",
+    "journalName": "Istinarah: Riset Keagamaan, Sosial dan Budaya",
+    "sintaRank": "S4",
+    "publisher": "Universitas Islam Negeri Mahmud Yunus Batusangkar",
+    "ojsUrl": "https://ejournal.uinmybatusangkar.ac.id/ojs/index.php/istinarah",
+    "garudaId": "18392"
+  },
+  {
+    "queryKey": "mdpstudentconference",
+    "journalName": "MDP Student Conference",
+    "sintaRank": "-",
+    "publisher": "-",
+    "ojsUrl": "-",
+    "garudaId": "-"
+  },
+  {
+    "queryKey": "risalahjurnalpendidikandanstudiislam",
+    "journalName": "Risalah, Jurnal Pendidikan dan Studi Islam",
+    "sintaRank": "-",
+    "publisher": "-",
+    "ojsUrl": "-",
+    "garudaId": "-"
+  },
+  {
+    "queryKey": "indonesianjournalofeconomybusinessentrepreneurshipandfinance",
+    "journalName": "Indonesian Journal of Economy, Business, Entrepreneurship and Finance",
+    "sintaRank": "-",
+    "publisher": "-",
+    "ojsUrl": "-",
+    "garudaId": "-"
+  },
+  {
+    "queryKey": "abdimasyarakat",
+    "journalName": "Jurnal Abdi Masyarakat Saburai (JAMS)",
+    "sintaRank": "S3",
+    "publisher": "Universitas Sang Bumi Ruwa Jurai",
+    "ojsUrl": "https://jurnal.saburai.id/index.php/JAMS",
+    "garudaId": "22177"
+  },
+  {
+    "queryKey": "computerscienceandinformationtechnology",
+    "journalName": "Al'Adzkiya International of Computer Science and Information Technology Journal",
+    "sintaRank": "S2",
+    "publisher": "Universitas Muhammadiyah Sumatera Utara",
+    "ojsUrl": "https://aladzkiyajournal.com/index.php/AIoCSIT",
+    "garudaId": "41059"
+  },
+  {
+    "queryKey": "jurnalsisteminformasidanteknologiinformasi",
+    "journalName": "JSITIK: Jurnal Sistem Informasi dan Teknologi Informasi Komputer",
+    "sintaRank": "S5",
+    "publisher": "Cipta Media Harmoni",
+    "ojsUrl": "https://jurnal.ciptamediaharmoni.id/index.php/jsitik",
+    "garudaId": "29548"
+  },
+  {
+    "queryKey": "sajaratunjurnalsejarahdanpembelajaransejarah",
+    "journalName": "SAJARATUN : Jurnal Sejarah dan Pembelajaran Sejarah",
+    "sintaRank": "S4",
+    "publisher": "Universitas Flores",
+    "ojsUrl": "https://e-journal.uniflor.ac.id/index.php/sajaratun",
+    "garudaId": "35431"
+  },
+  {
+    "queryKey": "journalofsport",
+    "journalName": "Champions: Education Journal of Sport, Health, and Recreation",
+    "sintaRank": "S3",
+    "publisher": "Yayasan Insan Mulia Bima",
+    "ojsUrl": "https://ejournal.imbima.org/index.php/champions",
+    "garudaId": "36875"
+  },
+  {
+    "queryKey": "aththariqjurnaldakwahdankomunikasi",
+    "journalName": "Ath Thariq Jurnal Dakwah dan Komunikasi",
+    "sintaRank": "-",
+    "publisher": "-",
+    "ojsUrl": "-",
+    "garudaId": "-"
+  },
+  {
+    "queryKey": "edimensiarsitekturpetra",
+    "journalName": "eDimensi Arsitektur Petra",
+    "sintaRank": "-",
+    "publisher": "-",
+    "ojsUrl": "-",
+    "garudaId": "-"
+  },
+  {
+    "queryKey": "humansouthasianjournalofsocialstudies",
+    "journalName": "HUMAN: South Asian Journal of Social Studies",
+    "sintaRank": "-",
+    "publisher": "-",
+    "ojsUrl": "-",
+    "garudaId": "-"
+  },
+  {
+    "queryKey": "jurnalilmiahhukumdankeadilan",
+    "journalName": "JURNAL ILMIAH HUKUM DAN KEADILAN",
+    "sintaRank": "S5",
+    "publisher": "SEKOLAH TINGGI ILMU HUKUM PAINAN",
+    "ojsUrl": "https://ejurnal.stih-painan.ac.id/index.php/jihk",
+    "garudaId": "29608"
+  },
+  {
+    "queryKey": "damejournaloflaw",
+    "journalName": "Dame Journal of Law",
+    "sintaRank": "-",
+    "publisher": "-",
+    "ojsUrl": "-",
+    "garudaId": "-"
+  },
+  {
+    "queryKey": "sintaksispublikasiparaahlibahasadansastrainggris",
+    "journalName": "Sintaksis : Publikasi Para ahli Bahasa dan Sastra Inggris",
+    "sintaRank": "-",
+    "publisher": "-",
+    "ojsUrl": "-",
+    "garudaId": "-"
+  },
+  {
+    "queryKey": "jurnalpendidikanpemudanusantara",
+    "journalName": "Jurnal Pendidikan Pemuda Nusantara",
+    "sintaRank": "S5",
+    "publisher": "sekolah tinggi keguruan ilmu pendidikan muhammadiyah pagaralam",
+    "ojsUrl": "http://jurnal.stkipm-pagaralam.ac.id/index.php/jppn",
+    "garudaId": "21947"
+  },
+  {
+    "queryKey": "tajdidjurnalpemikirankeislamandankemanusiaan",
+    "journalName": "Tajdid: Jurnal Pemikiran Keislaman dan Kemanusiaan",
+    "sintaRank": "-",
+    "publisher": "-",
+    "ojsUrl": "-",
+    "garudaId": "-"
+  },
+  {
+    "queryKey": "digitalzonejurnalteknologiinformasidankomunikasi",
+    "journalName": "Digital Zone: Jurnal teknologi informasi dan Komunikasi",
+    "sintaRank": "S3",
+    "publisher": "Fakultas ilmu Komputer-universitas lancang kuning",
+    "ojsUrl": "https://journal.unilak.ac.id/index.php/dz/issue/archive",
+    "garudaId": "13553"
+  },
+  {
+    "queryKey": "annajmujurnalmanajemenpendidikanislam",
+    "journalName": "An-Najmu: Jurnal Manajemen Pendidikan Islam",
+    "sintaRank": "-",
+    "publisher": "-",
+    "ojsUrl": "-",
+    "garudaId": "-"
+  },
+  {
+    "queryKey": "sajakjurnalpenelitiandanpengabdiansastrabahasadanpendidikan",
+    "journalName": "Sajak: Jurnal Penelitian dan Pengabdian Sastra, Bahasa, dan Pendidikan",
+    "sintaRank": "-",
+    "publisher": "-",
+    "ojsUrl": "-",
+    "garudaId": "-"
+  },
+  {
+    "queryKey": "informasiinteraktifjurnalinformatikadanteknologiinformasi",
+    "journalName": "Informasi Interaktif",
+    "sintaRank": "S5",
+    "publisher": "Universitas Janabadra",
+    "ojsUrl": "http://informasiinteraktif.janabadra.ac.id/index.php/jii/index",
+    "garudaId": "14916"
+  },
+  {
+    "queryKey": "muraijurnalpapuateologikonstekstual",
+    "journalName": "MURAI: Jurnal Papua Teologi Kontekstual",
+    "sintaRank": "S5",
+    "publisher": "Sekolah Tinggi Filsafat Teologi GKI Isaak Samuel Kijne Jayapura",
+    "ojsUrl": "http://ojs.stftkijne.ac.id/index.php/jmp",
+    "garudaId": "28664"
+  },
+  {
+    "queryKey": "tamaddun",
+    "journalName": "Jurnal Tamaddun",
+    "sintaRank": "S4",
+    "publisher": "Institut Agama Islam Negeri Syekh Nurjati Cirebon",
+    "ojsUrl": "http://syekhnurjati.ac.id/jurnal/index.php/tamaddun",
+    "garudaId": "9456"
+  },
+  {
+    "queryKey": "attarbawijurnalpendidikansosialdankebudayaan",
+    "journalName": "At-Tarbawi : Jurnal Pendidikan, Sosial dan Kebudayaan",
+    "sintaRank": "S2",
+    "publisher": "Institut Agama Islam Negeri Zawiyah Cot Kala Langsa",
+    "ojsUrl": "https://journal.iainlangsa.ac.id/index.php/tarbawi",
+    "garudaId": "18091"
+  },
+  {
+    "queryKey": "journalofdatascience",
+    "journalName": "\",
+    "sintaRank": "-",
+    "publisher": "-",
+    "ojsUrl": "-",
+    "garudaId": "-"
+  },
+  {
+    "queryKey": "agrisosioekonomi",
+    "journalName": "AGRI-SOSIOEKONOMI",
+    "sintaRank": "S5",
+    "publisher": "UNIVERSITAS SAM RATULANGI",
+    "ojsUrl": "https://ejournal.unsrat.ac.id/index.php/jisep",
+    "garudaId": "29521"
+  },
+  {
+    "queryKey": "abdidalemjurnalpengabdiankepadamasyarakat",
+    "journalName": "ABDI DALEM: Jurnal Pengabdian Kepada Masyarakat",
+    "sintaRank": "-",
+    "publisher": "-",
+    "ojsUrl": "-",
+    "garudaId": "-"
+  },
+  {
+    "queryKey": "jurnalsosialhumanioradanpendidikan",
+    "journalName": "Inovasi: Jurnal Sosial Humaniora Dan Pendidikan",
+    "sintaRank": "S4",
+    "publisher": "Lembaga Pengembangan Kinerja Dosen",
+    "ojsUrl": "https://journalcenter.org/index.php/inovasi",
+    "garudaId": "46141"
+  },
+  {
+    "queryKey": "jurnaldidacticalmathematics",
+    "journalName": "Jurnal Didactical Mathematics",
+    "sintaRank": "S3",
+    "publisher": "Universitas Majalengka",
+    "ojsUrl": "https://ejournal.unma.ac.id/index.php/dm",
+    "garudaId": "15073"
+  },
+  {
+    "queryKey": "jurnalpengembanganteknologiinformasidanilmukomputer",
+    "journalName": "Jurnal Pengembangan Teknologi Informasi dan Ilmu Komputer",
+    "sintaRank": "-",
+    "publisher": "-",
+    "ojsUrl": "-",
+    "garudaId": "-"
+  },
+  {
+    "queryKey": "elailaah",
+    "journalName": "El 'Ailaah",
+    "sintaRank": "-",
+    "publisher": "-",
+    "ojsUrl": "-",
+    "garudaId": "-"
+  },
+  {
+    "queryKey": "jurnalhumanitaskatalisatorperubahandaninovatorpendidikan",
+    "journalName": "Jurnal Humanitas: Katalisator Perubahan dan Inovator Pendidikan",
+    "sintaRank": "S3",
+    "publisher": "Universitas Hamzanwadi",
+    "ojsUrl": "http://e-journal.hamzanwadi.ac.id/index.php/jhm",
+    "garudaId": "8800"
+  },
+  {
+    "queryKey": "jurnalmnajemenekonomiakuntansi",
+    "journalName": "Jurnal Mnajemen | Ekonomi | Akuntansi",
+    "sintaRank": "-",
+    "publisher": "-",
+    "ojsUrl": "-",
+    "garudaId": "-"
+  },
+  {
+    "queryKey": "jurnalilmukesehatanindonesia",
+    "journalName": "Jurnal Ilmu Kesehatan Indonesia",
+    "sintaRank": "S3",
+    "publisher": "Universitas Andalas",
+    "ojsUrl": "http://jikesi.fk.unand.ac.id/index.php/jikesi",
+    "garudaId": "25341"
+  },
+  {
+    "queryKey": "ijabahindonesianjournalofshariaeconomicsbusinessandhalalstudies",
+    "journalName": "IJABAH: Indonesian Journal of Sharia Economics, Business, and Halal Studies",
+    "sintaRank": "-",
+    "publisher": "-",
+    "ojsUrl": "-",
+    "garudaId": "-"
+  },
+  {
+    "queryKey": "jurnalilmiahuniversitasbatangharijambi",
+    "journalName": "Jurnal Ilmiah Universitas Batanghari Jambi",
+    "sintaRank": "S5",
+    "publisher": "Lembaga Penelitian dan Pengabdian pada Masyarakat",
+    "ojsUrl": "http://ji.unbari.ac.id/index.php/ilmiah",
+    "garudaId": "10658"
+  },
+  {
+    "queryKey": "jpaijurnalpendidikanagamaislamjpai",
+    "journalName": "J-PAI: Jurnal Pendidikan Agama Islam",
+    "sintaRank": "S2",
+    "publisher": "Jurusan Pendidikan Agama Islam Universitas Islam Negeri Maulana Malik Ibrahim Malang",
+    "ojsUrl": "http://ejournal.uin-malang.ac.id/index.php/jpai/issue/archive",
+    "garudaId": "8555"
+  },
+  {
+    "queryKey": "indonesiamedicusveterinus",
+    "journalName": "Indonesia Medicus Veterinus",
+    "sintaRank": "S4",
+    "publisher": "Jurnal Veteriner dan Suara Satwa, Fakultas Kedokteran Hewan, Unud",
+    "ojsUrl": "http://ojs.unud.ac.id/index.php/imv/index",
+    "garudaId": "974"
+  },
+  {
+    "queryKey": "jurnalveteriner",
+    "journalName": "Jurnal Ilmu Ternak dan Veteriner",
+    "sintaRank": "S1",
+    "publisher": "Aliansi Peneliti Pertanian Indonesia (APPERTANI)",
+    "ojsUrl": "https://medpub.appertani.org/index.php/jitv",
+    "garudaId": "7168"
+  },
+  {
+    "queryKey": "aksiologijurnalpendidikandanilmusosial",
+    "journalName": "Aksiologi : Jurnal Pendidikan dan Ilmu Sosial",
+    "sintaRank": "S4",
+    "publisher": "Indonesian Journal Publisher",
+    "ojsUrl": "http://aksiologi.pubmedia.id/index.php/aksiologi",
+    "garudaId": "21211"
+  },
+  {
+    "queryKey": "kalimahjurnalstudiagamadanpemikiranislam",
+    "journalName": "Kalimah Jurnal Studi Agama dan Pemikiran Islam",
+    "sintaRank": "S2",
+    "publisher": "Fakultas Ushuluddin Universitas Darussalam (UNIDA) Gontor-Indonesia",
+    "ojsUrl": "http://ejournal.unida.gontor.ac.id/index.php/kalimah/index",
+    "garudaId": "7638"
   },
   {
     "queryKey": "tadabburjurnalperadabanislam",
@@ -2784,14 +3160,6 @@
     "garudaId": "28089"
   },
   {
-    "queryKey": "sainteklahankering",
-    "journalName": "Saintek Lahan Kering",
-    "sintaRank": "-",
-    "publisher": "-",
-    "ojsUrl": "-",
-    "garudaId": "-"
-  },
-  {
     "queryKey": "jurnalquimica",
     "journalName": "Quimica : Jurnal Kimia Sains dan Terapan",
     "sintaRank": "S4",
@@ -2800,75 +3168,11 @@
     "garudaId": "20331"
   },
   {
-    "queryKey": "jurnalilmufaalolahragaindonesia",
-    "journalName": "JURNAL ILMU FAAL OLAHRAGA INDONESIA",
-    "sintaRank": "-",
-    "publisher": "-",
-    "ojsUrl": "-",
-    "garudaId": "-"
-  },
-  {
-    "queryKey": "journalofcomputerscienceandinformaticsengineering",
-    "journalName": "Journal of Computer Science and Informatics Engineering",
-    "sintaRank": "S4",
-    "publisher": "Ali Institute of Research and Publication",
-    "ojsUrl": "https://journal.aira.or.id/index.php/cosie",
-    "garudaId": "24569"
-  },
-  {
-    "queryKey": "jurnalreviewpendidikandanpengajaran",
-    "journalName": "Jurnal Review Pendidikan dan Pengajaran (JRPP)",
-    "sintaRank": "S5",
-    "publisher": "LPPM Universitas Pahlawan Tuanku Tambusai",
-    "ojsUrl": "https://journal.universitaspahlawan.ac.id/index.php/jrpp",
-    "garudaId": "15592"
-  },
-  {
-    "queryKey": "altadibjurnalilmupendidikan",
-    "journalName": "Al Tadib : Jurnal Ilmu Pendidikan",
-    "sintaRank": "-",
-    "publisher": "-",
-    "ojsUrl": "-",
-    "garudaId": "-"
-  },
-  {
-    "queryKey": "juralrisetrumpunilmuteknik",
-    "journalName": "JURAL RISET RUMPUN ILMU TEKNIK",
-    "sintaRank": "-",
-    "publisher": "-",
-    "ojsUrl": "-",
-    "garudaId": "-"
-  },
-  {
-    "queryKey": "journalofsocialresearch",
-    "journalName": "Indonesian Journal of Social Research (IJSR)",
-    "sintaRank": "S2",
-    "publisher": "Universitas Djuanda Bogor",
-    "ojsUrl": "http://iojs.unida.ac.id/index.php/IJSR",
-    "garudaId": "19958"
-  },
-  {
-    "queryKey": "batuthahjurnalsejarahpadabanislam",
-    "journalName": "Batuthah: Jurnal Sejarah Peradaban Islam",
-    "sintaRank": "S5",
-    "publisher": "Universitas Islam Internasional Darullughah Waddawah",
-    "ojsUrl": "https://ejournal.uiidalwa.ac.id/index.php/batuthah",
-    "garudaId": "33272"
-  },
-  {
     "queryKey": "metonimiajurnalsastradanpendidikankesusastraan",
     "journalName": "Metonimia: Jurnal Sastra dan Pendidikan Kesusastraan",
     "sintaRank": "-",
     "publisher": "-",
     "ojsUrl": "-",
-    "garudaId": "-"
-  },
-  {
-    "queryKey": "jurnalpendidikaninformatikadansains",
-    "journalName": "Jurnal Pendidikan Informatika dan Sains",
-    "sintaRank": "S3",
-    "publisher": "Lembaga Penelitian IKIP PGRI Pontianak",
-    "ojsUrl": "https://journal.ikippgriptk.ac.id/index.php/saintek",
     "garudaId": "-"
   },
   {
@@ -2888,12 +3192,12 @@
     "garudaId": "-"
   },
   {
-    "queryKey": "indonesianjournalofconservation",
-    "journalName": "Indonesian Journal of Conservation",
-    "sintaRank": "-",
-    "publisher": "-",
-    "ojsUrl": "-",
-    "garudaId": "-"
+    "queryKey": "jurnalalwatzikhoebillahkajianislampendidikanekonomihumaniora",
+    "journalName": "Jurnal Alwatzikhoebillah : Kajian Islam, Pendidikan, Ekonomi, Humaniora",
+    "sintaRank": "S4",
+    "publisher": "Universitas Sultan Muhammad Syafiuddin Sambas",
+    "ojsUrl": "http://journal.iaisambas.ac.id/index.php/ALWATZIKHOEBILLAH",
+    "garudaId": "20929"
   },
   {
     "queryKey": "ushulunajurnalilmuushuluddinushulunajurnalilmuushuluddin",
@@ -2902,14 +3206,6 @@
     "publisher": "Universitas Islam Negeri Syarif Hidayatullah Jakarta",
     "ojsUrl": "http://journal.uinjkt.ac.id/index.php/una",
     "garudaId": "18016"
-  },
-  {
-    "queryKey": "jimjurnalilmiahmahasiswapendidikansejarah",
-    "journalName": "JIM: Jurnal Ilmiah Mahasiswa Pendidikan Sejarah",
-    "sintaRank": "S2",
-    "publisher": "Universitas Syiah Kuala",
-    "ojsUrl": "http://jim.usk.ac.id/index.php/sejarah",
-    "garudaId": "32397"
   },
   {
     "queryKey": "abdicendekiajurnalpengabdianmasyarakat",
@@ -2944,30 +3240,6 @@
     "garudaId": "-"
   },
   {
-    "queryKey": "journalofislamicandmuhammadiyahstudies",
-    "journalName": "Journal of Islamic and Muhammadiyah Studies",
-    "sintaRank": "S5",
-    "publisher": "Universitas Muhammadiyah Sidoarjo",
-    "ojsUrl": "https://jims.umsida.ac.id/index.php/jims",
-    "garudaId": "27124"
-  },
-  {
-    "queryKey": "jurnalintegrasiproses",
-    "journalName": "Jurnal Integrasi Proses",
-    "sintaRank": "S3",
-    "publisher": "Jurusan Teknik Kimia Universitas Sultan Ageng Tirtayasa",
-    "ojsUrl": "http://jurnal.untirta.ac.id/index.php/jip",
-    "garudaId": "-"
-  },
-  {
-    "queryKey": "lexadministratum",
-    "journalName": "LEX ADMINISTRATUM",
-    "sintaRank": "-",
-    "publisher": "-",
-    "ojsUrl": "-",
-    "garudaId": "-"
-  },
-  {
     "queryKey": "jurnalpendidikantambusai",
     "journalName": "JURNAL PENDIDIKAN TAMBUSAI",
     "sintaRank": "S5",
@@ -2976,20 +3248,12 @@
     "garudaId": "13365"
   },
   {
-    "queryKey": "alqiblahjurnalstudiislamdanbahasaarab",
-    "journalName": "AL-QIBLAH: Jurnal Studi Islam dan Bahasa Arab",
-    "sintaRank": "-",
-    "publisher": "-",
-    "ojsUrl": "-",
-    "garudaId": "-"
-  },
-  {
-    "queryKey": "sawerigading",
-    "journalName": "Sawerigading",
-    "sintaRank": "S2",
-    "publisher": "Balai Bahasa Provinsi Sulawesi Selatan",
-    "ojsUrl": "https://sawerigading.kemendikdasmen.go.id/index.php/sawerigading",
-    "garudaId": "44042"
+    "queryKey": "jurnalpengabdianmasyarakatdanrisetpendidikan",
+    "journalName": "Jurnal Pengabdian Masyarakat dan Riset Pendidikan",
+    "sintaRank": "S5",
+    "publisher": "Universitas Pahlawan Tuanku Tambusai",
+    "ojsUrl": "https://jerkin.org/index.php/jerkin",
+    "garudaId": "34321"
   },
   {
     "queryKey": "parentasjurnalmahasiswapendidikanteknologidankejuruan",
